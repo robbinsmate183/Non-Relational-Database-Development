@@ -1,0 +1,19 @@
+# COM517 Week 8 – Boat Trips API
+
+This practical covers aggregation and update queries using Flask and MongoDB.
+
+## Endpoints
+
+| Method | Endpoint | Query type |
+|---|---|---|
+| GET | /operators | 10 – Lookup |
+| GET | /features/stats | 11 – Unwind |
+| GET | /trip-types/stats | 12 – Group |
+| GET | /trips/ratings | 13 – Derived fields |
+| POST | /operators/OP01/promote | 14 – Conditional update |
+| PUT | /trips/T001/features/cafe | 15 – Add to array |
+| DELETE | /trips/T001/features/cafe | 15 – Remove from array |
+
+The aggregation counts and update tests returned the expected results. The database was reset after testing.
+
+The API runs on port 5001.

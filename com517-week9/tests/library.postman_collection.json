@@ -1,0 +1,566 @@
+{
+  "info": {
+    "name": "Library API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Type 1: every book",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"status is 200\", function () {",
+              "    pm.response.to.have.status(200);",
+              "});",
+              "pm.test(\"count is 15\", function () {",
+              "    pm.expect(pm.response.json().count).to.eql(15);",
+              "});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/books",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "books"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Type 2: Mystery",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"status is 200\", function () {",
+              "    pm.response.to.have.status(200);",
+              "});",
+              "pm.test(\"count is 3\", function () {",
+              "    pm.expect(pm.response.json().count).to.eql(3);",
+              "});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/books/by-genre?genre=Mystery",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "books",
+            "by-genre"
+          ],
+          "query": [
+            {
+              "key": "genre",
+              "value": "Mystery"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Type 2: no genre",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"status is 400\", function () {",
+              "    pm.response.to.have.status(400);",
+              "});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/books/by-genre",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "books",
+            "by-genre"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Type 3: Fiction and Mystery",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"status is 200\", function () {",
+              "    pm.response.to.have.status(200);",
+              "});",
+              "pm.test(\"count is 3\", function () {",
+              "    pm.expect(pm.response.json().count).to.eql(3);",
+              "});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/books/all-genres?genre=Fiction&genre=Mystery",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "books",
+            "all-genres"
+          ],
+          "query": [
+            {
+              "key": "genre",
+              "value": "Fiction"
+            },
+            {
+              "key": "genre",
+              "value": "Mystery"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Type 4: Ali, 4 stars or more",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"status is 200\", function () {",
+              "    pm.response.to.have.status(200);",
+              "});",
+              "pm.test(\"count is 4\", function () {",
+              "    pm.expect(pm.response.json().count).to.eql(4);",
+              "});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/books/reviewed?reader=Ali&min_stars=4",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "books",
+            "reviewed"
+          ],
+          "query": [
+            {
+              "key": "reader",
+              "value": "Ali"
+            },
+            {
+              "key": "min_stars",
+              "value": "4"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Type 4: six stars",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"status is 400\", function () {",
+              "    pm.response.to.have.status(400);",
+              "});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/books/reviewed?reader=Ali&min_stars=6",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "books",
+            "reviewed"
+          ],
+          "query": [
+            {
+              "key": "reader",
+              "value": "Ali"
+            },
+            {
+              "key": "min_stars",
+              "value": "6"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Type 5: Ireland",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"status is 200\", function () {",
+              "    pm.response.to.have.status(200);",
+              "});",
+              "pm.test(\"count is 4\", function () {",
+              "    pm.expect(pm.response.json().count).to.eql(4);",
+              "});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/books/by-country?country=Ireland",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "books",
+            "by-country"
+          ],
+          "query": [
+            {
+              "key": "country",
+              "value": "Ireland"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Type 6: short or new",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"status is 200\", function () {",
+              "    pm.response.to.have.status(200);",
+              "});",
+              "pm.test(\"count is 7\", function () {",
+              "    pm.expect(pm.response.json().count).to.eql(7);",
+              "});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/books/quick-or-new",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "books",
+            "quick-or-new"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Type 7: award winners",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"status is 200\", function () {",
+              "    pm.response.to.have.status(200);",
+              "});",
+              "pm.test(\"count is 3\", function () {",
+              "    pm.expect(pm.response.json().count).to.eql(3);",
+              "});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/books/awards",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "books",
+            "awards"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Type 8: page 2 by year",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"status is 200\", function () {",
+              "    pm.response.to.have.status(200);",
+              "});",
+              "pm.test(\"count is 5\", function () {",
+              "    pm.expect(pm.response.json().count).to.eql(5);",
+              "});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/books/page?page=2&size=5&sort=year",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "books",
+            "page"
+          ],
+          "query": [
+            {
+              "key": "page",
+              "value": "2"
+            },
+            {
+              "key": "size",
+              "value": "5"
+            },
+            {
+              "key": "sort",
+              "value": "year"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Type 8: unknown sort",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"status is 400\", function () {",
+              "    pm.response.to.have.status(400);",
+              "});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/books/page?sort=price",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "books",
+            "page"
+          ],
+          "query": [
+            {
+              "key": "sort",
+              "value": "price"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Type 9: database",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"status is 200\", function () {",
+              "    pm.response.to.have.status(200);",
+              "});",
+              "pm.test(\"count is 3\", function () {",
+              "    pm.expect(pm.response.json().count).to.eql(3);",
+              "});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/books/search?q=database",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "books",
+            "search"
+          ],
+          "query": [
+            {
+              "key": "q",
+              "value": "database"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Type 10: branches",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"status is 200\", function () {",
+              "    pm.response.to.have.status(200);",
+              "});",
+              "pm.test(\"count is 5\", function () {",
+              "    pm.expect(pm.response.json().count).to.eql(5);",
+              "});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/branches",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "branches"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Types 11 and 12: genres",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"status is 200\", function () {",
+              "    pm.response.to.have.status(200);",
+              "});",
+              "pm.test(\"count is 11\", function () {",
+              "    pm.expect(pm.response.json().count).to.eql(11);",
+              "});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/genres/stats",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "genres",
+            "stats"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Type 13: ratings",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"status is 200\", function () {",
+              "    pm.response.to.have.status(200);",
+              "});",
+              "pm.test(\"count is 15\", function () {",
+              "    pm.expect(pm.response.json().count).to.eql(15);",
+              "});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/books/ratings",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "books",
+            "ratings"
+          ]
+        }
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://127.0.0.1:5000"
+    }
+  ]
+}

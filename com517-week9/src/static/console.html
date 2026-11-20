@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Library API console</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 2rem auto; max-width: 56rem; padding: 0 1rem; }
+  label { display: block; margin: 0.8rem 0 0.3rem; font-weight: 600; }
+  select, input, textarea, button { font: inherit; padding: 0.3rem; }
+  #path { width: 30rem; }
+  textarea { width: 100%; font-family: monospace; }
+  pre { background: #f3f4f6; padding: 1rem; overflow-x: auto; min-height: 6rem; }
+</style>
+</head>
+<body>
+<h1>Library API console</h1>
+<p>Choose an example request, change it if you like, then press Send.</p>
+
+<label for="example">Example request</label>
+<select id="example"></select>
+
+<label for="path">Request</label>
+<select id="method">
+  <option>GET</option><option>POST</option><option>PATCH</option>
+  <option>PUT</option><option>DELETE</option>
+</select>
+<input id="path">
+<button id="send">Send</button>
+
+<label for="body">Body (JSON, for POST, PATCH and PUT)</label>
+<textarea id="body" rows="4"></textarea>
+
+<p id="status"></p>
+<pre id="output"></pre>
+
+<script>
+// One entry for each endpoint. Add a line here when you add an endpoint.
+const EXAMPLES = [
+  {label: "1 Projection: every book", method: "GET", path: "/books"},
+  {label: "2 One genre", method: "GET", path: "/books/by-genre?genre=Mystery"},
+  {label: "3 Every listed genre", method: "GET", path: "/books/all-genres?genre=Fiction&genre=Mystery"},
+  {label: "4 A reader's reviews", method: "GET", path: "/books/reviewed?reader=Ali&min_stars=4"},
+  {label: "5 Author's country", method: "GET", path: "/books/by-country?country=Ireland"},
+  {label: "6 Short or new", method: "GET", path: "/books/quick-or-new?max_pages=250&since=2022"},
+  {label: "7 Award winners", method: "GET", path: "/books/awards"},
+  {label: "8 One page, sorted", method: "GET", path: "/books/page?page=2&size=5&sort=year"},
+  {label: "9 Text search", method: "GET", path: "/books/search?q=database"},
+  {label: "10 Branches and their books", method: "GET", path: "/branches"},
+  {label: "11 and 12 Genre statistics", method: "GET", path: "/genres/stats"},
+  {label: "13 Ratings", method: "GET", path: "/books/ratings"},
+  {label: "Add a book", method: "POST", path: "/books",
+   body: '{"book_id": "B16", "title": "Night Trains", "author": {"name": "Ana Silva", "country": "Portugal"}, "genres": ["Fiction", "Travel"], "year": 2025, "pages": 220, "copies": 2, "branch": "ARM"}'},
+  {label: "Change a title", method: "PATCH", path: "/books/B16", body: '{"title": "Night Trains Home"}'},
+  {label: "Delete a book", method: "DELETE", path: "/books/B16"},
+];
+
+const example = document.getElementById("example");
+const method = document.getElementById("method");
+const path = document.getElementById("path");
+const body = document.getElementById("body");
+const status = document.getElementById("status");
+const output = document.getElementById("output");
+
+EXAMPLES.forEach((item, i) => example.add(new Option(item.label, i)));
+
+function choose() {
+  const item = EXAMPLES[example.value];
+  method.value = item.method;
+  path.value = item.path;
+  body.value = item.body || "";
+}
+
+async function send() {
+  const options = {method: method.value, headers: {}};
+  if (["POST", "PATCH", "PUT"].includes(method.value) && body.value.trim() !== "") {
+    options.headers["Content-Type"] = "application/json";
+    options.body = body.value;
+  }
+  const response = await fetch(path.value, options);
+  const text = await response.text();
+  status.textContent = `${response.status} ${response.statusText}`;
+  try {
+    output.textContent = JSON.stringify(JSON.parse(text), null, 2);
+  } catch {
+    output.textContent = text;
+  }
+}
+
+example.addEventListener("change", choose);
+document.getElementById("send").addEventListener("click", send);
+choose();
+</script>
+</body>
+</html>

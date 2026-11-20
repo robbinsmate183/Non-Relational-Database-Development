@@ -1,0 +1,4258 @@
+{
+  "trips": [
+    {
+      "trip_id": "T001",
+      "name": "Harbour Run",
+      "description": "A sightseeing trip from Quay Wall, Oakhaven, to see the town from the water. Booking is advised. It takes 2 hours.",
+      "trip_type": "Sightseeing",
+      "features": [
+        "lighthouse",
+        "dog-friendly"
+      ],
+      "departure": {
+        "pier": "Quay Wall",
+        "town": "Oakhaven",
+        "parking": false
+      },
+      "first_run_year": 2015,
+      "duration_minutes": 120,
+      "price_pounds": 16.59,
+      "bookings_this_season": 1400,
+      "last_inspected": {
+        "$date": "2026-09-13T00:00:00Z"
+      },
+      "running_this_week": false,
+      "operator": "OP06",
+      "reviews": [
+        {
+          "passenger": "Morgan",
+          "rating": 4
+        },
+        {
+          "passenger": "Avery",
+          "rating": 4
+        },
+        {
+          "passenger": "Riley",
+          "rating": 4
+        }
+      ]
+    },
+    {
+      "trip_id": "T002",
+      "name": "River Voyage",
+      "description": "A fishing trip from Bridge Landing, Harbourwyn, to see the reef. Children love it. It takes 135 minutes.",
+      "trip_type": "Fishing",
+      "features": [
+        "cafe",
+        "toilets"
+      ],
+      "departure": {
+        "pier": "Bridge Landing",
+        "town": "Harbourwyn",
+        "parking": false
+      },
+      "first_run_year": 2005,
+      "duration_minutes": 135,
+      "price_pounds": 70.77,
+      "bookings_this_season": 1911,
+      "last_inspected": {
+        "$date": "2025-02-12T00:00:00Z"
+      },
+      "running_this_week": false,
+      "operator": "OP03",
+      "reviews": [
+        {
+          "passenger": "Rowan",
+          "rating": 3
+        },
+        {
+          "passenger": "Drew",
+          "rating": 4
+        },
+        {
+          "passenger": "Alex",
+          "rating": 4
+        },
+        {
+          "passenger": "Jordan",
+          "rating": 4
+        }
+      ]
+    },
+    {
+      "trip_id": "T003",
+      "name": "Lighthouse Run",
+      "description": "A fishing trip from Bridge Landing, Harbourwyn, to see mackerel. Tea is served on board. It takes 150 minutes.",
+      "trip_type": "Fishing",
+      "features": [
+        "guided",
+        "dog-friendly",
+        "toilets",
+        "cafe"
+      ],
+      "departure": {
+        "pier": "Bridge Landing",
+        "town": "Harbourwyn",
+        "parking": true
+      },
+      "first_run_year": 2017,
+      "duration_minutes": 150,
+      "price_pounds": 73.75,
+      "bookings_this_season": 509,
+      "last_inspected": {
+        "$date": "2026-04-09T00:00:00Z"
+      },
+      "running_this_week": true,
+      "operator": "OP03",
+      "reviews": [
+        {
+          "passenger": "Casey",
+          "rating": 5
+        },
+        {
+          "passenger": "Alex",
+          "rating": 5
+        }
+      ],
+      "award": {
+        "name": "Green Tourism",
+        "year": 2018
+      }
+    },
+    {
+      "trip_id": "T004",
+      "name": "River Tour",
+      "description": "A river tour trip from East Jetty, Oakhaven, to see the river bridges. Weather permitting. It takes 60 minutes.",
+      "trip_type": "River tour",
+      "features": [
+        "family",
+        "castle",
+        "cafe"
+      ],
+      "departure": {
+        "pier": "East Jetty",
+        "town": "Oakhaven",
+        "parking": false
+      },
+      "first_run_year": 2016,
+      "duration_minutes": 60,
+      "price_pounds": 20.07,
+      "bookings_this_season": 260,
+      "last_inspected": {
+        "$date": "2026-07-11T00:00:00Z"
+      },
+      "running_this_week": false,
+      "operator": "OP06",
+      "reviews": [
+        {
+          "passenger": "Taylor",
+          "rating": 4
+        },
+        {
+          "passenger": "Morgan",
+          "rating": 5
+        },
+        {
+          "passenger": "Quinn",
+          "rating": 4
+        },
+        {
+          "passenger": "Casey",
+          "rating": 4
+        },
+        {
+          "passenger": "Alex",
+          "rating": 4
+        }
+      ],
+      "award": {
+        "name": "Best Day Out",
+        "year": 2017
+      }
+    },
+    {
+      "trip_id": "T005",
+      "name": "Quiet River Trip",
+      "description": "A island hop trip from Slipway, Kilbrook, to see the outer islands. Warm clothes are a good idea. It takes 195 minutes.",
+      "trip_type": "Island hop",
+      "features": [
+        "cafe",
+        "toilets",
+        "seals"
+      ],
+      "departure": {
+        "pier": "Slipway",
+        "town": "Kilbrook",
+        "parking": true
+      },
+      "first_run_year": 2000,
+      "duration_minutes": 195,
+      "price_pounds": 33.01,
+      "bookings_this_season": 2358,
+      "last_inspected": {
+        "$date": "2026-07-17T00:00:00Z"
+      },
+      "running_this_week": true,
+      "operator": "OP01",
+      "reviews": [
+        {
+          "passenger": "Morgan",
+          "rating": 4
+        },
+        {
+          "passenger": "Rowan",
+          "rating": 4
+        }
+      ]
+    },
+    {
+      "trip_id": "T006",
+      "name": "Cliffs Run",
+      "description": "A sunset cruise trip from Harbour Steps, Oakhaven, to see the sunset over the bay. Children love it. It takes 60 minutes.",
+      "trip_type": "Sunset cruise",
+      "features": [
+        "castle",
+        "toilets",
+        "lighthouse"
+      ],
+      "departure": {
+        "pier": "Harbour Steps",
+        "town": "Oakhaven",
+        "parking": true
+      },
+      "first_run_year": 2015,
+      "duration_minutes": 60,
+      "price_pounds": 34.56,
+      "bookings_this_season": 2548,
+      "last_inspected": {
+        "$date": "2026-09-09T00:00:00Z"
+      },
+      "running_this_week": false,
+      "operator": "OP06",
+      "reviews": [
+        {
+          "passenger": "Quinn",
+          "rating": 4
+        },
+        {
+          "passenger": "Morgan",
+          "rating": 4
+        },
+        {
+          "passenger": "Jamie",
+          "rating": 2
+        },
+        {
+          "passenger": "Avery",
+          "rating": 3
+        },
+        {
+          "passenger": "Drew",
+          "rating": 4
+        },
+        {
+          "passenger": "Rowan",
+          "rating": 5
+        }
+      ],
+      "award": {
+        "name": "Visitor Choice",
+        "year": 2017
+      }
+    },
+    {
+      "trip_id": "T007",
+      "name": "The Golden Sound",
+      "description": "A sunset cruise trip from Bridge Landing, Kilbrook, to see the sunset over the bay. Children love it. It takes 2 hours.",
+      "trip_type": "Sunset cruise",
+      "features": [
+        "cafe",
+        "lighthouse",
+        "castle",
+        "toilets"
+      ],
+      "departure": {
+        "pier": "Bridge Landing",
+        "town": "Kilbrook",
+        "parking": false
+      },
+      "first_run_year": 2024,
+      "duration_minutes": 120,
+      "price_pounds": 25.98,
+      "bookings_this_season": 286,
+      "last_inspected": {
+        "$date": "2025-06-12T00:00:00Z"
+      },
+      "running_this_week": false,
+      "operator": "OP01",
+      "reviews": [
+        {
+          "passenger": "Taylor",
+          "rating": 4
+        },
+        {
+          "passenger": "Alex",
+          "rating": 3
+        }
+      ],
+      "award": {
+        "name": "Green Tourism",
+        "year": 2025
+      }
+    },
+    {
+      "trip_id": "T008",
+      "name": "Golden Harbour Trip",
+      "description": "A island hop trip from East Jetty, Marrowby, to see the outer islands. Booking is advised. It takes 4 hours.",
+      "trip_type": "Island hop",
+      "features": [
+        "cafe",
+        "picnic"
+      ],
+      "departure": {
+        "pier": "East Jetty",
+        "town": "Marrowby",
+        "parking": true
+      },
+      "first_run_year": 2025,
+      "duration_minutes": 240,
+      "price_pounds": 58.82,
+      "bookings_this_season": 1794,
+      "last_inspected": {
+        "$date": "2025-04-22T00:00:00Z"
+      },
+      "running_this_week": true,
+      "operator": "OP05",
+      "reviews": [
+        {
+          "passenger": "Drew",
+          "rating": 3
+        },
+        {
+          "passenger": "Sam",
+          "rating": 5
+        },
+        {
+          "passenger": "Quinn",
+          "rating": 3
+        }
+      ],
+      "award": {
+        "name": "Green Tourism",
+        "year": 2026
+      }
+    },
+    {
+      "trip_id": "T009",
+      "name": "Coast Tour",
+      "description": "A sightseeing trip from North Pier, Saltmere, to see the old harbour. Weather permitting. It takes 75 minutes.",
+      "trip_type": "Sightseeing",
+      "features": [
+        "lighthouse",
+        "toilets",
+        "cafe"
+      ],
+      "departure": {
+        "pier": "North Pier",
+        "town": "Saltmere",
+        "parking": true
+      },
+      "first_run_year": 2015,
+      "duration_minutes": 75,
+      "price_pounds": 14.4,
+      "bookings_this_season": 499,
+      "last_inspected": {
+        "$date": "2026-01-11T00:00:00Z"
+      },
+      "running_this_week": true,
+      "operator": "OP02",
+      "reviews": [
+        {
+          "passenger": "Alex",
+          "rating": 4
+        },
+        {
+          "passenger": "Drew",
+          "rating": 3
+        },
+        {
+          "passenger": "Quinn",
+          "rating": 3
+        },
+        {
+          "passenger": "Jamie",
+          "rating": 3
+        },
+        {
+          "passenger": "Harper",
+          "rating": 3
+        },
+        {
+          "passenger": "Morgan",
+          "rating": 3
+        }
+      ]
+    },
+    {
+      "trip_id": "T010",
+      "name": "Morning Point Trip",
+      "description": "A island hop trip from East Jetty, Harbourwyn, to see an island with a ruined chapel. Warm clothes are a good idea. It takes 150 minutes.",
+      "trip_type": "Island hop",
+      "features": [
+        "puffins",
+        "picnic",
+        "dog-friendly"
+      ],
+      "departure": {
+        "pier": "East Jetty",
+        "town": "Harbourwyn",
+        "parking": false
+      },
+      "first_run_year": 2000,
+      "duration_minutes": 150,
+      "price_pounds": 42.67,
+      "bookings_this_season": 1612,
+      "last_inspected": {
+        "$date": "2026-04-05T00:00:00Z"
+      },
+      "running_this_week": true,
+      "operator": "OP03",
+      "reviews": [
+        {
+          "passenger": "Quinn",
+          "rating": 3
+        },
+        {
+          "passenger": "Alex",
+          "rating": 4
+        },
+        {
+          "passenger": "Taylor",
+          "rating": 3
+        },
+        {
+          "passenger": "Riley",
+          "rating": 4
+        },
+        {
+          "passenger": "Morgan",
+          "rating": 3
+        },
+        {
+          "passenger": "Skyler",
+          "rating": 3
+        }
+      ]
+    },
+    {
+      "trip_id": "T011",
+      "name": "Old Sound Trip",
+      "description": "A sunset cruise trip from Bridge Landing, Marrowby, to see the sunset over the bay. Weather permitting. It takes 60 minutes.",
+      "trip_type": "Sunset cruise",
+      "features": [
+        "cafe",
+        "castle",
+        "toilets",
+        "lighthouse"
+      ],
+      "departure": {
+        "pier": "Bridge Landing",
+        "town": "Marrowby",
+        "parking": false
+      },
+      "first_run_year": 2017,
+      "duration_minutes": 60,
+      "price_pounds": 37.95,
+      "bookings_this_season": 2173,
+      "last_inspected": {
+        "$date": "2025-12-19T00:00:00Z"
+      },
+      "running_this_week": true,
+      "operator": "OP05",
+      "reviews": [
+        {
+          "passenger": "Riley",
+          "rating": 3
+        }
+      ]
+    },
+    {
+      "trip_id": "T012",
+      "name": "Sound Voyage",
+      "description": "A sunset cruise trip from North Pier, Kilbrook, to see the evening light on the cliffs. Booking is advised. It takes 90 minutes.",
+      "trip_type": "Sunset cruise",
+      "features": [
+        "castle",
+        "lighthouse",
+        "accessible",
+        "toilets"
+      ],
+      "departure": {
+        "pier": "North Pier",
+        "town": "Kilbrook",
+        "parking": true
+      },
+      "first_run_year": 2009,
+      "duration_minutes": 90,
+      "price_pounds": 45.1,
+      "bookings_this_season": 1259,
+      "last_inspected": {
+        "$date": "2025-03-20T00:00:00Z"
+      },
+      "running_this_week": true,
+      "operator": "OP01",
+      "reviews": [
+        {
+          "passenger": "Riley",
+          "rating": 4
+        },
+        {
+          "passenger": "Jamie",
+          "rating": 4
+        },
+        {
+          "passenger": "Harper",
+          "rating": 4
+        }
+      ]
+    },
+    {
+      "trip_id": "T013",
+      "name": "Bay Run",
+      "description": "A river tour trip from Harbour Steps, Kilbrook, to see the old mills. Weather permitting. It takes 45 minutes.",
+      "trip_type": "River tour",
+      "features": [
+        "guided",
+        "toilets"
+      ],
+      "departure": {
+        "pier": "Harbour Steps",
+        "town": "Kilbrook",
+        "parking": true
+      },
+      "first_run_year": 2011,
+      "duration_minutes": 45,
+      "price_pounds": 26.27,
+      "bookings_this_season": 2035,
+      "last_inspected": {
+        "$date": "2026-07-26T00:00:00Z"
+      },
+      "running_this_week": true,
+      "operator": "OP01",
+      "reviews": [
+        {
+          "passenger": "Avery",
+          "rating": 5
+        },
+        {
+          "passenger": "Drew",
+          "rating": 4
+        },
+        {
+          "passenger": "Skyler",
+          "rating": 4
+        },
+        {
+          "passenger": "Casey",
+          "rating": 2
+        },
+        {
+          "passenger": "Harper",
+          "rating": 3
+        }
+      ],
+      "award": {
+        "name": "Best Day Out",
+        "year": 2012
+      }
+    },
+    {
+      "trip_id": "T014",
+      "name": "The Golden Lighthouse",
+      "description": "A sunset cruise trip from Quay Wall, Strandmore, to see the sunset over the bay. Warm clothes are a good idea. It takes 105 minutes.",
+      "trip_type": "Sunset cruise",
+      "features": [
+        "toilets",
+        "accessible",
+        "castle"
+      ],
+      "departure": {
+        "pier": "Quay Wall",
+        "town": "Strandmore",
+        "parking": true
+      },
+      "first_run_year": 2020,
+      "duration_minutes": 105,
+      "price_pounds": 30.47,
+      "bookings_this_season": 1663,
+      "last_inspected": {
+        "$date": "2026-02-28T00:00:00Z"
+      },
+      "running_this_week": true,
+      "operator": "OP07",
+      "reviews": [
+        {
+          "passenger": "Morgan",
+          "rating": 4
+        }
+      ]
+    },
+    {
+      "trip_id": "T015",
+      "name": "The Quiet River",
+      "description": "A island hop trip from Quay Wall, Kilbrook, to see an island with a ruined chapel. Booking is advised. It takes 270 minutes.",
+      "trip_type": "Island hop",
+      "features": [
+        "toilets",
+        "dog-friendly"
+      ],
+      "departure": {
+        "pier": "Quay Wall",
+        "town": "Kilbrook",
+        "parking": false
+      },
+      "first_run_year": 2015,
+      "duration_minutes": 270,
+      "price_pounds": 48.03,
+      "bookings_this_season": 2828,
+      "last_inspected": {
+        "$date": "2026-10-16T00:00:00Z"
+      },
+      "running_this_week": false,
+      "operator": "OP01",
+      "reviews": [
+        {
+          "passenger": "Rowan",
+          "rating": 4
+        }
+      ]
+    },
+    {
+      "trip_id": "T016",
+      "name": "The Wild Headland",
+      "description": "A wildlife trip from Slipway, Kilbrook, to see puffins on the cliffs. Warm clothes are a good idea. It takes 105 minutes.",
+      "trip_type": "Wildlife",
+      "features": [
+        "puffins",
+        "guided",
+        "family",
+        "accessible",
+        "dolphins"
+      ],
+      "departure": {
+        "pier": "Slipway",
+        "town": "Kilbrook",
+        "parking": true
+      },
+      "first_run_year": 2006,
+      "duration_minutes": 105,
+      "price_pounds": 24.07,
+      "bookings_this_season": 1128,
+      "last_inspected": {
+        "$date": "2025-06-15T00:00:00Z"
+      },
+      "running_this_week": true,
+      "operator": "OP01",
+      "reviews": [
+        {
+          "passenger": "Avery",
+          "rating": 2
+        },
+        {
+          "passenger": "Rowan",
+          "rating": 4
+        },
+        {
+          "passenger": "Quinn",
+          "rating": 4
+        },
+        {
+          "passenger": "Skyler",
+          "rating": 4
+        },
+        {
+          "passenger": "Morgan",
+          "rating": 3
+        },
+        {
+          "passenger": "Jordan",
+          "rating": 3
+        }
+      ]
+    },
+    {
+      "trip_id": "T017",
+      "name": "The Silver Sound",
+      "description": "A island hop trip from Slipway, Oakhaven, to see an island with a ruined chapel. Tea is served on board. It takes 5 hours.",
+      "trip_type": "Island hop",
+      "features": [
+        "picnic",
+        "puffins",
+        "family",
+        "toilets"
+      ],
+      "departure": {
+        "pier": "Slipway",
+        "town": "Oakhaven",
+        "parking": true
+      },
+      "first_run_year": 2018,
+      "duration_minutes": 300,
+      "price_pounds": 34.42,
+      "bookings_this_season": 2231,
+      "last_inspected": {
+        "$date": "2026-02-26T00:00:00Z"
+      },
+      "running_this_week": true,
+      "operator": "OP06",
+      "reviews": [
+        {
+          "passenger": "Avery",
+          "rating": 4
+        },
+        {
+          "passenger": "Casey",
+          "rating": 4
+        },
+        {
+          "passenger": "Drew",
+          "rating": 5
+        },
+        {
+          "passenger": "Skyler",
+          "rating": 2
+        }
+      ],
+      "award": {
+        "name": "Safe Boat",
+        "year": 2021
+      }
+    },
+    {
+      "trip_id": "T018",
+      "name": "Islands Run",
+      "description": "A wildlife trip from Bridge Landing, Saltmere, to see puffins on the cliffs. Booking is advised. It takes 90 minutes.",
+      "trip_type": "Wildlife",
+      "features": [
+        "toilets",
+        "guided",
+        "accessible",
+        "puffins"
+      ],
+      "departure": {
+        "pier": "Bridge Landing",
+        "town": "Saltmere",
+        "parking": true
+      },
+      "first_run_year": 2023,
+      "duration_minutes": 90,
+      "price_pounds": 29.47,
+      "bookings_this_season": 2902,
+      "last_inspected": {
+        "$date": "2025-06-30T00:00:00Z"
+      },
+      "running_this_week": false,
+      "operator": "OP02",
+      "reviews": [
+        {
+          "passenger": "Alex",
+          "rating": 3
+        },
+        {
+          "passenger": "Harper",
+          "rating": 2
+        },
+        {
+          "passenger": "Drew",
+          "rating": 3
+        },
+        {
+          "passenger": "Sam",
+          "rating": 4
+        },
+        {
+          "passenger": "Casey",
+          "rating": 2
+        },
+        {
+          "passenger": "Skyler",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "trip_id": "T019",
+      "name": "Blue River Trip",
+      "description": "A wildlife trip from Bridge Landing, Strandmore, to see seals on the rocks. Weather permitting. It takes 165 minutes.",
+      "trip_type": "Wildlife",
+      "features": [
+        "guided",
+        "family",
+        "accessible",
+        "seals",
+        "dolphins"
+      ],
+      "departure": {
+        "pier": "Bridge Landing",
+        "town": "Strandmore",
+        "parking": false
+      },
+      "first_run_year": 2012,
+      "duration_minutes": 165,
+      "price_pounds": 43.36,
+      "bookings_this_season": 1475,
+      "last_inspected": {
+        "$date": "2025-10-26T00:00:00Z"
+      },
+      "running_this_week": true,
+      "operator": "OP07",
+      "reviews": [
+        {
+          "passenger": "Jordan",
+          "rating": 4
+        },
+        {
+          "passenger": "Jamie",
+          "rating": 4
+        },
+        {
+          "passenger": "Taylor",
+          "rating": 4
+        },
+        {
+          "passenger": "Harper",
+          "rating": 3
+        },
+        {
+          "passenger": "Morgan",
+          "rating": 4
+        },
+        {
+          "passenger": "Riley",
+          "rating": 4
+        }
+      ]
+    },
+    {
+      "trip_id": "T020",
+      "name": "The Silver Point",
+      "description": "A sunset cruise trip from Harbour Steps, Glenmarra, to see the evening light on the cliffs. Booking is advised. It takes 105 minutes.",
+      "trip_type": "Sunset cruise",
+      "features": [
+        "lighthouse",
+        "castle"
+      ],
+      "departure": {
+        "pier": "Harbour Steps",
+        "town": "Glenmarra",
+        "parking": true
+      },
+      "first_run_year": 2024,
+      "duration_minutes": 105,
+      "price_pounds": 24.63,
+      "bookings_this_season": 2010,
+      "last_inspected": {
+        "$date": "2025-07-22T00:00:00Z"
+      },
+      "running_this_week": true,
+      "operator": "OP04",
+      "reviews": [
+        {
+          "passenger": "Morgan",
+          "rating": 4
+        },
+        {
+          "passenger": "Rowan",
+          "rating": 3
+        },
+        {
+          "passenger": "Riley",
+          "rating": 4
+        },
+        {
+          "passenger": "Alex",
+          "rating": 4
+        },
+        {
+          "passenger": "Casey",
+          "rating": 5
+        }
+      ],
+      "award": {
+        "name": "Best Day Out",
+        "year": 2025
+      }
+    },
+    {
+      "trip_id": "T021",
+      "name": "The Evening Bay",
+      "description": "A river tour trip from Harbour Steps, Strandmore, to see the river bridges. Children love it. It takes 75 minutes.",
+      "trip_type": "River tour",
+      "features": [
+        "picnic",
+        "guided",
+        "accessible"
+      ],
+      "departure": {
+        "pier": "Harbour Steps",
+        "town": "Strandmore",
+        "parking": true
+      },
+      "first_run_year": 2020,
+      "duration_minutes": 75,
+      "price_pounds": 16.25,
+      "bookings_this_season": 1540,
+      "last_inspected": {
+        "$date": "2026-10-08T00:00:00Z"
+      },
+      "running_this_week": true,
+      "operator": "OP07",
+      "reviews": [
+        {
+          "passenger": "Quinn",
+          "rating": 4
+        },
+        {
+          "passenger": "Avery",
+          "rating": 2
+        },
+        {
+          "passenger": "Sam",
+          "rating": 4
+        }
+      ]
+    },
+    {
+      "trip_id": "T022",
+      "name": "Islands Voyage",
+      "description": "A wildlife trip from Slipway, Glenmarra, to see seals on the rocks. Warm clothes are a good idea. It takes 90 minutes.",
+      "trip_type": "Wildlife",
+      "features": [
+        "accessible",
+        "guided",
+        "seals"
+      ],
+      "departure": {
+        "pier": "Slipway",
+        "town": "Glenmarra",
+        "parking": true
+      },
+      "first_run_year": 2012,
+      "duration_minutes": 90,
+      "price_pounds": 44.05,
+      "bookings_this_season": 2620,
+      "last_inspected": {
+        "$date": "2026-10-21T00:00:00Z"
+      },
+      "running_this_week": false,
+      "operator": "OP04",
+      "reviews": [
+        {
+          "passenger": "Alex",
+          "rating": 4
+        },
+        {
+          "passenger": "Harper",
+          "rating": 4
+        },
+        {
+          "passenger": "Taylor",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "trip_id": "T023",
+      "name": "Morning Islands Trip",
+      "description": "A island hop trip from East Jetty, Kilbrook, to see the outer islands. Warm clothes are a good idea. It takes 150 minutes.",
+      "trip_type": "Island hop",
+      "features": [
+        "family",
+        "picnic",
+        "toilets",
+        "dog-friendly"
+      ],
+      "departure": {
+        "pier": "East Jetty",
+        "town": "Kilbrook",
+        "parking": true
+      },
+      "first_run_year": 2006,
+      "duration_minutes": 150,
+      "price_pounds": 48.66,
+      "bookings_this_season": 2179,
+      "last_inspected": {
+        "$date": "2025-07-26T00:00:00Z"
+      },
+      "running_this_week": false,
+      "operator": "OP01",
+      "reviews": [
+        {
+          "passenger": "Rowan",
+          "rating": 3
+        },
+        {
+          "passenger": "Avery",
+          "rating": 2
+        },
+        {
+          "passenger": "Jordan",
+          "rating": 4
+        },
+        {
+          "passenger": "Taylor",
+          "rating": 3
+        }
+      ]
+    },
+    {
+      "trip_id": "T024",
+      "name": "Wild River Trip",
+      "description": "A island hop trip from East Jetty, Marrowby, to see two small islands. Children love it. It takes 195 minutes.",
+      "trip_type": "Island hop",
+      "features": [
+        "puffins",
+        "lighthouse",
+        "toilets",
+        "cafe"
+      ],
+      "departure": {
+        "pier": "East Jetty",
+        "town": "Marrowby",
+        "parking": true
+      },
+      "first_run_year": 2008,
+      "duration_minutes": 195,
+      "price_pounds": 46.76,
+      "bookings_this_season": 2537,
+      "last_inspected": {
+        "$date": "2026-03-23T00:00:00Z"
+      },
+      "running_this_week": false,
+      "operator": "OP05",
+      "reviews": [
+        {
+          "passenger": "Sam",
+          "rating": 3
+        },
+        {
+          "passenger": "Casey",
+          "rating": 4
+        },
+        {
+          "passenger": "Morgan",
+          "rating": 4
+        },
+        {
+          "passenger": "Taylor",
+          "rating": 4
+        },
+        {
+          "passenger": "Avery",
+          "rating": 4
+        },
+        {
+          "passenger": "Riley",
+          "rating": 4
+        }
+      ],
+      "award": {
+        "name": "Best Day Out",
+        "year": 2010
+      }
+    },
+    {
+      "trip_id": "T025",
+      "name": "The Quiet Lighthouse",
+      "description": "A fishing trip from Harbour Steps, Glenmarra, to see mackerel. Booking is advised. It takes 225 minutes.",
+      "trip_type": "Fishing",
+      "features": [
+        "dog-friendly",
+        "toilets",
+        "cafe"
+      ],
+      "departure": {
+        "pier": "Harbour Steps",
+        "town": "Glenmarra",
+        "parking": true
+      },
+      "first_run_year": 2021,
+      "duration_minutes": 225,
+      "price_pounds": 36.81,
+      "bookings_this_season": 202,
+      "last_inspected": {
+        "$date": "2025-08-17T00:00:00Z"
+      },
+      "running_this_week": true,
+      "operator": "OP04",
+      "reviews": [
+        {
+          "passenger": "Quinn",
+          "rating": 5
+        },
+        {
+          "passenger": "Jamie",
+          "rating": 4
+        },
+        {
+          "passenger": "Alex",
+          "rating": 4
+        },
+        {
+          "passenger": "Jordan",
+          "rating": 3
+        }
+      ]
+    },
+    {
+      "trip_id": "T026",
+      "name": "The Blue Headland",
+      "description": "A fishing trip from Bridge Landing, Oakhaven, to see mackerel. Booking is advised. It takes 270 minutes.",
+      "trip_type": "Fishing",
+      "features": [
+        "guided",
+        "toilets",
+        "dog-friendly"
+      ],
+      "departure": {
+        "pier": "Bridge Landing",
+        "town": "Oakhaven",
+        "parking": true
+      },
+      "first_run_year": 2017,
+      "duration_minutes": 270,
+      "price_pounds": 39.6,
+      "bookings_this_season": 2067,
+      "last_inspected": {
+        "$date": "2025-10-28T00:00:00Z"
+      },
+      "running_this_week": true,
+      "operator": "OP06",
+      "reviews": [
+        {
+          "passenger": "Taylor",
+          "rating": 4
+        }
+      ]
+    },
+    {
+      "trip_id": "T027",
+      "name": "Wild Point Trip",
+      "description": "A island hop trip from Quay Wall, Harbourwyn, to see two small islands. Tea is served on board. It takes 210 minutes.",
+      "trip_type": "Island hop",
+      "features": [
+        "family",
+        "picnic",
+        "toilets",
+        "lighthouse"
+      ],
+      "departure": {
+        "pier": "Quay Wall",
+        "town": "Harbourwyn",
+        "parking": true
+      },
+      "first_run_year": 2007,
+      "duration_minutes": 210,
+      "price_pounds": 28.73,
+      "bookings_this_season": 1518,
+      "last_inspected": {
+        "$date": "2025-10-14T00:00:00Z"
+      },
+      "running_this_week": false,
+      "operator": "OP03",
+      "reviews": [
+        {
+          "passenger": "Harper",
+          "rating": 5
+        },
+        {
+          "passenger": "Taylor",
+          "rating": 3
+        }
+      ]
+    },
+    {
+      "trip_id": "T028",
+      "name": "Grand Islands Trip",
+      "description": "A wildlife trip from Harbour Steps, Oakhaven, to see dolphins in the bay. Warm clothes are a good idea. It takes 135 minutes.",
+      "trip_type": "Wildlife",
+      "features": [
+        "toilets",
+        "puffins",
+        "guided",
+        "dolphins"
+      ],
+      "departure": {
+        "pier": "Harbour Steps",
+        "town": "Oakhaven",
+        "parking": false
+      },
+      "first_run_year": 2015,
+      "duration_minutes": 135,
+      "price_pounds": 22.96,
+      "bookings_this_season": 2348,
+      "last_inspected": {
+        "$date": "2026-05-15T00:00:00Z"
+      },
+      "running_this_week": true,
+      "operator": "OP06",
+      "reviews": [
+        {
+          "passenger": "Drew",
+          "rating": 4
+        },
+        {
+          "passenger": "Riley",
+          "rating": 5
+        },
+        {
+          "passenger": "Avery",
+          "rating": 2
+        },
+        {
+          "passenger": "Harper",
+          "rating": 5
+        },
+        {
+          "passenger": "Rowan",
+          "rating": 4
+        }
+      ]
+    },
+    {
+      "trip_id": "T029",
+      "name": "The Old Bay",
+      "description": "A fishing trip from North Pier, Saltmere, to see the deep-water banks. Children love it. It takes 225 minutes.",
+      "trip_type": "Fishing",
+      "features": [
+        "toilets",
+        "dog-friendly",
+        "cafe"
+      ],
+      "departure": {
+        "pier": "North Pier",
+        "town": "Saltmere",
+        "parking": false
+      },
+      "first_run_year": 2008,
+      "duration_minutes": 225,
+      "price_pounds": 33.31,
+      "bookings_this_season": 1143,
+      "last_inspected": {
+        "$date": "2025-09-21T00:00:00Z"
+      },
+      "running_this_week": true,
+      "operator": "OP02",
+      "reviews": [
+        {
+          "passenger": "Casey",
+          "rating": 4
+        },
+        {
+          "passenger": "Sam",
+          "rating": 4
+        },
+        {
+          "passenger": "Quinn",
+          "rating": 3
+        },
+        {
+          "passenger": "Alex",
+          "rating": 3
+        }
+      ],
+      "award": {
+        "name": "Best Day Out",
+        "year": 2011
+      }
+    },
+    {
+      "trip_id": "T030",
+      "name": "The Old Islands",
+      "description": "A sightseeing trip from Slipway, Strandmore, to see the old harbour. Warm clothes are a good idea. It takes 60 minutes.",
+      "trip_type": "Sightseeing",
+      "features": [
+        "castle",
+        "toilets"
+      ],
+      "departure": {
+        "pier": "Slipway",
+        "town": "Strandmore",
+        "parking": true
+      },
+      "first_run_year": 2000,
+      "duration_minutes": 60,
+      "price_pounds": 22.15,
+      "bookings_this_season": 507,
+      "last_inspected": {
+        "$date": "2025-02-12T00:00:00Z"
+      },
+      "running_this_week": true,
+      "operator": "OP07",
+      "reviews": [
+        {
+          "passenger": "Sam",
+          "rating": 5
+        },
+        {
+          "passenger": "Rowan",
+          "rating": 5
+        },
+        {
+          "passenger": "Riley",
+          "rating": 3
+        }
+      ]
+    },
+    {
+      "trip_id": "T031",
+      "name": "The Grand Sound",
+      "description": "A sunset cruise trip from Harbour Steps, Glenmarra, to see the evening light on the cliffs. Children love it. It takes 60 minutes.",
+      "trip_type": "Sunset cruise",
+      "features": [
+        "castle",
+        "cafe",
+        "lighthouse"
+      ],
+      "departure": {
+        "pier": "Harbour Steps",
+        "town": "Glenmarra",
+        "parking": false
+      },
+      "first_run_year": 2011,
+      "duration_minutes": 60,
+      "price_pounds": 42.15,
+      "bookings_this_season": 785,
+      "last_inspected": {
+        "$date": "2026-03-06T00:00:00Z"
+      },
+      "running_this_week": true,
+      "operator": "OP04",
+      "reviews": [
+        {
+          "passenger": "Quinn",
+          "rating": 4
+        }
+      ]
+    },
+    {
+      "trip_id": "T032",
+      "name": "The Quiet Harbour",
+      "description": "A river tour trip from Quay Wall, Harbourwyn, to see the old mills. Warm clothes are a good idea. It takes 75 minutes.",
+      "trip_type": "River tour",
+      "features": [
+        "guided",
+        "accessible"
+      ],
+      "departure": {
+        "pier": "Quay Wall",
+        "town": "Harbourwyn",
+        "parking": true
+      },
+      "first_run_year": 2005,
+      "duration_minutes": 75,
+      "price_pounds": 29.13,
+      "bookings_this_season": 892,
+      "last_inspected": {
+        "$date": "2026-02-01T00:00:00Z"
+      },
+      "running_this_week": true,
+      "operator": "OP03",
+      "reviews": [
+        {
+          "passenger": "Riley",
+          "rating": 5
+        },
+        {
+          "passenger": "Quinn",
+          "rating": 4
+        },
+        {
+          "passenger": "Casey",
+          "rating": 3
+        }
+      ]
+    },
+    {
+      "trip_id": "T033",
+      "name": "Wild Coast Trip",
+      "description": "A sunset cruise trip from Bridge Landing, Saltmere, to see the sunset over the bay. Tea is served on board. It takes 105 minutes.",
+      "trip_type": "Sunset cruise",
+      "features": [
+        "accessible",
+        "lighthouse"
+      ],
+      "departure": {
+        "pier": "Bridge Landing",
+        "town": "Saltmere",
+        "parking": false
+      },
+      "first_run_year": 2020,
+      "duration_minutes": 105,
+      "price_pounds": 45.49,
+      "bookings_this_season": 1315,
+      "last_inspected": {
+        "$date": "2025-07-03T00:00:00Z"
+      },
+      "running_this_week": true,
+      "operator": "OP02",
+      "reviews": [
+        {
+          "passenger": "Skyler",
+          "rating": 4
+        },
+        {
+          "passenger": "Jordan",
+          "rating": 5
+        },
+        {
+          "passenger": "Harper",
+          "rating": 3
+        },
+        {
+          "passenger": "Taylor",
+          "rating": 2
+        },
+        {
+          "passenger": "Sam",
+          "rating": 3
+        }
+      ]
+    },
+    {
+      "trip_id": "T034",
+      "name": "Harbour Voyage",
+      "description": "A sightseeing trip from Quay Wall, Saltmere, to see the old harbour. Children love it. It takes 2 hours.",
+      "trip_type": "Sightseeing",
+      "features": [
+        "castle",
+        "lighthouse",
+        "accessible",
+        "toilets"
+      ],
+      "departure": {
+        "pier": "Quay Wall",
+        "town": "Saltmere",
+        "parking": false
+      },
+      "first_run_year": 2012,
+      "duration_minutes": 120,
+      "price_pounds": 20.78,
+      "bookings_this_season": 1001,
+      "last_inspected": {
+        "$date": "2025-05-06T00:00:00Z"
+      },
+      "running_this_week": true,
+      "operator": "OP02",
+      "reviews": [
+        {
+          "passenger": "Riley",
+          "rating": 4
+        },
+        {
+          "passenger": "Casey",
+          "rating": 3
+        },
+        {
+          "passenger": "Jordan",
+          "rating": 3
+        }
+      ]
+    },
+    {
+      "trip_id": "T035",
+      "name": "Old Headland Trip",
+      "description": "A sunset cruise trip from Bridge Landing, Strandmore, to see the evening light on the cliffs. Warm clothes are a good idea. It takes 90 minutes.",
+      "trip_type": "Sunset cruise",
+      "features": [
+        "toilets",
+        "lighthouse",
+        "cafe",
+        "accessible"
+      ],
+      "departure": {
+        "pier": "Bridge Landing",
+        "town": "Strandmore",
+        "parking": true
+      },
+      "first_run_year": 2005,
+      "duration_minutes": 90,
+      "price_pounds": 22.34,
+      "bookings_this_season": 2617,
+      "last_inspected": {
+        "$date": "2025-03-14T00:00:00Z"
+      },
+      "running_this_week": false,
+      "operator": "OP07",
+      "reviews": [
+        {
+          "passenger": "Avery",
+          "rating": 5
+        },
+        {
+          "passenger": "Skyler",
+          "rating": 4
+        },
+        {
+          "passenger": "Morgan",
+          "rating": 3
+        }
+      ]
+    },
+    {
+      "trip_id": "T036",
+      "name": "Blue Coast Trip",
+      "description": "A island hop trip from Slipway, Marrowby, to see an island with a ruined chapel. Tea is served on board. It takes 4 hours.",
+      "trip_type": "Island hop",
+      "features": [
+        "dog-friendly",
+        "puffins",
+        "picnic",
+        "toilets"
+      ],
+      "departure": {
+        "pier": "Slipway",
+        "town": "Marrowby",
+        "parking": false
+      },
+      "first_run_year": 2014,
+      "duration_minutes": 240,
+      "price_pounds": 57.8,
+      "bookings_this_season": 1810,
+      "last_inspected": {
+        "$date": "2025-11-27T00:00:00Z"
+      },
+      "running_this_week": true,
+      "operator": "OP05",
+      "reviews": [
+        {
+          "passenger": "Sam",
+          "rating": 3
+        },
+        {
+          "passenger": "Avery",
+          "rating": 5
+        }
+      ],
+      "award": {
+        "name": "Best Day Out",
+        "year": 2015
+      }
+    },
+    {
+      "trip_id": "T037",
+      "name": "Evening Point Trip",
+      "description": "A fishing trip from Slipway, Glenmarra, to see the deep-water banks. Booking is advised. It takes 270 minutes.",
+      "trip_type": "Fishing",
+      "features": [
+        "dog-friendly",
+        "toilets",
+        "cafe"
+      ],
+      "departure": {
+        "pier": "Slipway",
+        "town": "Glenmarra",
+        "parking": false
+      },
+      "first_run_year": 2010,
+      "duration_minutes": 270,
+      "price_pounds": 65.54,
+      "bookings_this_season": 715,
+      "last_inspected": {
+        "$date": "2026-10-18T00:00:00Z"
+      },
+      "running_this_week": true,
+      "operator": "OP04",
+      "reviews": [
+        {
+          "passenger": "Jordan",
+          "rating": 2
+        },
+        {
+          "passenger": "Sam",
+          "rating": 3
+        }
+      ]
+    },
+    {
+      "trip_id": "T038",
+      "name": "Point Tour",
+      "description": "A sightseeing trip from East Jetty, Saltmere, to see the town from the water. Booking is advised. It takes 90 minutes.",
+      "trip_type": "Sightseeing",
+      "features": [
+        "family",
+        "cafe"
+      ],
+      "departure": {
+        "pier": "East Jetty",
+        "town": "Saltmere",
+        "parking": false
+      },
+      "first_run_year": 2018,
+      "duration_minutes": 90,
+      "price_pounds": 11.03,
+      "bookings_this_season": 2308,
+      "last_inspected": {
+        "$date": "2025-03-24T00:00:00Z"
+      },
+      "running_this_week": false,
+      "operator": "OP02",
+      "reviews": [
+        {
+          "passenger": "Jamie",
+          "rating": 5
+        },
+        {
+          "passenger": "Morgan",
+          "rating": 5
+        }
+      ],
+      "award": {
+        "name": "Visitor Choice",
+        "year": 2021
+      }
+    },
+    {
+      "trip_id": "T039",
+      "name": "The Little Sound",
+      "description": "A island hop trip from North Pier, Harbourwyn, to see an island with a ruined chapel. Children love it. It takes 270 minutes.",
+      "trip_type": "Island hop",
+      "features": [
+        "lighthouse",
+        "cafe"
+      ],
+      "departure": {
+        "pier": "North Pier",
+        "town": "Harbourwyn",
+        "parking": true
+      },
+      "first_run_year": 2018,
+      "duration_minutes": 270,
+      "price_pounds": 29.36,
+      "bookings_this_season": 320,
+      "last_inspected": {
+        "$date": "2025-12-17T00:00:00Z"
+      },
+      "running_this_week": false,
+      "operator": "OP03",
+      "reviews": [
+        {
+          "passenger": "Skyler",
+          "rating": 3
+        },
+        {
+          "passenger": "Casey",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "trip_id": "T040",
+      "name": "Coast Run",
+      "description": "A sightseeing trip from Bridge Landing, Marrowby, to see the old harbour. Children love it. It takes 105 minutes.",
+      "trip_type": "Sightseeing",
+      "features": [
+        "cafe",
+        "castle",
+        "accessible",
+        "toilets"
+      ],
+      "departure": {
+        "pier": "Bridge Landing",
+        "town": "Marrowby",
+        "parking": true
+      },
+      "first_run_year": 2022,
+      "duration_minutes": 105,
+      "price_pounds": 27.49,
+      "bookings_this_season": 470,
+      "last_inspected": {
+        "$date": "2025-01-22T00:00:00Z"
+      },
+      "running_this_week": false,
+      "operator": "OP05",
+      "reviews": [
+        {
+          "passenger": "Drew",
+          "rating": 3
+        },
+        {
+          "passenger": "Harper",
+          "rating": 5
+        },
+        {
+          "passenger": "Skyler",
+          "rating": 4
+        },
+        {
+          "passenger": "Jamie",
+          "rating": 3
+        }
+      ]
+    },
+    {
+      "trip_id": "T041",
+      "name": "The Little Islands",
+      "description": "A wildlife trip from East Jetty, Saltmere, to see puffins on the cliffs. Tea is served on board. It takes 90 minutes.",
+      "trip_type": "Wildlife",
+      "features": [
+        "accessible",
+        "toilets",
+        "seals",
+        "guided"
+      ],
+      "departure": {
+        "pier": "East Jetty",
+        "town": "Saltmere",
+        "parking": true
+      },
+      "first_run_year": 2007,
+      "duration_minutes": 90,
+      "price_pounds": 29.69,
+      "bookings_this_season": 2532,
+      "last_inspected": {
+        "$date": "2026-02-11T00:00:00Z"
+      },
+      "running_this_week": true,
+      "operator": "OP02",
+      "reviews": [
+        {
+          "passenger": "Avery",
+          "rating": 3
+        },
+        {
+          "passenger": "Skyler",
+          "rating": 4
+        },
+        {
+          "passenger": "Jamie",
+          "rating": 2
+        },
+        {
+          "passenger": "Harper",
+          "rating": 4
+        },
+        {
+          "passenger": "Riley",
+          "rating": 3
+        },
+        {
+          "passenger": "Jordan",
+          "rating": 4
+        }
+      ]
+    },
+    {
+      "trip_id": "T042",
+      "name": "Morning River Trip",
+      "description": "A fishing trip from North Pier, Harbourwyn, to see mackerel. Warm clothes are a good idea. It takes 210 minutes.",
+      "trip_type": "Fishing",
+      "features": [
+        "toilets",
+        "dog-friendly"
+      ],
+      "departure": {
+        "pier": "North Pier",
+        "town": "Harbourwyn",
+        "parking": false
+      },
+      "first_run_year": 2023,
+      "duration_minutes": 210,
+      "price_pounds": 58.54,
+      "bookings_this_season": 2072,
+      "last_inspected": {
+        "$date": "2025-01-02T00:00:00Z"
+      },
+      "running_this_week": false,
+      "operator": "OP03",
+      "reviews": [
+        {
+          "passenger": "Sam",
+          "rating": 4
+        }
+      ]
+    },
+    {
+      "trip_id": "T043",
+      "name": "Lighthouse Cruise",
+      "description": "A island hop trip from Bridge Landing, Marrowby, to see two small islands. Booking is advised. It takes 165 minutes.",
+      "trip_type": "Island hop",
+      "features": [
+        "cafe",
+        "family",
+        "dog-friendly",
+        "puffins"
+      ],
+      "departure": {
+        "pier": "Bridge Landing",
+        "town": "Marrowby",
+        "parking": true
+      },
+      "first_run_year": 2003,
+      "duration_minutes": 165,
+      "price_pounds": 42.62,
+      "bookings_this_season": 2753,
+      "last_inspected": {
+        "$date": "2026-07-24T00:00:00Z"
+      },
+      "running_this_week": true,
+      "operator": "OP05",
+      "reviews": [
+        {
+          "passenger": "Skyler",
+          "rating": 3
+        },
+        {
+          "passenger": "Quinn",
+          "rating": 3
+        },
+        {
+          "passenger": "Alex",
+          "rating": 5
+        },
+        {
+          "passenger": "Jamie",
+          "rating": 4
+        },
+        {
+          "passenger": "Riley",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "trip_id": "T044",
+      "name": "Morning Harbour Trip",
+      "description": "A sunset cruise trip from Harbour Steps, Kilbrook, to see the evening light on the cliffs. Weather permitting. It takes 90 minutes.",
+      "trip_type": "Sunset cruise",
+      "features": [
+        "castle",
+        "cafe"
+      ],
+      "departure": {
+        "pier": "Harbour Steps",
+        "town": "Kilbrook",
+        "parking": false
+      },
+      "first_run_year": 2013,
+      "duration_minutes": 90,
+      "price_pounds": 47.83,
+      "bookings_this_season": 2384,
+      "last_inspected": {
+        "$date": "2026-04-18T00:00:00Z"
+      },
+      "running_this_week": true,
+      "operator": "OP01",
+      "reviews": [
+        {
+          "passenger": "Taylor",
+          "rating": 5
+        },
+        {
+          "passenger": "Harper",
+          "rating": 5
+        },
+        {
+          "passenger": "Sam",
+          "rating": 3
+        }
+      ]
+    },
+    {
+      "trip_id": "T045",
+      "name": "Headland Cruise",
+      "description": "A sunset cruise trip from Harbour Steps, Harbourwyn, to see the evening light on the cliffs. Warm clothes are a good idea. It takes 2 hours.",
+      "trip_type": "Sunset cruise",
+      "features": [
+        "accessible",
+        "lighthouse",
+        "toilets"
+      ],
+      "departure": {
+        "pier": "Harbour Steps",
+        "town": "Harbourwyn",
+        "parking": false
+      },
+      "first_run_year": 2001,
+      "duration_minutes": 120,
+      "price_pounds": 39.18,
+      "bookings_this_season": 1821,
+      "last_inspected": {
+        "$date": "2025-06-25T00:00:00Z"
+      },
+      "running_this_week": true,
+      "operator": "OP03",
+      "reviews": [
+        {
+          "passenger": "Casey",
+          "rating": 3
+        },
+        {
+          "passenger": "Alex",
+          "rating": 4
+        },
+        {
+          "passenger": "Jordan",
+          "rating": 5
+        },
+        {
+          "passenger": "Sam",
+          "rating": 4
+        },
+        {
+          "passenger": "Skyler",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "trip_id": "T046",
+      "name": "Old Coast Trip",
+      "description": "A sunset cruise trip from Harbour Steps, Glenmarra, to see the evening light on the cliffs. Warm clothes are a good idea. It takes 75 minutes.",
+      "trip_type": "Sunset cruise",
+      "features": [
+        "castle",
+        "cafe"
+      ],
+      "departure": {
+        "pier": "Harbour Steps",
+        "town": "Glenmarra",
+        "parking": false
+      },
+      "first_run_year": 2011,
+      "duration_minutes": 75,
+      "price_pounds": 21.89,
+      "bookings_this_season": 2827,
+      "last_inspected": {
+        "$date": "2025-02-20T00:00:00Z"
+      },
+      "running_this_week": false,
+      "operator": "OP04",
+      "reviews": [
+        {
+          "passenger": "Harper",
+          "rating": 4
+        }
+      ],
+      "award": {
+        "name": "Best Day Out",
+        "year": 2012
+      }
+    },
+    {
+      "trip_id": "T047",
+      "name": "Islands Tour",
+      "description": "A sightseeing trip from East Jetty, Strandmore, to see the castle walls. Children love it. It takes 45 minutes.",
+      "trip_type": "Sightseeing",
+      "features": [
+        "toilets",
+        "lighthouse",
+        "accessible",
+        "cafe"
+      ],
+      "departure": {
+        "pier": "East Jetty",
+        "town": "Strandmore",
+        "parking": true
+      },
+      "first_run_year": 2000,
+      "duration_minutes": 45,
+      "price_pounds": 12.7,
+      "bookings_this_season": 181,
+      "last_inspected": {
+        "$date": "2025-03-17T00:00:00Z"
+      },
+      "running_this_week": true,
+      "operator": "OP07",
+      "reviews": [
+        {
+          "passenger": "Sam",
+          "rating": 2
+        },
+        {
+          "passenger": "Harper",
+          "rating": 4
+        }
+      ]
+    },
+    {
+      "trip_id": "T048",
+      "name": "Cliffs Cruise",
+      "description": "A wildlife trip from North Pier, Glenmarra, to see dolphins in the bay. Booking is advised. It takes 150 minutes.",
+      "trip_type": "Wildlife",
+      "features": [
+        "family",
+        "seals",
+        "guided"
+      ],
+      "departure": {
+        "pier": "North Pier",
+        "town": "Glenmarra",
+        "parking": true
+      },
+      "first_run_year": 2020,
+      "duration_minutes": 150,
+      "price_pounds": 40.29,
+      "bookings_this_season": 2398,
+      "last_inspected": {
+        "$date": "2026-01-02T00:00:00Z"
+      },
+      "running_this_week": true,
+      "operator": "OP04",
+      "reviews": [
+        {
+          "passenger": "Drew",
+          "rating": 3
+        },
+        {
+          "passenger": "Rowan",
+          "rating": 5
+        },
+        {
+          "passenger": "Alex",
+          "rating": 4
+        },
+        {
+          "passenger": "Sam",
+          "rating": 5
+        },
+        {
+          "passenger": "Taylor",
+          "rating": 4
+        },
+        {
+          "passenger": "Quinn",
+          "rating": 4
+        }
+      ]
+    },
+    {
+      "trip_id": "T049",
+      "name": "Bay Tour",
+      "description": "A sightseeing trip from Harbour Steps, Strandmore, to see the old harbour. Warm clothes are a good idea. It takes 45 minutes.",
+      "trip_type": "Sightseeing",
+      "features": [
+        "family",
+        "toilets"
+      ],
+      "departure": {
+        "pier": "Harbour Steps",
+        "town": "Strandmore",
+        "parking": false
+      },
+      "first_run_year": 2025,
+      "duration_minutes": 45,
+      "price_pounds": 25.45,
+      "bookings_this_season": 1078,
+      "last_inspected": {
+        "$date": "2025-05-26T00:00:00Z"
+      },
+      "running_this_week": false,
+      "operator": "OP07",
+      "reviews": [
+        {
+          "passenger": "Taylor",
+          "rating": 4
+        },
+        {
+          "passenger": "Harper",
+          "rating": 3
+        },
+        {
+          "passenger": "Jamie",
+          "rating": 5
+        },
+        {
+          "passenger": "Jordan",
+          "rating": 3
+        },
+        {
+          "passenger": "Sam",
+          "rating": 2
+        },
+        {
+          "passenger": "Drew",
+          "rating": 4
+        }
+      ]
+    },
+    {
+      "trip_id": "T050",
+      "name": "Golden Point Trip",
+      "description": "A sunset cruise trip from Bridge Landing, Saltmere, to see the sunset over the bay. Weather permitting. It takes 2 hours.",
+      "trip_type": "Sunset cruise",
+      "features": [
+        "accessible",
+        "toilets",
+        "castle",
+        "cafe"
+      ],
+      "departure": {
+        "pier": "Bridge Landing",
+        "town": "Saltmere",
+        "parking": false
+      },
+      "first_run_year": 2023,
+      "duration_minutes": 120,
+      "price_pounds": 45.98,
+      "bookings_this_season": 658,
+      "last_inspected": {
+        "$date": "2026-03-31T00:00:00Z"
+      },
+      "running_this_week": true,
+      "operator": "OP02",
+      "reviews": [
+        {
+          "passenger": "Riley",
+          "rating": 5
+        }
+      ],
+      "award": {
+        "name": "Green Tourism",
+        "year": 2026
+      }
+    },
+    {
+      "trip_id": "T051",
+      "name": "Blue Point Trip",
+      "description": "A fishing trip from Bridge Landing, Marrowby, to see the deep-water banks. Weather permitting. It takes 270 minutes.",
+      "trip_type": "Fishing",
+      "features": [
+        "dog-friendly",
+        "guided",
+        "cafe"
+      ],
+      "departure": {
+        "pier": "Bridge Landing",
+        "town": "Marrowby",
+        "parking": false
+      },
+      "first_run_year": 2014,
+      "duration_minutes": 270,
+      "price_pounds": 52.95,
+      "bookings_this_season": 618,
+      "last_inspected": {
+        "$date": "2026-08-28T00:00:00Z"
+      },
+      "running_this_week": true,
+      "operator": "OP05",
+      "reviews": [
+        {
+          "passenger": "Alex",
+          "rating": 4
+        },
+        {
+          "passenger": "Morgan",
+          "rating": 4
+        },
+        {
+          "passenger": "Casey",
+          "rating": 3
+        },
+        {
+          "passenger": "Jamie",
+          "rating": 4
+        },
+        {
+          "passenger": "Quinn",
+          "rating": 2
+        },
+        {
+          "passenger": "Avery",
+          "rating": 4
+        }
+      ]
+    },
+    {
+      "trip_id": "T052",
+      "name": "The Blue Islands",
+      "description": "A fishing trip from North Pier, Harbourwyn, to see mackerel. Booking is advised. It takes 2 hours.",
+      "trip_type": "Fishing",
+      "features": [
+        "dog-friendly",
+        "cafe",
+        "guided",
+        "toilets"
+      ],
+      "departure": {
+        "pier": "North Pier",
+        "town": "Harbourwyn",
+        "parking": true
+      },
+      "first_run_year": 2018,
+      "duration_minutes": 120,
+      "price_pounds": 37.05,
+      "bookings_this_season": 778,
+      "last_inspected": {
+        "$date": "2026-07-15T00:00:00Z"
+      },
+      "running_this_week": true,
+      "operator": "OP03",
+      "reviews": [
+        {
+          "passenger": "Taylor",
+          "rating": 4
+        },
+        {
+          "passenger": "Morgan",
+          "rating": 4
+        },
+        {
+          "passenger": "Riley",
+          "rating": 5
+        }
+      ],
+      "award": {
+        "name": "Safe Boat",
+        "year": 2020
+      }
+    },
+    {
+      "trip_id": "T053",
+      "name": "The Quiet Sound",
+      "description": "A sunset cruise trip from East Jetty, Oakhaven, to see the evening light on the cliffs. Booking is advised. It takes 90 minutes.",
+      "trip_type": "Sunset cruise",
+      "features": [
+        "accessible",
+        "toilets",
+        "castle",
+        "lighthouse"
+      ],
+      "departure": {
+        "pier": "East Jetty",
+        "town": "Oakhaven",
+        "parking": true
+      },
+      "first_run_year": 2023,
+      "duration_minutes": 90,
+      "price_pounds": 40.32,
+      "bookings_this_season": 2541,
+      "last_inspected": {
+        "$date": "2025-06-08T00:00:00Z"
+      },
+      "running_this_week": false,
+      "operator": "OP06",
+      "reviews": [
+        {
+          "passenger": "Quinn",
+          "rating": 4
+        },
+        {
+          "passenger": "Rowan",
+          "rating": 4
+        },
+        {
+          "passenger": "Harper",
+          "rating": 4
+        },
+        {
+          "passenger": "Morgan",
+          "rating": 4
+        },
+        {
+          "passenger": "Alex",
+          "rating": 2
+        },
+        {
+          "passenger": "Drew",
+          "rating": 2
+        }
+      ]
+    },
+    {
+      "trip_id": "T054",
+      "name": "The Grand River",
+      "description": "A sunset cruise trip from Bridge Landing, Saltmere, to see the evening light on the cliffs. Children love it. It takes 60 minutes.",
+      "trip_type": "Sunset cruise",
+      "features": [
+        "accessible",
+        "lighthouse"
+      ],
+      "departure": {
+        "pier": "Bridge Landing",
+        "town": "Saltmere",
+        "parking": true
+      },
+      "first_run_year": 2018,
+      "duration_minutes": 60,
+      "price_pounds": 40.25,
+      "bookings_this_season": 965,
+      "last_inspected": {
+        "$date": "2025-02-27T00:00:00Z"
+      },
+      "running_this_week": false,
+      "operator": "OP02",
+      "reviews": [
+        {
+          "passenger": "Morgan",
+          "rating": 3
+        },
+        {
+          "passenger": "Drew",
+          "rating": 4
+        },
+        {
+          "passenger": "Jordan",
+          "rating": 3
+        },
+        {
+          "passenger": "Jamie",
+          "rating": 5
+        },
+        {
+          "passenger": "Riley",
+          "rating": 4
+        }
+      ]
+    },
+    {
+      "trip_id": "T055",
+      "name": "The Silver River",
+      "description": "A sightseeing trip from Slipway, Oakhaven, to see the lighthouse. Booking is advised. It takes 90 minutes.",
+      "trip_type": "Sightseeing",
+      "features": [
+        "accessible",
+        "dog-friendly"
+      ],
+      "departure": {
+        "pier": "Slipway",
+        "town": "Oakhaven",
+        "parking": false
+      },
+      "first_run_year": 2025,
+      "duration_minutes": 90,
+      "price_pounds": 18.27,
+      "bookings_this_season": 1021,
+      "last_inspected": {
+        "$date": "2026-02-13T00:00:00Z"
+      },
+      "running_this_week": true,
+      "operator": "OP06",
+      "reviews": [
+        {
+          "passenger": "Avery",
+          "rating": 4
+        }
+      ]
+    },
+    {
+      "trip_id": "T056",
+      "name": "The Evening Islands",
+      "description": "A river tour trip from Quay Wall, Kilbrook, to see the river bridges. Tea is served on board. It takes 45 minutes.",
+      "trip_type": "River tour",
+      "features": [
+        "guided",
+        "dog-friendly"
+      ],
+      "departure": {
+        "pier": "Quay Wall",
+        "town": "Kilbrook",
+        "parking": true
+      },
+      "first_run_year": 2005,
+      "duration_minutes": 45,
+      "price_pounds": 12.43,
+      "bookings_this_season": 162,
+      "last_inspected": {
+        "$date": "2026-02-18T00:00:00Z"
+      },
+      "running_this_week": true,
+      "operator": "OP01",
+      "reviews": [
+        {
+          "passenger": "Casey",
+          "rating": 2
+        }
+      ]
+    },
+    {
+      "trip_id": "T057",
+      "name": "The Old Headland",
+      "description": "A island hop trip from East Jetty, Glenmarra, to see two small islands. Children love it. It takes 3 hours.",
+      "trip_type": "Island hop",
+      "features": [
+        "lighthouse",
+        "toilets",
+        "family",
+        "cafe"
+      ],
+      "departure": {
+        "pier": "East Jetty",
+        "town": "Glenmarra",
+        "parking": false
+      },
+      "first_run_year": 2015,
+      "duration_minutes": 180,
+      "price_pounds": 47.51,
+      "bookings_this_season": 1228,
+      "last_inspected": {
+        "$date": "2026-07-07T00:00:00Z"
+      },
+      "running_this_week": false,
+      "operator": "OP04",
+      "reviews": [
+        {
+          "passenger": "Avery",
+          "rating": 3
+        },
+        {
+          "passenger": "Quinn",
+          "rating": 3
+        },
+        {
+          "passenger": "Morgan",
+          "rating": 4
+        },
+        {
+          "passenger": "Drew",
+          "rating": 4
+        }
+      ]
+    },
+    {
+      "trip_id": "T058",
+      "name": "The Wild Bay",
+      "description": "A island hop trip from Quay Wall, Marrowby, to see an island with a ruined chapel. Weather permitting. It takes 195 minutes.",
+      "trip_type": "Island hop",
+      "features": [
+        "family",
+        "picnic",
+        "lighthouse"
+      ],
+      "departure": {
+        "pier": "Quay Wall",
+        "town": "Marrowby",
+        "parking": true
+      },
+      "first_run_year": 2010,
+      "duration_minutes": 195,
+      "price_pounds": 35.73,
+      "bookings_this_season": 1478,
+      "last_inspected": {
+        "$date": "2025-11-18T00:00:00Z"
+      },
+      "running_this_week": true,
+      "operator": "OP05",
+      "reviews": [
+        {
+          "passenger": "Jamie",
+          "rating": 3
+        },
+        {
+          "passenger": "Casey",
+          "rating": 5
+        },
+        {
+          "passenger": "Morgan",
+          "rating": 2
+        },
+        {
+          "passenger": "Riley",
+          "rating": 2
+        },
+        {
+          "passenger": "Rowan",
+          "rating": 2
+        },
+        {
+          "passenger": "Skyler",
+          "rating": 2
+        }
+      ]
+    },
+    {
+      "trip_id": "T059",
+      "name": "Old Point Trip",
+      "description": "A sightseeing trip from North Pier, Strandmore, to see the castle walls. Warm clothes are a good idea. It takes 75 minutes.",
+      "trip_type": "Sightseeing",
+      "features": [
+        "family",
+        "castle",
+        "cafe",
+        "lighthouse"
+      ],
+      "departure": {
+        "pier": "North Pier",
+        "town": "Strandmore",
+        "parking": true
+      },
+      "first_run_year": 2007,
+      "duration_minutes": 75,
+      "price_pounds": 15.82,
+      "bookings_this_season": 1958,
+      "last_inspected": {
+        "$date": "2026-07-25T00:00:00Z"
+      },
+      "running_this_week": false,
+      "operator": "OP07",
+      "reviews": [
+        {
+          "passenger": "Drew",
+          "rating": 3
+        },
+        {
+          "passenger": "Alex",
+          "rating": 4
+        }
+      ]
+    },
+    {
+      "trip_id": "T060",
+      "name": "Lighthouse Tour",
+      "description": "A sunset cruise trip from North Pier, Glenmarra, to see the sunset over the bay. Weather permitting. It takes 2 hours.",
+      "trip_type": "Sunset cruise",
+      "features": [
+        "castle",
+        "lighthouse",
+        "toilets"
+      ],
+      "departure": {
+        "pier": "North Pier",
+        "town": "Glenmarra",
+        "parking": true
+      },
+      "first_run_year": 2022,
+      "duration_minutes": 120,
+      "price_pounds": 30.36,
+      "bookings_this_season": 2480,
+      "last_inspected": {
+        "$date": "2026-05-26T00:00:00Z"
+      },
+      "running_this_week": false,
+      "operator": "OP04",
+      "reviews": [
+        {
+          "passenger": "Avery",
+          "rating": 4
+        },
+        {
+          "passenger": "Drew",
+          "rating": 3
+        },
+        {
+          "passenger": "Skyler",
+          "rating": 4
+        },
+        {
+          "passenger": "Morgan",
+          "rating": 4
+        },
+        {
+          "passenger": "Riley",
+          "rating": 3
+        }
+      ]
+    }
+  ],
+  "operators": [
+    {
+      "code": "OP01",
+      "name": "Kilbrook Ferries",
+      "town": "Kilbrook",
+      "founded": 1986,
+      "family_run": true
+    },
+    {
+      "code": "OP02",
+      "name": "Saltmere Sea Tours",
+      "town": "Saltmere",
+      "founded": 2003,
+      "family_run": false
+    },
+    {
+      "code": "OP03",
+      "name": "Harbourwyn Boats",
+      "town": "Harbourwyn",
+      "founded": 1994,
+      "family_run": true
+    },
+    {
+      "code": "OP04",
+      "name": "Glenmarra Cruises",
+      "town": "Glenmarra",
+      "founded": 2010,
+      "family_run": false
+    },
+    {
+      "code": "OP05",
+      "name": "Marrowby Marine",
+      "town": "Marrowby",
+      "founded": 1979,
+      "family_run": true
+    },
+    {
+      "code": "OP06",
+      "name": "Oakhaven River Co",
+      "town": "Oakhaven",
+      "founded": 2015,
+      "family_run": false
+    },
+    {
+      "code": "OP07",
+      "name": "Strandmore Charters",
+      "town": "Strandmore",
+      "founded": 1999,
+      "family_run": true
+    },
+    {
+      "code": "OP08",
+      "name": "Northwick Waterbus",
+      "town": "Northwick",
+      "founded": 2021,
+      "family_run": false
+    }
+  ],
+  "tickets": [
+    {
+      "ticket_id": "TK0001",
+      "trip_id": "T044",
+      "passenger": "Gareth Toal",
+      "travelled": {
+        "$date": "2025-04-12T00:00:00Z"
+      },
+      "seats": 1,
+      "weather": "Calm",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0002",
+      "trip_id": "T012",
+      "passenger": "Priya Templeton",
+      "travelled": {
+        "$date": "2025-04-14T00:00:00Z"
+      },
+      "seats": 6,
+      "weather": "Windy",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0003",
+      "trip_id": "T027",
+      "passenger": "Niall Neely",
+      "travelled": {
+        "$date": "2025-04-19T00:00:00Z"
+      },
+      "seats": 3,
+      "weather": "Rain",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0004",
+      "trip_id": "T055",
+      "passenger": "Liam Alcorn",
+      "travelled": {
+        "$date": "2025-04-20T00:00:00Z"
+      },
+      "seats": 4,
+      "weather": "Windy",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0005",
+      "trip_id": "T010",
+      "passenger": "Thomas Quigg",
+      "travelled": {
+        "$date": "2025-04-22T00:00:00Z"
+      },
+      "seats": 1,
+      "weather": "Choppy",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0006",
+      "trip_id": "T050",
+      "passenger": "Jack Usher",
+      "travelled": {
+        "$date": "2025-04-26T00:00:00Z"
+      },
+      "seats": 3,
+      "weather": "Windy",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0007",
+      "trip_id": "T023",
+      "passenger": "Eva Warnock",
+      "travelled": {
+        "$date": "2025-04-27T00:00:00Z"
+      },
+      "seats": 4,
+      "weather": "Calm",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0008",
+      "trip_id": "T050",
+      "passenger": "Tom Beattie",
+      "travelled": {
+        "$date": "2025-04-27T00:00:00Z"
+      },
+      "seats": 5,
+      "weather": "Choppy",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0009",
+      "trip_id": "T036",
+      "passenger": "Jade McKeown",
+      "travelled": {
+        "$date": "2025-04-29T00:00:00Z"
+      },
+      "seats": 4,
+      "weather": "Calm",
+      "on_time": false
+    },
+    {
+      "ticket_id": "TK0010",
+      "trip_id": "T018",
+      "passenger": "Dearbhla Kowalski",
+      "travelled": {
+        "$date": "2025-05-02T00:00:00Z"
+      },
+      "seats": 1,
+      "weather": "Choppy",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0011",
+      "trip_id": "T012",
+      "passenger": "Daniel Leckey",
+      "travelled": {
+        "$date": "2025-05-07T00:00:00Z"
+      },
+      "seats": 4,
+      "weather": "Calm",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0012",
+      "trip_id": "T020",
+      "passenger": "Jade Toal",
+      "travelled": {
+        "$date": "2025-05-08T00:00:00Z"
+      },
+      "seats": 1,
+      "weather": "Calm",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0013",
+      "trip_id": "T050",
+      "passenger": "Conor Santos",
+      "travelled": {
+        "$date": "2025-05-22T00:00:00Z"
+      },
+      "seats": 5,
+      "weather": "Choppy",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0014",
+      "trip_id": "T001",
+      "passenger": "Ben Cathcart",
+      "travelled": {
+        "$date": "2025-05-23T00:00:00Z"
+      },
+      "seats": 5,
+      "weather": "Calm",
+      "on_time": false
+    },
+    {
+      "ticket_id": "TK0015",
+      "trip_id": "T058",
+      "passenger": "Liam Santos",
+      "travelled": {
+        "$date": "2025-05-23T00:00:00Z"
+      },
+      "seats": 2,
+      "weather": "Choppy",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0016",
+      "trip_id": "T037",
+      "passenger": "Ethan Beattie",
+      "travelled": {
+        "$date": "2025-06-01T00:00:00Z"
+      },
+      "seats": 3,
+      "weather": "Choppy",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0017",
+      "trip_id": "T039",
+      "passenger": "Freya Sloan",
+      "travelled": {
+        "$date": "2025-06-02T00:00:00Z"
+      },
+      "seats": 3,
+      "weather": "Choppy",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0018",
+      "trip_id": "T010",
+      "passenger": "Lena Dorrian",
+      "travelled": {
+        "$date": "2025-06-04T00:00:00Z"
+      },
+      "seats": 6,
+      "weather": "Rain",
+      "on_time": false
+    },
+    {
+      "ticket_id": "TK0019",
+      "trip_id": "T047",
+      "passenger": "Jack Usher",
+      "travelled": {
+        "$date": "2025-06-09T00:00:00Z"
+      },
+      "seats": 2,
+      "weather": "Calm",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0020",
+      "trip_id": "T060",
+      "passenger": "Chloe Beattie",
+      "travelled": {
+        "$date": "2025-06-13T00:00:00Z"
+      },
+      "seats": 6,
+      "weather": "Windy",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0021",
+      "trip_id": "T008",
+      "passenger": "Hugo Dorrian",
+      "travelled": {
+        "$date": "2025-06-16T00:00:00Z"
+      },
+      "seats": 4,
+      "weather": "Rain",
+      "on_time": false
+    },
+    {
+      "ticket_id": "TK0022",
+      "trip_id": "T028",
+      "passenger": "Ethan Faloon",
+      "travelled": {
+        "$date": "2025-06-16T00:00:00Z"
+      },
+      "seats": 2,
+      "weather": "Choppy",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0023",
+      "trip_id": "T038",
+      "passenger": "Sophie Dorrian",
+      "travelled": {
+        "$date": "2025-06-24T00:00:00Z"
+      },
+      "seats": 6,
+      "weather": "Calm",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0024",
+      "trip_id": "T048",
+      "passenger": "Darius Agarwal",
+      "travelled": {
+        "$date": "2025-07-03T00:00:00Z"
+      },
+      "seats": 5,
+      "weather": "Choppy",
+      "on_time": false
+    },
+    {
+      "ticket_id": "TK0025",
+      "trip_id": "T055",
+      "passenger": "Sophie Pollock",
+      "travelled": {
+        "$date": "2025-07-04T00:00:00Z"
+      },
+      "seats": 3,
+      "weather": "Calm",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0026",
+      "trip_id": "T004",
+      "passenger": "Ben Templeton",
+      "travelled": {
+        "$date": "2025-07-11T00:00:00Z"
+      },
+      "seats": 3,
+      "weather": "Calm",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0027",
+      "trip_id": "T004",
+      "passenger": "Beth Lavery",
+      "travelled": {
+        "$date": "2025-07-12T00:00:00Z"
+      },
+      "seats": 6,
+      "weather": "Calm",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0028",
+      "trip_id": "T044",
+      "passenger": "Noor Warnock",
+      "travelled": {
+        "$date": "2025-07-18T00:00:00Z"
+      },
+      "seats": 1,
+      "weather": "Rain",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0029",
+      "trip_id": "T017",
+      "passenger": "Leah Keery",
+      "travelled": {
+        "$date": "2025-07-22T00:00:00Z"
+      },
+      "seats": 3,
+      "weather": "Rain",
+      "on_time": false
+    },
+    {
+      "ticket_id": "TK0030",
+      "trip_id": "T007",
+      "passenger": "Amira Ennis",
+      "travelled": {
+        "$date": "2025-07-25T00:00:00Z"
+      },
+      "seats": 1,
+      "weather": "Calm",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0031",
+      "trip_id": "T027",
+      "passenger": "Isla Pollock",
+      "travelled": {
+        "$date": "2025-07-25T00:00:00Z"
+      },
+      "seats": 4,
+      "weather": "Calm",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0032",
+      "trip_id": "T054",
+      "passenger": "Mark Agarwal",
+      "travelled": {
+        "$date": "2025-07-29T00:00:00Z"
+      },
+      "seats": 5,
+      "weather": "Rain",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0033",
+      "trip_id": "T050",
+      "passenger": "Mateo Hanna",
+      "travelled": {
+        "$date": "2025-08-01T00:00:00Z"
+      },
+      "seats": 6,
+      "weather": "Windy",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0034",
+      "trip_id": "T052",
+      "passenger": "Victor Dorrian",
+      "travelled": {
+        "$date": "2025-08-07T00:00:00Z"
+      },
+      "seats": 6,
+      "weather": "Calm",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0035",
+      "trip_id": "T050",
+      "passenger": "Darius Quigg",
+      "travelled": {
+        "$date": "2025-08-08T00:00:00Z"
+      },
+      "seats": 1,
+      "weather": "Rain",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0036",
+      "trip_id": "T021",
+      "passenger": "Noor Warnock",
+      "travelled": {
+        "$date": "2025-08-12T00:00:00Z"
+      },
+      "seats": 4,
+      "weather": "Windy",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0037",
+      "trip_id": "T015",
+      "passenger": "Niall Keery",
+      "travelled": {
+        "$date": "2025-08-14T00:00:00Z"
+      },
+      "seats": 3,
+      "weather": "Calm",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0038",
+      "trip_id": "T041",
+      "passenger": "Sophie Sloan",
+      "travelled": {
+        "$date": "2025-08-15T00:00:00Z"
+      },
+      "seats": 5,
+      "weather": "Rain",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0039",
+      "trip_id": "T046",
+      "passenger": "Hannah Jamison",
+      "travelled": {
+        "$date": "2025-08-16T00:00:00Z"
+      },
+      "seats": 6,
+      "weather": "Calm",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0040",
+      "trip_id": "T017",
+      "passenger": "Nadia Santos",
+      "travelled": {
+        "$date": "2025-08-22T00:00:00Z"
+      },
+      "seats": 1,
+      "weather": "Rain",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0041",
+      "trip_id": "T046",
+      "passenger": "Victor Pollock",
+      "travelled": {
+        "$date": "2025-08-23T00:00:00Z"
+      },
+      "seats": 1,
+      "weather": "Calm",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0042",
+      "trip_id": "T038",
+      "passenger": "Fionn Agarwal",
+      "travelled": {
+        "$date": "2025-08-27T00:00:00Z"
+      },
+      "seats": 3,
+      "weather": "Calm",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0043",
+      "trip_id": "T018",
+      "passenger": "Mark Kowalski",
+      "travelled": {
+        "$date": "2025-08-29T00:00:00Z"
+      },
+      "seats": 5,
+      "weather": "Calm",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0044",
+      "trip_id": "T028",
+      "passenger": "Leah Jamison",
+      "travelled": {
+        "$date": "2025-09-10T00:00:00Z"
+      },
+      "seats": 6,
+      "weather": "Choppy",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0045",
+      "trip_id": "T045",
+      "passenger": "Owen Hanna",
+      "travelled": {
+        "$date": "2025-09-15T00:00:00Z"
+      },
+      "seats": 5,
+      "weather": "Calm",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0046",
+      "trip_id": "T034",
+      "passenger": "Jack Dempster",
+      "travelled": {
+        "$date": "2025-09-20T00:00:00Z"
+      },
+      "seats": 5,
+      "weather": "Rain",
+      "on_time": false
+    },
+    {
+      "ticket_id": "TK0047",
+      "trip_id": "T019",
+      "passenger": "Patrick Santos",
+      "travelled": {
+        "$date": "2025-09-21T00:00:00Z"
+      },
+      "seats": 5,
+      "weather": "Calm",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0048",
+      "trip_id": "T041",
+      "passenger": "Niall Dempster",
+      "travelled": {
+        "$date": "2025-09-26T00:00:00Z"
+      },
+      "seats": 6,
+      "weather": "Choppy",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0049",
+      "trip_id": "T038",
+      "passenger": "Chloe Okafor",
+      "travelled": {
+        "$date": "2025-10-01T00:00:00Z"
+      },
+      "seats": 5,
+      "weather": "Choppy",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0050",
+      "trip_id": "T009",
+      "passenger": "Gareth Toal",
+      "travelled": {
+        "$date": "2025-10-03T00:00:00Z"
+      },
+      "seats": 2,
+      "weather": "Rain",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0051",
+      "trip_id": "T032",
+      "passenger": "Callum Nowak",
+      "travelled": {
+        "$date": "2025-10-04T00:00:00Z"
+      },
+      "seats": 6,
+      "weather": "Rain",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0052",
+      "trip_id": "T018",
+      "passenger": "Darius Breen",
+      "travelled": {
+        "$date": "2025-10-07T00:00:00Z"
+      },
+      "seats": 1,
+      "weather": "Windy",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0053",
+      "trip_id": "T014",
+      "passenger": "Fionn Leckey",
+      "travelled": {
+        "$date": "2025-10-09T00:00:00Z"
+      },
+      "seats": 4,
+      "weather": "Rain",
+      "on_time": false
+    },
+    {
+      "ticket_id": "TK0054",
+      "trip_id": "T053",
+      "passenger": "Callum Jamison",
+      "travelled": {
+        "$date": "2025-10-09T00:00:00Z"
+      },
+      "seats": 4,
+      "weather": "Calm",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0055",
+      "trip_id": "T002",
+      "passenger": "Ben Wylie",
+      "travelled": {
+        "$date": "2025-10-11T00:00:00Z"
+      },
+      "seats": 4,
+      "weather": "Windy",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0056",
+      "trip_id": "T055",
+      "passenger": "Ryan Keery",
+      "travelled": {
+        "$date": "2025-10-11T00:00:00Z"
+      },
+      "seats": 3,
+      "weather": "Calm",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0057",
+      "trip_id": "T013",
+      "passenger": "Tara Greer",
+      "travelled": {
+        "$date": "2025-10-16T00:00:00Z"
+      },
+      "seats": 3,
+      "weather": "Windy",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0058",
+      "trip_id": "T030",
+      "passenger": "Gareth Wylie",
+      "travelled": {
+        "$date": "2025-10-16T00:00:00Z"
+      },
+      "seats": 5,
+      "weather": "Calm",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0059",
+      "trip_id": "T047",
+      "passenger": "Erin McKeown",
+      "travelled": {
+        "$date": "2025-10-21T00:00:00Z"
+      },
+      "seats": 3,
+      "weather": "Choppy",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0060",
+      "trip_id": "T059",
+      "passenger": "Dearbhla Lavery",
+      "travelled": {
+        "$date": "2025-10-26T00:00:00Z"
+      },
+      "seats": 6,
+      "weather": "Calm",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0061",
+      "trip_id": "T018",
+      "passenger": "Priya Pollock",
+      "travelled": {
+        "$date": "2025-10-27T00:00:00Z"
+      },
+      "seats": 5,
+      "weather": "Calm",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0062",
+      "trip_id": "T050",
+      "passenger": "Niall Kowalski",
+      "travelled": {
+        "$date": "2025-10-31T00:00:00Z"
+      },
+      "seats": 6,
+      "weather": "Calm",
+      "on_time": false
+    },
+    {
+      "ticket_id": "TK0063",
+      "trip_id": "T014",
+      "passenger": "Thomas Shields",
+      "travelled": {
+        "$date": "2025-11-01T00:00:00Z"
+      },
+      "seats": 5,
+      "weather": "Calm",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0064",
+      "trip_id": "T049",
+      "passenger": "Adam Hanna",
+      "travelled": {
+        "$date": "2025-11-10T00:00:00Z"
+      },
+      "seats": 3,
+      "weather": "Calm",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0065",
+      "trip_id": "T010",
+      "passenger": "Mateo Jamison",
+      "travelled": {
+        "$date": "2025-11-16T00:00:00Z"
+      },
+      "seats": 4,
+      "weather": "Choppy",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0066",
+      "trip_id": "T013",
+      "passenger": "Kate Alcorn",
+      "travelled": {
+        "$date": "2025-11-17T00:00:00Z"
+      },
+      "seats": 2,
+      "weather": "Rain",
+      "on_time": false
+    },
+    {
+      "ticket_id": "TK0067",
+      "trip_id": "T012",
+      "passenger": "Liam Ennis",
+      "travelled": {
+        "$date": "2025-11-29T00:00:00Z"
+      },
+      "seats": 3,
+      "weather": "Calm",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0068",
+      "trip_id": "T048",
+      "passenger": "Niall Orr",
+      "travelled": {
+        "$date": "2025-11-30T00:00:00Z"
+      },
+      "seats": 3,
+      "weather": "Rain",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0069",
+      "trip_id": "T038",
+      "passenger": "Patrick Hagan",
+      "travelled": {
+        "$date": "2025-12-05T00:00:00Z"
+      },
+      "seats": 2,
+      "weather": "Choppy",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0070",
+      "trip_id": "T021",
+      "passenger": "Kate Quigg",
+      "travelled": {
+        "$date": "2025-12-09T00:00:00Z"
+      },
+      "seats": 5,
+      "weather": "Choppy",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0071",
+      "trip_id": "T050",
+      "passenger": "Hannah Templeton",
+      "travelled": {
+        "$date": "2025-12-11T00:00:00Z"
+      },
+      "seats": 5,
+      "weather": "Calm",
+      "on_time": false
+    },
+    {
+      "ticket_id": "TK0072",
+      "trip_id": "T010",
+      "passenger": "Amira Templeton",
+      "travelled": {
+        "$date": "2025-12-13T00:00:00Z"
+      },
+      "seats": 3,
+      "weather": "Choppy",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0073",
+      "trip_id": "T016",
+      "passenger": "Jack Quigg",
+      "travelled": {
+        "$date": "2025-12-16T00:00:00Z"
+      },
+      "seats": 6,
+      "weather": "Rain",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0074",
+      "trip_id": "T025",
+      "passenger": "Jade Agarwal",
+      "travelled": {
+        "$date": "2025-12-23T00:00:00Z"
+      },
+      "seats": 1,
+      "weather": "Calm",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0075",
+      "trip_id": "T020",
+      "passenger": "Aoife Toal",
+      "travelled": {
+        "$date": "2026-01-01T00:00:00Z"
+      },
+      "seats": 2,
+      "weather": "Calm",
+      "on_time": false
+    },
+    {
+      "ticket_id": "TK0076",
+      "trip_id": "T057",
+      "passenger": "Jade Dempster",
+      "travelled": {
+        "$date": "2026-01-02T00:00:00Z"
+      },
+      "seats": 5,
+      "weather": "Calm",
+      "on_time": false
+    },
+    {
+      "ticket_id": "TK0077",
+      "trip_id": "T012",
+      "passenger": "Rachel McKeown",
+      "travelled": {
+        "$date": "2026-01-05T00:00:00Z"
+      },
+      "seats": 2,
+      "weather": "Windy",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0078",
+      "trip_id": "T038",
+      "passenger": "Fionn Hanna",
+      "travelled": {
+        "$date": "2026-01-09T00:00:00Z"
+      },
+      "seats": 3,
+      "weather": "Rain",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0079",
+      "trip_id": "T034",
+      "passenger": "Dearbhla Wylie",
+      "travelled": {
+        "$date": "2026-01-12T00:00:00Z"
+      },
+      "seats": 5,
+      "weather": "Calm",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0080",
+      "trip_id": "T060",
+      "passenger": "Mateo McKeown",
+      "travelled": {
+        "$date": "2026-01-12T00:00:00Z"
+      },
+      "seats": 3,
+      "weather": "Rain",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0081",
+      "trip_id": "T014",
+      "passenger": "Leah Ferris",
+      "travelled": {
+        "$date": "2026-01-14T00:00:00Z"
+      },
+      "seats": 1,
+      "weather": "Choppy",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0082",
+      "trip_id": "T048",
+      "passenger": "Liam Alcorn",
+      "travelled": {
+        "$date": "2026-01-15T00:00:00Z"
+      },
+      "seats": 4,
+      "weather": "Calm",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0083",
+      "trip_id": "T019",
+      "passenger": "Jade Usher",
+      "travelled": {
+        "$date": "2026-01-16T00:00:00Z"
+      },
+      "seats": 4,
+      "weather": "Windy",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0084",
+      "trip_id": "T027",
+      "passenger": "Jack Usher",
+      "travelled": {
+        "$date": "2026-01-18T00:00:00Z"
+      },
+      "seats": 5,
+      "weather": "Choppy",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0085",
+      "trip_id": "T019",
+      "passenger": "Eva Faloon",
+      "travelled": {
+        "$date": "2026-01-19T00:00:00Z"
+      },
+      "seats": 2,
+      "weather": "Windy",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0086",
+      "trip_id": "T022",
+      "passenger": "Rachel Okafor",
+      "travelled": {
+        "$date": "2026-01-21T00:00:00Z"
+      },
+      "seats": 3,
+      "weather": "Windy",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0087",
+      "trip_id": "T055",
+      "passenger": "Hannah Ennis",
+      "travelled": {
+        "$date": "2026-01-22T00:00:00Z"
+      },
+      "seats": 2,
+      "weather": "Calm",
+      "on_time": false
+    },
+    {
+      "ticket_id": "TK0088",
+      "trip_id": "T001",
+      "passenger": "Nadia Lavery",
+      "travelled": {
+        "$date": "2026-01-29T00:00:00Z"
+      },
+      "seats": 1,
+      "weather": "Calm",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0089",
+      "trip_id": "T018",
+      "passenger": "Hannah Kowalski",
+      "travelled": {
+        "$date": "2026-02-02T00:00:00Z"
+      },
+      "seats": 1,
+      "weather": "Rain",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0090",
+      "trip_id": "T012",
+      "passenger": "Mark Okafor",
+      "travelled": {
+        "$date": "2026-02-05T00:00:00Z"
+      },
+      "seats": 2,
+      "weather": "Calm",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0091",
+      "trip_id": "T045",
+      "passenger": "Sophie Shields",
+      "travelled": {
+        "$date": "2026-02-07T00:00:00Z"
+      },
+      "seats": 2,
+      "weather": "Calm",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0092",
+      "trip_id": "T027",
+      "passenger": "Jack Warnock",
+      "travelled": {
+        "$date": "2026-02-10T00:00:00Z"
+      },
+      "seats": 4,
+      "weather": "Calm",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0093",
+      "trip_id": "T008",
+      "passenger": "Darius Jamison",
+      "travelled": {
+        "$date": "2026-02-14T00:00:00Z"
+      },
+      "seats": 6,
+      "weather": "Calm",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0094",
+      "trip_id": "T042",
+      "passenger": "Hugo Nowak",
+      "travelled": {
+        "$date": "2026-02-18T00:00:00Z"
+      },
+      "seats": 4,
+      "weather": "Rain",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0095",
+      "trip_id": "T031",
+      "passenger": "Patrick Magill",
+      "travelled": {
+        "$date": "2026-02-19T00:00:00Z"
+      },
+      "seats": 6,
+      "weather": "Windy",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0096",
+      "trip_id": "T044",
+      "passenger": "Sean Wylie",
+      "travelled": {
+        "$date": "2026-02-22T00:00:00Z"
+      },
+      "seats": 1,
+      "weather": "Calm",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0097",
+      "trip_id": "T024",
+      "passenger": "Thomas Usher",
+      "travelled": {
+        "$date": "2026-02-26T00:00:00Z"
+      },
+      "seats": 1,
+      "weather": "Windy",
+      "on_time": false
+    },
+    {
+      "ticket_id": "TK0098",
+      "trip_id": "T005",
+      "passenger": "Dearbhla Wylie",
+      "travelled": {
+        "$date": "2026-03-06T00:00:00Z"
+      },
+      "seats": 3,
+      "weather": "Choppy",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0099",
+      "trip_id": "T005",
+      "passenger": "Chloe Ferris",
+      "travelled": {
+        "$date": "2026-03-10T00:00:00Z"
+      },
+      "seats": 2,
+      "weather": "Windy",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0100",
+      "trip_id": "T041",
+      "passenger": "Patrick Yeates",
+      "travelled": {
+        "$date": "2026-03-13T00:00:00Z"
+      },
+      "seats": 6,
+      "weather": "Choppy",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0101",
+      "trip_id": "T037",
+      "passenger": "Harry Warnock",
+      "travelled": {
+        "$date": "2026-03-16T00:00:00Z"
+      },
+      "seats": 2,
+      "weather": "Windy",
+      "on_time": false
+    },
+    {
+      "ticket_id": "TK0102",
+      "trip_id": "T042",
+      "passenger": "Gareth Dempster",
+      "travelled": {
+        "$date": "2026-03-17T00:00:00Z"
+      },
+      "seats": 1,
+      "weather": "Calm",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0103",
+      "trip_id": "T047",
+      "passenger": "Mateo Lavery",
+      "travelled": {
+        "$date": "2026-03-19T00:00:00Z"
+      },
+      "seats": 4,
+      "weather": "Calm",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0104",
+      "trip_id": "T015",
+      "passenger": "Hannah Gillen",
+      "travelled": {
+        "$date": "2026-03-23T00:00:00Z"
+      },
+      "seats": 1,
+      "weather": "Calm",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0105",
+      "trip_id": "T038",
+      "passenger": "Aoife Jamison",
+      "travelled": {
+        "$date": "2026-03-27T00:00:00Z"
+      },
+      "seats": 1,
+      "weather": "Calm",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0106",
+      "trip_id": "T014",
+      "passenger": "Sean Okafor",
+      "travelled": {
+        "$date": "2026-04-01T00:00:00Z"
+      },
+      "seats": 3,
+      "weather": "Choppy",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0107",
+      "trip_id": "T009",
+      "passenger": "Megan Wylie",
+      "travelled": {
+        "$date": "2026-04-03T00:00:00Z"
+      },
+      "seats": 2,
+      "weather": "Calm",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0108",
+      "trip_id": "T003",
+      "passenger": "Callum Ferris",
+      "travelled": {
+        "$date": "2026-04-06T00:00:00Z"
+      },
+      "seats": 3,
+      "weather": "Rain",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0109",
+      "trip_id": "T026",
+      "passenger": "Patrick Leckey",
+      "travelled": {
+        "$date": "2026-04-22T00:00:00Z"
+      },
+      "seats": 2,
+      "weather": "Calm",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0110",
+      "trip_id": "T048",
+      "passenger": "Tara Greer",
+      "travelled": {
+        "$date": "2026-04-22T00:00:00Z"
+      },
+      "seats": 4,
+      "weather": "Calm",
+      "on_time": false
+    },
+    {
+      "ticket_id": "TK0111",
+      "trip_id": "T023",
+      "passenger": "Megan Hanna",
+      "travelled": {
+        "$date": "2026-04-24T00:00:00Z"
+      },
+      "seats": 4,
+      "weather": "Calm",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0112",
+      "trip_id": "T004",
+      "passenger": "Kieran Keery",
+      "travelled": {
+        "$date": "2026-04-25T00:00:00Z"
+      },
+      "seats": 4,
+      "weather": "Windy",
+      "on_time": false
+    },
+    {
+      "ticket_id": "TK0113",
+      "trip_id": "T025",
+      "passenger": "Tara Lavery",
+      "travelled": {
+        "$date": "2026-04-26T00:00:00Z"
+      },
+      "seats": 6,
+      "weather": "Calm",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0114",
+      "trip_id": "T024",
+      "passenger": "Sean Prentice",
+      "travelled": {
+        "$date": "2026-04-30T00:00:00Z"
+      },
+      "seats": 5,
+      "weather": "Choppy",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0115",
+      "trip_id": "T017",
+      "passenger": "Niall Ferris",
+      "travelled": {
+        "$date": "2026-05-04T00:00:00Z"
+      },
+      "seats": 2,
+      "weather": "Calm",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0116",
+      "trip_id": "T008",
+      "passenger": "Niall Pollock",
+      "travelled": {
+        "$date": "2026-05-06T00:00:00Z"
+      },
+      "seats": 6,
+      "weather": "Calm",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0117",
+      "trip_id": "T030",
+      "passenger": "Nadia Agarwal",
+      "travelled": {
+        "$date": "2026-05-15T00:00:00Z"
+      },
+      "seats": 5,
+      "weather": "Rain",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0118",
+      "trip_id": "T011",
+      "passenger": "Lena Usher",
+      "travelled": {
+        "$date": "2026-05-22T00:00:00Z"
+      },
+      "seats": 6,
+      "weather": "Windy",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0119",
+      "trip_id": "T052",
+      "passenger": "Gareth Greer",
+      "travelled": {
+        "$date": "2026-05-27T00:00:00Z"
+      },
+      "seats": 3,
+      "weather": "Rain",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0120",
+      "trip_id": "T059",
+      "passenger": "Niall Cathcart",
+      "travelled": {
+        "$date": "2026-05-31T00:00:00Z"
+      },
+      "seats": 5,
+      "weather": "Calm",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0121",
+      "trip_id": "T020",
+      "passenger": "Hannah Dorrian",
+      "travelled": {
+        "$date": "2026-06-12T00:00:00Z"
+      },
+      "seats": 6,
+      "weather": "Windy",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0122",
+      "trip_id": "T032",
+      "passenger": "Ben Prentice",
+      "travelled": {
+        "$date": "2026-06-16T00:00:00Z"
+      },
+      "seats": 3,
+      "weather": "Calm",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0123",
+      "trip_id": "T049",
+      "passenger": "Gareth Quigg",
+      "travelled": {
+        "$date": "2026-06-16T00:00:00Z"
+      },
+      "seats": 5,
+      "weather": "Choppy",
+      "on_time": false
+    },
+    {
+      "ticket_id": "TK0124",
+      "trip_id": "T039",
+      "passenger": "Grace Leckey",
+      "travelled": {
+        "$date": "2026-06-22T00:00:00Z"
+      },
+      "seats": 3,
+      "weather": "Windy",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0125",
+      "trip_id": "T058",
+      "passenger": "Tom Alcorn",
+      "travelled": {
+        "$date": "2026-06-22T00:00:00Z"
+      },
+      "seats": 4,
+      "weather": "Calm",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0126",
+      "trip_id": "T050",
+      "passenger": "Jack Magill",
+      "travelled": {
+        "$date": "2026-06-28T00:00:00Z"
+      },
+      "seats": 6,
+      "weather": "Calm",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0127",
+      "trip_id": "T059",
+      "passenger": "Lena Ferris",
+      "travelled": {
+        "$date": "2026-07-07T00:00:00Z"
+      },
+      "seats": 2,
+      "weather": "Calm",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0128",
+      "trip_id": "T032",
+      "passenger": "Nadia Nowak",
+      "travelled": {
+        "$date": "2026-07-14T00:00:00Z"
+      },
+      "seats": 5,
+      "weather": "Calm",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0129",
+      "trip_id": "T023",
+      "passenger": "Owen Okafor",
+      "travelled": {
+        "$date": "2026-07-29T00:00:00Z"
+      },
+      "seats": 4,
+      "weather": "Windy",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0130",
+      "trip_id": "T004",
+      "passenger": "Ryan Wylie",
+      "travelled": {
+        "$date": "2026-08-06T00:00:00Z"
+      },
+      "seats": 5,
+      "weather": "Calm",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0131",
+      "trip_id": "T008",
+      "passenger": "Jack Orr",
+      "travelled": {
+        "$date": "2026-08-16T00:00:00Z"
+      },
+      "seats": 4,
+      "weather": "Calm",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0132",
+      "trip_id": "T040",
+      "passenger": "Niall Neely",
+      "travelled": {
+        "$date": "2026-08-20T00:00:00Z"
+      },
+      "seats": 4,
+      "weather": "Calm",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0133",
+      "trip_id": "T037",
+      "passenger": "Kate Keery",
+      "travelled": {
+        "$date": "2026-08-26T00:00:00Z"
+      },
+      "seats": 1,
+      "weather": "Windy",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0134",
+      "trip_id": "T058",
+      "passenger": "Aoife Quigg",
+      "travelled": {
+        "$date": "2026-08-29T00:00:00Z"
+      },
+      "seats": 4,
+      "weather": "Calm",
+      "on_time": false
+    },
+    {
+      "ticket_id": "TK0135",
+      "trip_id": "T053",
+      "passenger": "Priya Greer",
+      "travelled": {
+        "$date": "2026-08-30T00:00:00Z"
+      },
+      "seats": 3,
+      "weather": "Windy",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0136",
+      "trip_id": "T021",
+      "passenger": "Jack Hanna",
+      "travelled": {
+        "$date": "2026-09-11T00:00:00Z"
+      },
+      "seats": 2,
+      "weather": "Rain",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0137",
+      "trip_id": "T003",
+      "passenger": "Amira Templeton",
+      "travelled": {
+        "$date": "2026-09-12T00:00:00Z"
+      },
+      "seats": 2,
+      "weather": "Rain",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0138",
+      "trip_id": "T022",
+      "passenger": "Sophie Gillen",
+      "travelled": {
+        "$date": "2026-09-22T00:00:00Z"
+      },
+      "seats": 5,
+      "weather": "Calm",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0139",
+      "trip_id": "T036",
+      "passenger": "Orla Neely",
+      "travelled": {
+        "$date": "2026-09-24T00:00:00Z"
+      },
+      "seats": 5,
+      "weather": "Calm",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0140",
+      "trip_id": "T046",
+      "passenger": "Freya Greer",
+      "travelled": {
+        "$date": "2026-09-28T00:00:00Z"
+      },
+      "seats": 6,
+      "weather": "Calm",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0141",
+      "trip_id": "T007",
+      "passenger": "Nadia Kernaghan",
+      "travelled": {
+        "$date": "2026-09-29T00:00:00Z"
+      },
+      "seats": 2,
+      "weather": "Calm",
+      "on_time": false
+    },
+    {
+      "ticket_id": "TK0142",
+      "trip_id": "T032",
+      "passenger": "Liam Okafor",
+      "travelled": {
+        "$date": "2026-09-29T00:00:00Z"
+      },
+      "seats": 4,
+      "weather": "Choppy",
+      "on_time": false
+    },
+    {
+      "ticket_id": "TK0143",
+      "trip_id": "T037",
+      "passenger": "Orla Warnock",
+      "travelled": {
+        "$date": "2026-09-30T00:00:00Z"
+      },
+      "seats": 6,
+      "weather": "Rain",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0144",
+      "trip_id": "T035",
+      "passenger": "Zara Ennis",
+      "travelled": {
+        "$date": "2026-10-09T00:00:00Z"
+      },
+      "seats": 6,
+      "weather": "Rain",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0145",
+      "trip_id": "T058",
+      "passenger": "Ben Sloan",
+      "travelled": {
+        "$date": "2026-10-13T00:00:00Z"
+      },
+      "seats": 1,
+      "weather": "Choppy",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0146",
+      "trip_id": "T052",
+      "passenger": "Freya Alcorn",
+      "travelled": {
+        "$date": "2026-10-20T00:00:00Z"
+      },
+      "seats": 1,
+      "weather": "Calm",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0147",
+      "trip_id": "T057",
+      "passenger": "Hannah Leckey",
+      "travelled": {
+        "$date": "2026-10-21T00:00:00Z"
+      },
+      "seats": 6,
+      "weather": "Calm",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0148",
+      "trip_id": "T058",
+      "passenger": "Una Greer",
+      "travelled": {
+        "$date": "2026-10-23T00:00:00Z"
+      },
+      "seats": 6,
+      "weather": "Choppy",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0149",
+      "trip_id": "T003",
+      "passenger": "Priya Santos",
+      "travelled": {
+        "$date": "2026-10-25T00:00:00Z"
+      },
+      "seats": 5,
+      "weather": "Calm",
+      "on_time": true
+    },
+    {
+      "ticket_id": "TK0150",
+      "trip_id": "T004",
+      "passenger": "Rachel Templeton",
+      "travelled": {
+        "$date": "2026-10-29T00:00:00Z"
+      },
+      "seats": 2,
+      "weather": "Calm",
+      "on_time": true
+    }
+  ]
+}

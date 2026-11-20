@@ -1,0 +1,4201 @@
+{
+  "trails": [
+    {
+      "trail_id": "T001",
+      "name": "Ravens Point Way",
+      "description": "A steady coastal walk from Saltmere, 19.2 km long, with a sandy beach.",
+      "terrain": "Coastal",
+      "features": [
+        "wildlife",
+        "dog friendly",
+        "beach"
+      ],
+      "start": {
+        "town": "Saltmere",
+        "postcode": "SZ1 5ZS",
+        "car_park": false
+      },
+      "opened_year": 2019,
+      "ascent_m": 229,
+      "length_km": 19.2,
+      "walkers_this_month": 181,
+      "last_inspected": {
+        "$date": "2023-08-30T00:00:00Z"
+      },
+      "waymarked": true,
+      "park": "SLT",
+      "reviews": [
+        {
+          "walker": "Skyler",
+          "rating": 3
+        },
+        {
+          "walker": "Morgan",
+          "rating": 4
+        },
+        {
+          "walker": "Casey",
+          "rating": 5
+        },
+        {
+          "walker": "Harper",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "trail_id": "T002",
+      "name": "Badger Peak Path",
+      "description": "A tough mountain walk from Elderbrook, 18.2 km long, with a waterfall halfway round.",
+      "terrain": "Mountain",
+      "features": [
+        "waterfall",
+        "wildlife"
+      ],
+      "start": {
+        "town": "Elderbrook",
+        "postcode": "EZ4 6AR",
+        "car_park": false
+      },
+      "opened_year": 1978,
+      "ascent_m": 942,
+      "length_km": 18.2,
+      "walkers_this_month": 3490,
+      "last_inspected": {
+        "$date": "2024-08-08T00:00:00Z"
+      },
+      "waymarked": true,
+      "park": "FRN",
+      "reviews": [
+        {
+          "walker": "Avery",
+          "rating": 3
+        },
+        {
+          "walker": "Taylor",
+          "rating": 5
+        },
+        {
+          "walker": "Riley",
+          "rating": 4
+        },
+        {
+          "walker": "Drew",
+          "rating": 2
+        },
+        {
+          "walker": "Casey",
+          "rating": 4
+        }
+      ]
+    },
+    {
+      "trail_id": "T003",
+      "name": "Foxglove Island Path",
+      "description": "A gentle lakeside walk from Dunvarra, 9 km long, with a cafe at the start.",
+      "terrain": "Lakeside",
+      "features": [
+        "cafe",
+        "dog friendly"
+      ],
+      "start": {
+        "town": "Dunvarra",
+        "postcode": "DZ3 1PQ",
+        "car_park": false
+      },
+      "opened_year": 2021,
+      "ascent_m": 94,
+      "length_km": 9.0,
+      "walkers_this_month": 2266,
+      "last_inspected": {
+        "$date": "2025-03-21T00:00:00Z"
+      },
+      "waymarked": true,
+      "park": "MLB",
+      "reviews": [
+        {
+          "walker": "Casey",
+          "rating": 3
+        },
+        {
+          "walker": "Morgan",
+          "rating": 3
+        },
+        {
+          "walker": "Rowan",
+          "rating": 3
+        },
+        {
+          "walker": "Jamie",
+          "rating": 2
+        },
+        {
+          "walker": "Skyler",
+          "rating": 4
+        },
+        {
+          "walker": "Jordan",
+          "rating": 3
+        }
+      ]
+    },
+    {
+      "trail_id": "T004",
+      "name": "Ravens Bog Loop",
+      "description": "A steady moorland walk from Durlow, 18.3 km long, with an old ruin to explore.",
+      "terrain": "Moorland",
+      "features": [
+        "historic site",
+        "loop",
+        "wildlife",
+        "viewpoint"
+      ],
+      "start": {
+        "town": "Durlow",
+        "postcode": "UZ9 8WE",
+        "car_park": false
+      },
+      "opened_year": 2015,
+      "ascent_m": 374,
+      "length_km": 18.3,
+      "walkers_this_month": 141,
+      "last_inspected": {
+        "$date": "2024-07-11T00:00:00Z"
+      },
+      "waymarked": true,
+      "park": "TUL",
+      "reviews": [
+        {
+          "walker": "Jamie",
+          "rating": 4
+        },
+        {
+          "walker": "Quinn",
+          "rating": 4
+        }
+      ]
+    },
+    {
+      "trail_id": "T005",
+      "name": "Curlew Crag Loop",
+      "description": "A steady mountain walk from Tullyvore, 5.9 km long, with an old ruin to explore.",
+      "terrain": "Mountain",
+      "features": [
+        "historic site",
+        "dog friendly",
+        "loop",
+        "wildlife"
+      ],
+      "start": {
+        "town": "Tullyvore",
+        "postcode": "TZ2 2YX",
+        "car_park": false
+      },
+      "opened_year": 2016,
+      "ascent_m": 394,
+      "length_km": 5.9,
+      "walkers_this_month": 1201,
+      "last_inspected": {
+        "$date": "2023-05-02T00:00:00Z"
+      },
+      "waymarked": true,
+      "park": "TUL",
+      "reviews": [
+        {
+          "walker": "Avery",
+          "rating": 3
+        },
+        {
+          "walker": "Taylor",
+          "rating": 3
+        },
+        {
+          "walker": "Rowan",
+          "rating": 4
+        }
+      ]
+    },
+    {
+      "trail_id": "T006",
+      "name": "Silver Fell Loop",
+      "description": "A steady moorland walk from Kestrelby, 13.6 km long, with wide views from the top.",
+      "terrain": "Moorland",
+      "features": [
+        "loop",
+        "viewpoint",
+        "wildlife"
+      ],
+      "start": {
+        "town": "Kestrelby",
+        "postcode": "IZ7 1TT",
+        "car_park": false
+      },
+      "opened_year": 1976,
+      "ascent_m": 238,
+      "length_km": 13.6,
+      "walkers_this_month": 388,
+      "last_inspected": {
+        "$date": "2024-05-16T00:00:00Z"
+      },
+      "waymarked": false,
+      "park": "HRW",
+      "reviews": [
+        {
+          "walker": "Skyler",
+          "rating": 4
+        }
+      ]
+    },
+    {
+      "trail_id": "T007",
+      "name": "Foxglove Lough Path",
+      "description": "A gentle lakeside walk from Strandmore, 3.2 km long, with a cafe at the start.",
+      "terrain": "Lakeside",
+      "features": [
+        "dog friendly",
+        "accessible path",
+        "cafe",
+        "wildlife"
+      ],
+      "start": {
+        "town": "Strandmore",
+        "postcode": "QZ9 1SN",
+        "car_park": false
+      },
+      "opened_year": 2011,
+      "ascent_m": 5,
+      "length_km": 3.2,
+      "walkers_this_month": 2751,
+      "last_inspected": {
+        "$date": "2023-07-12T00:00:00Z"
+      },
+      "waymarked": true,
+      "park": "STM",
+      "reviews": [
+        {
+          "walker": "Jordan",
+          "rating": 5
+        },
+        {
+          "walker": "Sam",
+          "rating": 3
+        },
+        {
+          "walker": "Jamie",
+          "rating": 3
+        },
+        {
+          "walker": "Avery",
+          "rating": 3
+        }
+      ],
+      "warning": {
+        "type": "Flooding after rain",
+        "since_year": 2014
+      }
+    },
+    {
+      "trail_id": "T008",
+      "name": "Oak Peak Loop",
+      "description": "A tough mountain walk from Durlow, 17.5 km long, with a steep final climb.",
+      "terrain": "Mountain",
+      "features": [
+        "loop",
+        "waterfall",
+        "steep",
+        "historic site"
+      ],
+      "start": {
+        "town": "Durlow",
+        "postcode": "UZ5 5UP",
+        "car_park": false
+      },
+      "opened_year": 1981,
+      "ascent_m": 629,
+      "length_km": 17.5,
+      "walkers_this_month": 247,
+      "last_inspected": {
+        "$date": "2026-01-12T00:00:00Z"
+      },
+      "waymarked": true,
+      "park": "TUL",
+      "reviews": [
+        {
+          "walker": "Riley",
+          "rating": 4
+        },
+        {
+          "walker": "Avery",
+          "rating": 2
+        }
+      ]
+    },
+    {
+      "trail_id": "T009",
+      "name": "Hazel Point Loop",
+      "description": "A steady coastal walk from Harrowmere, 5.1 km long, with an old ruin to explore.",
+      "terrain": "Coastal",
+      "features": [
+        "beach",
+        "parking",
+        "loop",
+        "historic site",
+        "dog friendly"
+      ],
+      "start": {
+        "town": "Harrowmere",
+        "postcode": "HZ4 8JG",
+        "car_park": true
+      },
+      "opened_year": 1983,
+      "ascent_m": 210,
+      "length_km": 5.1,
+      "walkers_this_month": 1029,
+      "last_inspected": {
+        "$date": "2024-07-23T00:00:00Z"
+      },
+      "waymarked": false,
+      "park": "HRW",
+      "reviews": [
+        {
+          "walker": "Casey",
+          "rating": 3
+        },
+        {
+          "walker": "Morgan",
+          "rating": 4
+        }
+      ]
+    },
+    {
+      "trail_id": "T010",
+      "name": "Badger Point Path",
+      "description": "A gentle coastal walk from Saltmere, 5.8 km long, with an old ruin to explore.",
+      "terrain": "Coastal",
+      "features": [
+        "historic site",
+        "cafe",
+        "viewpoint"
+      ],
+      "start": {
+        "town": "Saltmere",
+        "postcode": "SZ7 3XA",
+        "car_park": false
+      },
+      "opened_year": 2012,
+      "ascent_m": 40,
+      "length_km": 5.8,
+      "walkers_this_month": 3465,
+      "last_inspected": {
+        "$date": "2024-09-16T00:00:00Z"
+      },
+      "waymarked": true,
+      "park": "SLT",
+      "reviews": [
+        {
+          "walker": "Riley",
+          "rating": 3
+        },
+        {
+          "walker": "Rowan",
+          "rating": 5
+        },
+        {
+          "walker": "Avery",
+          "rating": 3
+        },
+        {
+          "walker": "Quinn",
+          "rating": 4
+        }
+      ],
+      "warning": {
+        "type": "Tidal crossing",
+        "since_year": 2014
+      }
+    },
+    {
+      "trail_id": "T011",
+      "name": "Badger Strand Trail",
+      "description": "A gentle coastal walk from Kestrelby, 9.4 km long, with picnic tables along the way.",
+      "terrain": "Coastal",
+      "features": [
+        "cafe",
+        "picnic area"
+      ],
+      "start": {
+        "town": "Kestrelby",
+        "postcode": "IZ4 6HR",
+        "car_park": false
+      },
+      "opened_year": 1978,
+      "ascent_m": 126,
+      "length_km": 9.4,
+      "walkers_this_month": 1689,
+      "last_inspected": {
+        "$date": "2024-02-17T00:00:00Z"
+      },
+      "waymarked": true,
+      "park": "HRW",
+      "reviews": [
+        {
+          "walker": "Skyler",
+          "rating": 4
+        }
+      ]
+    },
+    {
+      "trail_id": "T012",
+      "name": "Otter Weir Path",
+      "description": "A gentle riverside walk from Lisnavar, 11 km long, with an old ruin to explore.",
+      "terrain": "Riverside",
+      "features": [
+        "waterfall",
+        "parking",
+        "historic site"
+      ],
+      "start": {
+        "town": "Lisnavar",
+        "postcode": "LZ2 1BS",
+        "car_park": true
+      },
+      "opened_year": 1987,
+      "ascent_m": 85,
+      "length_km": 11.0,
+      "walkers_this_month": 3713,
+      "last_inspected": {
+        "$date": "2024-12-15T00:00:00Z"
+      },
+      "waymarked": true,
+      "park": "LSV",
+      "reviews": [
+        {
+          "walker": "Sam",
+          "rating": 5
+        },
+        {
+          "walker": "Morgan",
+          "rating": 2
+        },
+        {
+          "walker": "Jamie",
+          "rating": 4
+        },
+        {
+          "walker": "Jordan",
+          "rating": 4
+        },
+        {
+          "walker": "Riley",
+          "rating": 4
+        },
+        {
+          "walker": "Alex",
+          "rating": 2
+        }
+      ],
+      "warning": {
+        "type": "Muddy sections",
+        "since_year": 2010
+      }
+    },
+    {
+      "trail_id": "T013",
+      "name": "Willow Peak Walk",
+      "description": "A tough mountain walk from Pennick, 12.9 km long, with a steep final climb.",
+      "terrain": "Mountain",
+      "features": [
+        "dog friendly",
+        "steep"
+      ],
+      "start": {
+        "town": "Pennick",
+        "postcode": "PZ8 4QJ",
+        "car_park": false
+      },
+      "opened_year": 1982,
+      "ascent_m": 640,
+      "length_km": 12.9,
+      "walkers_this_month": 807,
+      "last_inspected": {
+        "$date": "2023-05-12T00:00:00Z"
+      },
+      "waymarked": true,
+      "park": "TUL",
+      "reviews": [
+        {
+          "walker": "Sam",
+          "rating": 4
+        },
+        {
+          "walker": "Skyler",
+          "rating": 4
+        },
+        {
+          "walker": "Taylor",
+          "rating": 4
+        }
+      ],
+      "warning": {
+        "type": "Exposed ridge",
+        "since_year": 2024
+      }
+    },
+    {
+      "trail_id": "T014",
+      "name": "Otter Island Loop",
+      "description": "A gentle lakeside walk from Northwick, 12.5 km long, with wide views from the top.",
+      "terrain": "Lakeside",
+      "features": [
+        "viewpoint",
+        "dog friendly",
+        "loop"
+      ],
+      "start": {
+        "town": "Northwick",
+        "postcode": "NZ9 3FQ",
+        "car_park": false
+      },
+      "opened_year": 1975,
+      "ascent_m": 39,
+      "length_km": 12.5,
+      "walkers_this_month": 2937,
+      "last_inspected": {
+        "$date": "2023-03-05T00:00:00Z"
+      },
+      "waymarked": true,
+      "park": "STM",
+      "reviews": [
+        {
+          "walker": "Casey",
+          "rating": 3
+        }
+      ]
+    },
+    {
+      "trail_id": "T015",
+      "name": "Larch Strand Way",
+      "description": "A steady coastal walk from Larkhaven, 18.8 km long, with picnic tables along the way.",
+      "terrain": "Coastal",
+      "features": [
+        "parking",
+        "viewpoint",
+        "picnic area"
+      ],
+      "start": {
+        "town": "Larkhaven",
+        "postcode": "YZ5 9YF",
+        "car_park": true
+      },
+      "opened_year": 1981,
+      "ascent_m": 184,
+      "length_km": 18.8,
+      "walkers_this_month": 1507,
+      "last_inspected": {
+        "$date": "2023-06-23T00:00:00Z"
+      },
+      "waymarked": true,
+      "park": "SLT",
+      "reviews": [
+        {
+          "walker": "Skyler",
+          "rating": 4
+        },
+        {
+          "walker": "Morgan",
+          "rating": 3
+        }
+      ]
+    },
+    {
+      "trail_id": "T016",
+      "name": "Silver Glen Trail",
+      "description": "A steady forest walk from Elderbrook, 10.8 km long, with a cafe at the start.",
+      "terrain": "Forest",
+      "features": [
+        "picnic area",
+        "cafe",
+        "parking"
+      ],
+      "start": {
+        "town": "Elderbrook",
+        "postcode": "EZ8 4QH",
+        "car_park": true
+      },
+      "opened_year": 1994,
+      "ascent_m": 223,
+      "length_km": 10.8,
+      "walkers_this_month": 3541,
+      "last_inspected": {
+        "$date": "2025-06-09T00:00:00Z"
+      },
+      "waymarked": false,
+      "park": "FRN",
+      "reviews": [
+        {
+          "walker": "Quinn",
+          "rating": 5
+        },
+        {
+          "walker": "Taylor",
+          "rating": 4
+        },
+        {
+          "walker": "Casey",
+          "rating": 3
+        },
+        {
+          "walker": "Riley",
+          "rating": 4
+        }
+      ]
+    },
+    {
+      "trail_id": "T017",
+      "name": "Bluebell Peak Loop",
+      "description": "A tough mountain walk from Fernhollow, 19.8 km long, with an old ruin to explore.",
+      "terrain": "Mountain",
+      "features": [
+        "historic site",
+        "parking",
+        "steep",
+        "loop",
+        "viewpoint"
+      ],
+      "start": {
+        "town": "Fernhollow",
+        "postcode": "FZ9 3GS",
+        "car_park": true
+      },
+      "opened_year": 2012,
+      "ascent_m": 605,
+      "length_km": 19.8,
+      "walkers_this_month": 369,
+      "last_inspected": {
+        "$date": "2025-10-01T00:00:00Z"
+      },
+      "waymarked": true,
+      "park": "FRN",
+      "reviews": [
+        {
+          "walker": "Rowan",
+          "rating": 5
+        },
+        {
+          "walker": "Drew",
+          "rating": 3
+        },
+        {
+          "walker": "Jamie",
+          "rating": 4
+        },
+        {
+          "walker": "Riley",
+          "rating": 3
+        },
+        {
+          "walker": "Quinn",
+          "rating": 2
+        },
+        {
+          "walker": "Skyler",
+          "rating": 3
+        }
+      ]
+    },
+    {
+      "trail_id": "T018",
+      "name": "Curlew Shore Trail",
+      "description": "A gentle lakeside walk from Dunvarra, 11 km long, with a cafe at the start.",
+      "terrain": "Lakeside",
+      "features": [
+        "parking",
+        "dog friendly",
+        "cafe",
+        "viewpoint"
+      ],
+      "start": {
+        "town": "Dunvarra",
+        "postcode": "DZ1 9JL",
+        "car_park": true
+      },
+      "opened_year": 1991,
+      "ascent_m": 53,
+      "length_km": 11.0,
+      "walkers_this_month": 3228,
+      "last_inspected": {
+        "$date": "2024-08-11T00:00:00Z"
+      },
+      "waymarked": true,
+      "park": "MLB",
+      "reviews": [
+        {
+          "walker": "Rowan",
+          "rating": 4
+        },
+        {
+          "walker": "Casey",
+          "rating": 2
+        }
+      ]
+    },
+    {
+      "trail_id": "T019",
+      "name": "Rowan Bay Path",
+      "description": "A gentle coastal walk from Wrenfield, 19 km long, with plenty of wildlife.",
+      "terrain": "Coastal",
+      "features": [
+        "viewpoint",
+        "parking",
+        "wildlife"
+      ],
+      "start": {
+        "town": "Wrenfield",
+        "postcode": "WZ3 9EB",
+        "car_park": true
+      },
+      "opened_year": 1987,
+      "ascent_m": 68,
+      "length_km": 19.0,
+      "walkers_this_month": 2193,
+      "last_inspected": {
+        "$date": "2023-11-15T00:00:00Z"
+      },
+      "waymarked": true,
+      "park": "SLT",
+      "reviews": [
+        {
+          "walker": "Jamie",
+          "rating": 4
+        },
+        {
+          "walker": "Taylor",
+          "rating": 2
+        }
+      ]
+    },
+    {
+      "trail_id": "T020",
+      "name": "Willow Moor Walk",
+      "description": "A steady moorland walk from Durlow, 17.7 km long, with wide views from the top.",
+      "terrain": "Moorland",
+      "features": [
+        "viewpoint",
+        "parking"
+      ],
+      "start": {
+        "town": "Durlow",
+        "postcode": "UZ6 7AN",
+        "car_park": true
+      },
+      "opened_year": 2019,
+      "ascent_m": 301,
+      "length_km": 17.7,
+      "walkers_this_month": 3349,
+      "last_inspected": {
+        "$date": "2024-04-02T00:00:00Z"
+      },
+      "waymarked": true,
+      "park": "TUL",
+      "reviews": [
+        {
+          "walker": "Avery",
+          "rating": 4
+        },
+        {
+          "walker": "Morgan",
+          "rating": 3
+        },
+        {
+          "walker": "Alex",
+          "rating": 4
+        },
+        {
+          "walker": "Sam",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "trail_id": "T021",
+      "name": "Rowan Glen Loop",
+      "description": "A gentle forest walk from Brackenby, 8.4 km long, with plenty of wildlife.",
+      "terrain": "Forest",
+      "features": [
+        "loop",
+        "wildlife",
+        "parking",
+        "dog friendly",
+        "waterfall"
+      ],
+      "start": {
+        "town": "Brackenby",
+        "postcode": "BZ2 8ET",
+        "car_park": true
+      },
+      "opened_year": 1989,
+      "ascent_m": 56,
+      "length_km": 8.4,
+      "walkers_this_month": 1886,
+      "last_inspected": {
+        "$date": "2025-09-29T00:00:00Z"
+      },
+      "waymarked": true,
+      "park": "FRN",
+      "reviews": [
+        {
+          "walker": "Drew",
+          "rating": 4
+        },
+        {
+          "walker": "Morgan",
+          "rating": 4
+        },
+        {
+          "walker": "Alex",
+          "rating": 5
+        },
+        {
+          "walker": "Jordan",
+          "rating": 2
+        },
+        {
+          "walker": "Rowan",
+          "rating": 3
+        }
+      ]
+    },
+    {
+      "trail_id": "T022",
+      "name": "Willow Moor Path",
+      "description": "A tough moorland walk from Pennick, 23.6 km long, with an old ruin to explore.",
+      "terrain": "Moorland",
+      "features": [
+        "historic site",
+        "steep"
+      ],
+      "start": {
+        "town": "Pennick",
+        "postcode": "PZ6 2AG",
+        "car_park": false
+      },
+      "opened_year": 1981,
+      "ascent_m": 474,
+      "length_km": 23.6,
+      "walkers_this_month": 2612,
+      "last_inspected": {
+        "$date": "2023-08-04T00:00:00Z"
+      },
+      "waymarked": false,
+      "park": "TUL",
+      "reviews": [
+        {
+          "walker": "Drew",
+          "rating": 4
+        },
+        {
+          "walker": "Quinn",
+          "rating": 2
+        },
+        {
+          "walker": "Harper",
+          "rating": 4
+        }
+      ]
+    },
+    {
+      "trail_id": "T023",
+      "name": "Silver Strand Loop",
+      "description": "A steady coastal walk from Oakhaven, 18.5 km long, with plenty of wildlife.",
+      "terrain": "Coastal",
+      "features": [
+        "dog friendly",
+        "loop",
+        "wildlife"
+      ],
+      "start": {
+        "town": "Oakhaven",
+        "postcode": "OZ4 7GP",
+        "car_park": false
+      },
+      "opened_year": 1997,
+      "ascent_m": 217,
+      "length_km": 18.5,
+      "walkers_this_month": 3467,
+      "last_inspected": {
+        "$date": "2026-08-04T00:00:00Z"
+      },
+      "waymarked": false,
+      "park": "HRW",
+      "reviews": [
+        {
+          "walker": "Taylor",
+          "rating": 2
+        },
+        {
+          "walker": "Riley",
+          "rating": 4
+        },
+        {
+          "walker": "Avery",
+          "rating": 2
+        }
+      ]
+    },
+    {
+      "trail_id": "T024",
+      "name": "Curlew Bay Walk",
+      "description": "A gentle coastal walk from Larkhaven, 14.2 km long, with picnic tables along the way.",
+      "terrain": "Coastal",
+      "features": [
+        "cafe",
+        "historic site",
+        "parking",
+        "picnic area"
+      ],
+      "start": {
+        "town": "Larkhaven",
+        "postcode": "YZ2 5GW",
+        "car_park": true
+      },
+      "opened_year": 1993,
+      "ascent_m": 99,
+      "length_km": 14.2,
+      "walkers_this_month": 2906,
+      "last_inspected": {
+        "$date": "2024-05-14T00:00:00Z"
+      },
+      "waymarked": false,
+      "park": "SLT",
+      "reviews": [
+        {
+          "walker": "Riley",
+          "rating": 4
+        },
+        {
+          "walker": "Harper",
+          "rating": 3
+        }
+      ]
+    },
+    {
+      "trail_id": "T025",
+      "name": "Swallow Ridge Way",
+      "description": "A tough mountain walk from Brackenby, 14.1 km long, with plenty of wildlife.",
+      "terrain": "Mountain",
+      "features": [
+        "steep",
+        "wildlife",
+        "dog friendly",
+        "historic site"
+      ],
+      "start": {
+        "town": "Brackenby",
+        "postcode": "BZ5 4GT",
+        "car_park": false
+      },
+      "opened_year": 2014,
+      "ascent_m": 758,
+      "length_km": 14.1,
+      "walkers_this_month": 522,
+      "last_inspected": {
+        "$date": "2024-04-29T00:00:00Z"
+      },
+      "waymarked": true,
+      "park": "FRN",
+      "reviews": [
+        {
+          "walker": "Alex",
+          "rating": 4
+        }
+      ]
+    },
+    {
+      "trail_id": "T026",
+      "name": "Oak Point Loop",
+      "description": "A gentle coastal walk from Saltmere, 16.3 km long, with plenty of wildlife.",
+      "terrain": "Coastal",
+      "features": [
+        "picnic area",
+        "loop",
+        "beach",
+        "wildlife"
+      ],
+      "start": {
+        "town": "Saltmere",
+        "postcode": "SZ8 3PD",
+        "car_park": false
+      },
+      "opened_year": 2012,
+      "ascent_m": 16,
+      "length_km": 16.3,
+      "walkers_this_month": 1003,
+      "last_inspected": {
+        "$date": "2025-12-31T00:00:00Z"
+      },
+      "waymarked": false,
+      "park": "SLT",
+      "reviews": [
+        {
+          "walker": "Harper",
+          "rating": 3
+        },
+        {
+          "walker": "Sam",
+          "rating": 4
+        },
+        {
+          "walker": "Taylor",
+          "rating": 3
+        },
+        {
+          "walker": "Quinn",
+          "rating": 4
+        }
+      ]
+    },
+    {
+      "trail_id": "T027",
+      "name": "Willow Wood Loop",
+      "description": "A gentle forest walk from Rathkeel, 7.4 km long, with a cafe at the start.",
+      "terrain": "Forest",
+      "features": [
+        "loop",
+        "cafe",
+        "dog friendly"
+      ],
+      "start": {
+        "town": "Rathkeel",
+        "postcode": "RZ5 3US",
+        "car_park": false
+      },
+      "opened_year": 2020,
+      "ascent_m": 57,
+      "length_km": 7.4,
+      "walkers_this_month": 748,
+      "last_inspected": {
+        "$date": "2026-06-17T00:00:00Z"
+      },
+      "waymarked": true,
+      "park": "LSV",
+      "reviews": [
+        {
+          "walker": "Taylor",
+          "rating": 5
+        },
+        {
+          "walker": "Avery",
+          "rating": 5
+        },
+        {
+          "walker": "Skyler",
+          "rating": 4
+        }
+      ]
+    },
+    {
+      "trail_id": "T028",
+      "name": "Hazel Shore Path",
+      "description": "A gentle lakeside walk from Carrowfield, 4.5 km long, with wide views from the top.",
+      "terrain": "Lakeside",
+      "features": [
+        "parking",
+        "dog friendly",
+        "wildlife",
+        "viewpoint"
+      ],
+      "start": {
+        "town": "Carrowfield",
+        "postcode": "CZ4 6RF",
+        "car_park": true
+      },
+      "opened_year": 2011,
+      "ascent_m": 76,
+      "length_km": 4.5,
+      "walkers_this_month": 2850,
+      "last_inspected": {
+        "$date": "2025-03-06T00:00:00Z"
+      },
+      "waymarked": true,
+      "park": "STM",
+      "reviews": [
+        {
+          "walker": "Rowan",
+          "rating": 4
+        },
+        {
+          "walker": "Avery",
+          "rating": 4
+        },
+        {
+          "walker": "Alex",
+          "rating": 4
+        },
+        {
+          "walker": "Drew",
+          "rating": 4
+        },
+        {
+          "walker": "Harper",
+          "rating": 4
+        },
+        {
+          "walker": "Morgan",
+          "rating": 3
+        }
+      ],
+      "warning": {
+        "type": "Flooding after rain",
+        "since_year": 2014
+      }
+    },
+    {
+      "trail_id": "T029",
+      "name": "Rowan Lough Trail",
+      "description": "A gentle lakeside walk from Strandmore, 4.5 km long, with wide views from the top.",
+      "terrain": "Lakeside",
+      "features": [
+        "viewpoint",
+        "dog friendly"
+      ],
+      "start": {
+        "town": "Strandmore",
+        "postcode": "QZ4 7TU",
+        "car_park": false
+      },
+      "opened_year": 2022,
+      "ascent_m": 9,
+      "length_km": 4.5,
+      "walkers_this_month": 1079,
+      "last_inspected": {
+        "$date": "2024-07-30T00:00:00Z"
+      },
+      "waymarked": true,
+      "park": "STM",
+      "reviews": [
+        {
+          "walker": "Taylor",
+          "rating": 3
+        }
+      ]
+    },
+    {
+      "trail_id": "T030",
+      "name": "Rowan Shore Walk",
+      "description": "A gentle lakeside walk from Millbeck, 2.8 km long, with plenty of wildlife.",
+      "terrain": "Lakeside",
+      "features": [
+        "picnic area",
+        "wildlife"
+      ],
+      "start": {
+        "town": "Millbeck",
+        "postcode": "JZ6 1EF",
+        "car_park": false
+      },
+      "opened_year": 2006,
+      "ascent_m": 7,
+      "length_km": 2.8,
+      "walkers_this_month": 1890,
+      "last_inspected": {
+        "$date": "2024-11-09T00:00:00Z"
+      },
+      "waymarked": true,
+      "park": "MLB",
+      "reviews": [
+        {
+          "walker": "Avery",
+          "rating": 4
+        },
+        {
+          "walker": "Drew",
+          "rating": 3
+        },
+        {
+          "walker": "Morgan",
+          "rating": 4
+        }
+      ],
+      "warning": {
+        "type": "Flooding after rain",
+        "since_year": 2013
+      }
+    },
+    {
+      "trail_id": "T031",
+      "name": "Silver Bay Loop",
+      "description": "A gentle coastal walk from Wrenfield, 13.9 km long, with an old ruin to explore.",
+      "terrain": "Coastal",
+      "features": [
+        "cafe",
+        "historic site",
+        "beach",
+        "loop",
+        "wildlife"
+      ],
+      "start": {
+        "town": "Wrenfield",
+        "postcode": "WZ1 6DP",
+        "car_park": false
+      },
+      "opened_year": 1999,
+      "ascent_m": 72,
+      "length_km": 13.9,
+      "walkers_this_month": 1587,
+      "last_inspected": {
+        "$date": "2024-12-02T00:00:00Z"
+      },
+      "waymarked": true,
+      "park": "SLT",
+      "reviews": [
+        {
+          "walker": "Avery",
+          "rating": 2
+        },
+        {
+          "walker": "Rowan",
+          "rating": 4
+        },
+        {
+          "walker": "Casey",
+          "rating": 4
+        }
+      ]
+    },
+    {
+      "trail_id": "T032",
+      "name": "Badger Bay Loop",
+      "description": "A steady coastal walk from Saltmere, 4.2 km long, with picnic tables along the way.",
+      "terrain": "Coastal",
+      "features": [
+        "loop",
+        "viewpoint",
+        "picnic area"
+      ],
+      "start": {
+        "town": "Saltmere",
+        "postcode": "SZ2 5HY",
+        "car_park": false
+      },
+      "opened_year": 1981,
+      "ascent_m": 232,
+      "length_km": 4.2,
+      "walkers_this_month": 1888,
+      "last_inspected": {
+        "$date": "2024-06-26T00:00:00Z"
+      },
+      "waymarked": true,
+      "park": "SLT",
+      "reviews": [
+        {
+          "walker": "Jamie",
+          "rating": 4
+        },
+        {
+          "walker": "Morgan",
+          "rating": 5
+        },
+        {
+          "walker": "Alex",
+          "rating": 4
+        },
+        {
+          "walker": "Rowan",
+          "rating": 4
+        },
+        {
+          "walker": "Sam",
+          "rating": 4
+        }
+      ],
+      "warning": {
+        "type": "Cliff edge",
+        "since_year": 2026
+      }
+    },
+    {
+      "trail_id": "T033",
+      "name": "Granite Island Path",
+      "description": "A gentle lakeside walk from Millbeck, 13.9 km long, with plenty of wildlife.",
+      "terrain": "Lakeside",
+      "features": [
+        "viewpoint",
+        "wildlife"
+      ],
+      "start": {
+        "town": "Millbeck",
+        "postcode": "JZ6 8PP",
+        "car_park": false
+      },
+      "opened_year": 2020,
+      "ascent_m": 113,
+      "length_km": 13.9,
+      "walkers_this_month": 3969,
+      "last_inspected": {
+        "$date": "2025-12-31T00:00:00Z"
+      },
+      "waymarked": true,
+      "park": "MLB",
+      "reviews": [
+        {
+          "walker": "Jamie",
+          "rating": 3
+        },
+        {
+          "walker": "Casey",
+          "rating": 3
+        }
+      ]
+    },
+    {
+      "trail_id": "T034",
+      "name": "Swallow Forest Loop",
+      "description": "A gentle forest walk from Kestrelby, 7.2 km long, with picnic tables along the way.",
+      "terrain": "Forest",
+      "features": [
+        "dog friendly",
+        "loop",
+        "picnic area"
+      ],
+      "start": {
+        "town": "Kestrelby",
+        "postcode": "IZ9 4EJ",
+        "car_park": false
+      },
+      "opened_year": 1994,
+      "ascent_m": 56,
+      "length_km": 7.2,
+      "walkers_this_month": 2038,
+      "last_inspected": {
+        "$date": "2025-11-10T00:00:00Z"
+      },
+      "waymarked": false,
+      "park": "HRW",
+      "reviews": [
+        {
+          "walker": "Harper",
+          "rating": 4
+        },
+        {
+          "walker": "Alex",
+          "rating": 3
+        },
+        {
+          "walker": "Casey",
+          "rating": 2
+        },
+        {
+          "walker": "Drew",
+          "rating": 4
+        }
+      ],
+      "warning": {
+        "type": "Muddy sections",
+        "since_year": 1997
+      }
+    },
+    {
+      "trail_id": "T035",
+      "name": "Granite Wood Way",
+      "description": "A steady forest walk from Durlow, 2.9 km long, with plenty of wildlife.",
+      "terrain": "Forest",
+      "features": [
+        "wildlife",
+        "dog friendly",
+        "parking"
+      ],
+      "start": {
+        "town": "Durlow",
+        "postcode": "UZ6 6XY",
+        "car_park": true
+      },
+      "opened_year": 2019,
+      "ascent_m": 287,
+      "length_km": 2.9,
+      "walkers_this_month": 804,
+      "last_inspected": {
+        "$date": "2025-08-02T00:00:00Z"
+      },
+      "waymarked": true,
+      "park": "TUL",
+      "reviews": [
+        {
+          "walker": "Sam",
+          "rating": 3
+        }
+      ],
+      "warning": {
+        "type": "Muddy sections",
+        "since_year": 2022
+      }
+    },
+    {
+      "trail_id": "T036",
+      "name": "Swallow Wood Way",
+      "description": "A steady forest walk from Rathkeel, 11.2 km long, with picnic tables along the way.",
+      "terrain": "Forest",
+      "features": [
+        "picnic area",
+        "waterfall",
+        "parking",
+        "dog friendly",
+        "cafe"
+      ],
+      "start": {
+        "town": "Rathkeel",
+        "postcode": "RZ1 2US",
+        "car_park": true
+      },
+      "opened_year": 2001,
+      "ascent_m": 336,
+      "length_km": 11.2,
+      "walkers_this_month": 3992,
+      "last_inspected": {
+        "$date": "2024-12-11T00:00:00Z"
+      },
+      "waymarked": true,
+      "park": "LSV",
+      "reviews": [
+        {
+          "walker": "Harper",
+          "rating": 2
+        },
+        {
+          "walker": "Casey",
+          "rating": 4
+        },
+        {
+          "walker": "Skyler",
+          "rating": 4
+        },
+        {
+          "walker": "Drew",
+          "rating": 3
+        }
+      ]
+    },
+    {
+      "trail_id": "T037",
+      "name": "Silver Peak Loop",
+      "description": "A tough mountain walk from Harrowmere, 12.7 km long, with a waterfall halfway round.",
+      "terrain": "Mountain",
+      "features": [
+        "waterfall",
+        "loop",
+        "steep"
+      ],
+      "start": {
+        "town": "Harrowmere",
+        "postcode": "HZ9 9FH",
+        "car_park": false
+      },
+      "opened_year": 2007,
+      "ascent_m": 514,
+      "length_km": 12.7,
+      "walkers_this_month": 3135,
+      "last_inspected": {
+        "$date": "2023-12-10T00:00:00Z"
+      },
+      "waymarked": true,
+      "park": "HRW",
+      "reviews": [
+        {
+          "walker": "Avery",
+          "rating": 5
+        },
+        {
+          "walker": "Casey",
+          "rating": 3
+        },
+        {
+          "walker": "Sam",
+          "rating": 4
+        },
+        {
+          "walker": "Morgan",
+          "rating": 2
+        }
+      ],
+      "warning": {
+        "type": "Loose scree",
+        "since_year": 2009
+      }
+    },
+    {
+      "trail_id": "T038",
+      "name": "Kestrel Lough Loop",
+      "description": "A gentle lakeside walk from Marrowby, 6.2 km long, with a cafe at the start.",
+      "terrain": "Lakeside",
+      "features": [
+        "picnic area",
+        "parking",
+        "viewpoint",
+        "cafe",
+        "loop"
+      ],
+      "start": {
+        "town": "Marrowby",
+        "postcode": "MZ8 7FZ",
+        "car_park": true
+      },
+      "opened_year": 2014,
+      "ascent_m": 69,
+      "length_km": 6.2,
+      "walkers_this_month": 1719,
+      "last_inspected": {
+        "$date": "2024-10-24T00:00:00Z"
+      },
+      "waymarked": true,
+      "park": "MLB",
+      "reviews": [
+        {
+          "walker": "Harper",
+          "rating": 3
+        },
+        {
+          "walker": "Morgan",
+          "rating": 4
+        }
+      ]
+    },
+    {
+      "trail_id": "T039",
+      "name": "Swallow Lough Trail",
+      "description": "A gentle lakeside walk from Carrowfield, 2.7 km long, with picnic tables along the way.",
+      "terrain": "Lakeside",
+      "features": [
+        "picnic area",
+        "parking"
+      ],
+      "start": {
+        "town": "Carrowfield",
+        "postcode": "CZ7 5AJ",
+        "car_park": true
+      },
+      "opened_year": 1991,
+      "ascent_m": 101,
+      "length_km": 2.7,
+      "walkers_this_month": 3143,
+      "last_inspected": {
+        "$date": "2026-06-12T00:00:00Z"
+      },
+      "waymarked": true,
+      "park": "STM",
+      "reviews": [
+        {
+          "walker": "Drew",
+          "rating": 3
+        }
+      ],
+      "warning": {
+        "type": "Flooding after rain",
+        "since_year": 2013
+      }
+    },
+    {
+      "trail_id": "T040",
+      "name": "Granite Shore Loop",
+      "description": "A gentle lakeside walk from Lisnavar, 5.2 km long, with picnic tables along the way.",
+      "terrain": "Lakeside",
+      "features": [
+        "loop",
+        "picnic area"
+      ],
+      "start": {
+        "town": "Lisnavar",
+        "postcode": "LZ4 9UE",
+        "car_park": false
+      },
+      "opened_year": 1975,
+      "ascent_m": 81,
+      "length_km": 5.2,
+      "walkers_this_month": 630,
+      "last_inspected": {
+        "$date": "2025-12-19T00:00:00Z"
+      },
+      "waymarked": true,
+      "park": "LSV",
+      "reviews": [
+        {
+          "walker": "Jamie",
+          "rating": 5
+        },
+        {
+          "walker": "Skyler",
+          "rating": 2
+        },
+        {
+          "walker": "Jordan",
+          "rating": 3
+        },
+        {
+          "walker": "Alex",
+          "rating": 4
+        }
+      ]
+    },
+    {
+      "trail_id": "T041",
+      "name": "Rowan Summit Loop",
+      "description": "A tough mountain walk from Brackenby, 15.2 km long, with plenty of wildlife.",
+      "terrain": "Mountain",
+      "features": [
+        "wildlife",
+        "loop"
+      ],
+      "start": {
+        "town": "Brackenby",
+        "postcode": "BZ8 1HT",
+        "car_park": false
+      },
+      "opened_year": 1998,
+      "ascent_m": 403,
+      "length_km": 15.2,
+      "walkers_this_month": 38,
+      "last_inspected": {
+        "$date": "2024-02-03T00:00:00Z"
+      },
+      "waymarked": false,
+      "park": "FRN",
+      "reviews": [
+        {
+          "walker": "Casey",
+          "rating": 4
+        },
+        {
+          "walker": "Alex",
+          "rating": 4
+        },
+        {
+          "walker": "Skyler",
+          "rating": 4
+        },
+        {
+          "walker": "Jordan",
+          "rating": 3
+        },
+        {
+          "walker": "Riley",
+          "rating": 3
+        },
+        {
+          "walker": "Drew",
+          "rating": 4
+        }
+      ]
+    },
+    {
+      "trail_id": "T042",
+      "name": "Hazel Peak Loop",
+      "description": "A tough mountain walk from Brackenby, 19.3 km long, with plenty of wildlife.",
+      "terrain": "Mountain",
+      "features": [
+        "historic site",
+        "loop",
+        "wildlife"
+      ],
+      "start": {
+        "town": "Brackenby",
+        "postcode": "BZ3 2QD",
+        "car_park": false
+      },
+      "opened_year": 1992,
+      "ascent_m": 882,
+      "length_km": 19.3,
+      "walkers_this_month": 277,
+      "last_inspected": {
+        "$date": "2023-05-26T00:00:00Z"
+      },
+      "waymarked": false,
+      "park": "FRN",
+      "reviews": [
+        {
+          "walker": "Rowan",
+          "rating": 3
+        },
+        {
+          "walker": "Morgan",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "trail_id": "T043",
+      "name": "Willow Point Loop",
+      "description": "A gentle coastal walk from Carrowfield, 15.9 km long, with a cafe at the start.",
+      "terrain": "Coastal",
+      "features": [
+        "loop",
+        "dog friendly",
+        "picnic area",
+        "cafe",
+        "viewpoint"
+      ],
+      "start": {
+        "town": "Carrowfield",
+        "postcode": "CZ5 3GT",
+        "car_park": false
+      },
+      "opened_year": 2009,
+      "ascent_m": 118,
+      "length_km": 15.9,
+      "walkers_this_month": 2052,
+      "last_inspected": {
+        "$date": "2024-01-13T00:00:00Z"
+      },
+      "waymarked": false,
+      "park": "STM",
+      "reviews": [
+        {
+          "walker": "Quinn",
+          "rating": 3
+        },
+        {
+          "walker": "Sam",
+          "rating": 3
+        },
+        {
+          "walker": "Riley",
+          "rating": 5
+        },
+        {
+          "walker": "Jordan",
+          "rating": 4
+        }
+      ]
+    },
+    {
+      "trail_id": "T044",
+      "name": "Swallow Fell Loop",
+      "description": "A tough moorland walk from Oakhaven, 22.9 km long, with plenty of wildlife.",
+      "terrain": "Moorland",
+      "features": [
+        "parking",
+        "viewpoint",
+        "loop",
+        "historic site",
+        "wildlife"
+      ],
+      "start": {
+        "town": "Oakhaven",
+        "postcode": "OZ5 1JT",
+        "car_park": true
+      },
+      "opened_year": 1990,
+      "ascent_m": 468,
+      "length_km": 22.9,
+      "walkers_this_month": 1535,
+      "last_inspected": {
+        "$date": "2023-10-10T00:00:00Z"
+      },
+      "waymarked": false,
+      "park": "HRW",
+      "reviews": [
+        {
+          "walker": "Skyler",
+          "rating": 5
+        },
+        {
+          "walker": "Riley",
+          "rating": 4
+        },
+        {
+          "walker": "Taylor",
+          "rating": 3
+        },
+        {
+          "walker": "Avery",
+          "rating": 4
+        }
+      ]
+    },
+    {
+      "trail_id": "T045",
+      "name": "Larch Bog Path",
+      "description": "A tough moorland walk from Harrowmere, 15 km long, with wide views from the top.",
+      "terrain": "Moorland",
+      "features": [
+        "historic site",
+        "viewpoint",
+        "steep"
+      ],
+      "start": {
+        "town": "Harrowmere",
+        "postcode": "HZ7 7LU",
+        "car_park": false
+      },
+      "opened_year": 1979,
+      "ascent_m": 529,
+      "length_km": 15.0,
+      "walkers_this_month": 205,
+      "last_inspected": {
+        "$date": "2025-07-03T00:00:00Z"
+      },
+      "waymarked": false,
+      "park": "HRW",
+      "reviews": [
+        {
+          "walker": "Skyler",
+          "rating": 4
+        },
+        {
+          "walker": "Harper",
+          "rating": 5
+        },
+        {
+          "walker": "Quinn",
+          "rating": 4
+        },
+        {
+          "walker": "Jordan",
+          "rating": 4
+        }
+      ],
+      "warning": {
+        "type": "Livestock",
+        "since_year": 1983
+      }
+    },
+    {
+      "trail_id": "T046",
+      "name": "Foxglove Bridge Loop",
+      "description": "A gentle riverside walk from Kilbrook, 8.4 km long, with a waterfall halfway round.",
+      "terrain": "Riverside",
+      "features": [
+        "historic site",
+        "dog friendly",
+        "wildlife",
+        "loop",
+        "waterfall"
+      ],
+      "start": {
+        "town": "Kilbrook",
+        "postcode": "KZ4 8DU",
+        "car_park": false
+      },
+      "opened_year": 1976,
+      "ascent_m": 108,
+      "length_km": 8.4,
+      "walkers_this_month": 3543,
+      "last_inspected": {
+        "$date": "2024-10-11T00:00:00Z"
+      },
+      "waymarked": true,
+      "park": "LSV",
+      "reviews": [
+        {
+          "walker": "Morgan",
+          "rating": 2
+        }
+      ]
+    },
+    {
+      "trail_id": "T047",
+      "name": "Ravens Lough Loop",
+      "description": "A gentle lakeside walk from Rathkeel, 7 km long, with picnic tables along the way.",
+      "terrain": "Lakeside",
+      "features": [
+        "loop",
+        "parking",
+        "picnic area"
+      ],
+      "start": {
+        "town": "Rathkeel",
+        "postcode": "RZ6 2ET",
+        "car_park": true
+      },
+      "opened_year": 1995,
+      "ascent_m": 88,
+      "length_km": 7.0,
+      "walkers_this_month": 2593,
+      "last_inspected": {
+        "$date": "2026-09-07T00:00:00Z"
+      },
+      "waymarked": true,
+      "park": "LSV",
+      "reviews": [
+        {
+          "walker": "Harper",
+          "rating": 2
+        },
+        {
+          "walker": "Riley",
+          "rating": 4
+        },
+        {
+          "walker": "Avery",
+          "rating": 3
+        },
+        {
+          "walker": "Jordan",
+          "rating": 2
+        }
+      ],
+      "warning": {
+        "type": "Livestock",
+        "since_year": 2013
+      }
+    },
+    {
+      "trail_id": "T048",
+      "name": "Curlew Island Walk",
+      "description": "A gentle lakeside walk from Northwick, 3.4 km long, with picnic tables along the way.",
+      "terrain": "Lakeside",
+      "features": [
+        "viewpoint",
+        "parking",
+        "wildlife",
+        "picnic area",
+        "accessible path"
+      ],
+      "start": {
+        "town": "Northwick",
+        "postcode": "NZ7 1XF",
+        "car_park": true
+      },
+      "opened_year": 2011,
+      "ascent_m": 54,
+      "length_km": 3.4,
+      "walkers_this_month": 380,
+      "last_inspected": {
+        "$date": "2025-02-22T00:00:00Z"
+      },
+      "waymarked": false,
+      "park": "STM",
+      "reviews": [
+        {
+          "walker": "Riley",
+          "rating": 3
+        },
+        {
+          "walker": "Jamie",
+          "rating": 3
+        },
+        {
+          "walker": "Casey",
+          "rating": 5
+        },
+        {
+          "walker": "Rowan",
+          "rating": 4
+        },
+        {
+          "walker": "Morgan",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "trail_id": "T049",
+      "name": "Badger Bog Loop",
+      "description": "A steady moorland walk from Pennick, 6.5 km long, with plenty of wildlife.",
+      "terrain": "Moorland",
+      "features": [
+        "viewpoint",
+        "wildlife",
+        "loop",
+        "parking",
+        "historic site"
+      ],
+      "start": {
+        "town": "Pennick",
+        "postcode": "PZ2 8AJ",
+        "car_park": true
+      },
+      "opened_year": 2018,
+      "ascent_m": 247,
+      "length_km": 6.5,
+      "walkers_this_month": 800,
+      "last_inspected": {
+        "$date": "2023-03-03T00:00:00Z"
+      },
+      "waymarked": false,
+      "park": "TUL",
+      "reviews": [
+        {
+          "walker": "Riley",
+          "rating": 4
+        },
+        {
+          "walker": "Quinn",
+          "rating": 2
+        },
+        {
+          "walker": "Skyler",
+          "rating": 4
+        }
+      ]
+    },
+    {
+      "trail_id": "T050",
+      "name": "Rowan Weir Way",
+      "description": "A gentle riverside walk from Marrowby, 5.2 km long, with picnic tables along the way.",
+      "terrain": "Riverside",
+      "features": [
+        "parking",
+        "cafe",
+        "picnic area",
+        "wildlife"
+      ],
+      "start": {
+        "town": "Marrowby",
+        "postcode": "MZ9 8EZ",
+        "car_park": true
+      },
+      "opened_year": 2020,
+      "ascent_m": 68,
+      "length_km": 5.2,
+      "walkers_this_month": 3120,
+      "last_inspected": {
+        "$date": "2024-05-05T00:00:00Z"
+      },
+      "waymarked": true,
+      "park": "MLB",
+      "reviews": [
+        {
+          "walker": "Jamie",
+          "rating": 4
+        },
+        {
+          "walker": "Quinn",
+          "rating": 4
+        },
+        {
+          "walker": "Taylor",
+          "rating": 4
+        },
+        {
+          "walker": "Rowan",
+          "rating": 3
+        },
+        {
+          "walker": "Harper",
+          "rating": 3
+        }
+      ]
+    },
+    {
+      "trail_id": "T051",
+      "name": "Silver Bog Path",
+      "description": "A tough moorland walk from Pennick, 20.4 km long, with a steep final climb.",
+      "terrain": "Moorland",
+      "features": [
+        "viewpoint",
+        "steep",
+        "parking",
+        "wildlife",
+        "historic site"
+      ],
+      "start": {
+        "town": "Pennick",
+        "postcode": "PZ3 8LL",
+        "car_park": true
+      },
+      "opened_year": 2000,
+      "ascent_m": 417,
+      "length_km": 20.4,
+      "walkers_this_month": 2600,
+      "last_inspected": {
+        "$date": "2025-07-06T00:00:00Z"
+      },
+      "waymarked": true,
+      "park": "TUL",
+      "reviews": [
+        {
+          "walker": "Casey",
+          "rating": 4
+        },
+        {
+          "walker": "Alex",
+          "rating": 2
+        },
+        {
+          "walker": "Avery",
+          "rating": 4
+        }
+      ],
+      "warning": {
+        "type": "Livestock",
+        "since_year": 2015
+      }
+    },
+    {
+      "trail_id": "T052",
+      "name": "Foxglove Shore Path",
+      "description": "A gentle lakeside walk from Dunvarra, 3.3 km long, with plenty of wildlife.",
+      "terrain": "Lakeside",
+      "features": [
+        "accessible path",
+        "wildlife"
+      ],
+      "start": {
+        "town": "Dunvarra",
+        "postcode": "DZ2 4RF",
+        "car_park": false
+      },
+      "opened_year": 1975,
+      "ascent_m": 69,
+      "length_km": 3.3,
+      "walkers_this_month": 1647,
+      "last_inspected": {
+        "$date": "2023-05-15T00:00:00Z"
+      },
+      "waymarked": true,
+      "park": "MLB",
+      "reviews": [
+        {
+          "walker": "Quinn",
+          "rating": 4
+        },
+        {
+          "walker": "Alex",
+          "rating": 5
+        },
+        {
+          "walker": "Jordan",
+          "rating": 4
+        },
+        {
+          "walker": "Casey",
+          "rating": 3
+        },
+        {
+          "walker": "Harper",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "trail_id": "T053",
+      "name": "Curlew Island Path",
+      "description": "A gentle lakeside walk from Marrowby, 2.8 km long, with a cafe at the start.",
+      "terrain": "Lakeside",
+      "features": [
+        "cafe",
+        "accessible path",
+        "viewpoint",
+        "picnic area"
+      ],
+      "start": {
+        "town": "Marrowby",
+        "postcode": "MZ3 4NG",
+        "car_park": false
+      },
+      "opened_year": 1986,
+      "ascent_m": 42,
+      "length_km": 2.8,
+      "walkers_this_month": 2290,
+      "last_inspected": {
+        "$date": "2025-02-04T00:00:00Z"
+      },
+      "waymarked": true,
+      "park": "MLB",
+      "reviews": [
+        {
+          "walker": "Riley",
+          "rating": 2
+        },
+        {
+          "walker": "Jordan",
+          "rating": 5
+        },
+        {
+          "walker": "Casey",
+          "rating": 4
+        }
+      ]
+    },
+    {
+      "trail_id": "T054",
+      "name": "Otter Shore Loop",
+      "description": "A gentle lakeside walk from Carrowfield, 6.6 km long, with quiet paths all the way.",
+      "terrain": "Lakeside",
+      "features": [
+        "parking",
+        "loop",
+        "dog friendly"
+      ],
+      "start": {
+        "town": "Carrowfield",
+        "postcode": "CZ7 9UJ",
+        "car_park": true
+      },
+      "opened_year": 2000,
+      "ascent_m": 49,
+      "length_km": 6.6,
+      "walkers_this_month": 3809,
+      "last_inspected": {
+        "$date": "2023-10-12T00:00:00Z"
+      },
+      "waymarked": false,
+      "park": "STM",
+      "reviews": [
+        {
+          "walker": "Riley",
+          "rating": 3
+        },
+        {
+          "walker": "Jordan",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "trail_id": "T055",
+      "name": "Rowan Ridge Loop",
+      "description": "A steady mountain walk from Fernhollow, 12.2 km long, with plenty of wildlife.",
+      "terrain": "Mountain",
+      "features": [
+        "historic site",
+        "wildlife",
+        "parking",
+        "loop"
+      ],
+      "start": {
+        "town": "Fernhollow",
+        "postcode": "FZ5 8UU",
+        "car_park": true
+      },
+      "opened_year": 2020,
+      "ascent_m": 366,
+      "length_km": 12.2,
+      "walkers_this_month": 343,
+      "last_inspected": {
+        "$date": "2025-02-13T00:00:00Z"
+      },
+      "waymarked": true,
+      "park": "FRN",
+      "reviews": [
+        {
+          "walker": "Drew",
+          "rating": 2
+        },
+        {
+          "walker": "Rowan",
+          "rating": 5
+        },
+        {
+          "walker": "Skyler",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "trail_id": "T056",
+      "name": "Kestrel Bridge Loop",
+      "description": "A gentle riverside walk from Fernhollow, 9.4 km long, with an old ruin to explore.",
+      "terrain": "Riverside",
+      "features": [
+        "parking",
+        "dog friendly",
+        "historic site",
+        "loop",
+        "cafe"
+      ],
+      "start": {
+        "town": "Fernhollow",
+        "postcode": "FZ4 4TD",
+        "car_park": true
+      },
+      "opened_year": 1995,
+      "ascent_m": 54,
+      "length_km": 9.4,
+      "walkers_this_month": 1094,
+      "last_inspected": {
+        "$date": "2024-08-30T00:00:00Z"
+      },
+      "waymarked": true,
+      "park": "FRN",
+      "reviews": [
+        {
+          "walker": "Rowan",
+          "rating": 4
+        },
+        {
+          "walker": "Morgan",
+          "rating": 3
+        },
+        {
+          "walker": "Drew",
+          "rating": 5
+        },
+        {
+          "walker": "Quinn",
+          "rating": 4
+        },
+        {
+          "walker": "Sam",
+          "rating": 2
+        }
+      ]
+    },
+    {
+      "trail_id": "T057",
+      "name": "Foxglove Wood Loop",
+      "description": "A gentle forest walk from Kilbrook, 9.9 km long, with picnic tables along the way.",
+      "terrain": "Forest",
+      "features": [
+        "cafe",
+        "parking",
+        "picnic area",
+        "loop",
+        "dog friendly"
+      ],
+      "start": {
+        "town": "Kilbrook",
+        "postcode": "KZ6 1RE",
+        "car_park": true
+      },
+      "opened_year": 1983,
+      "ascent_m": 90,
+      "length_km": 9.9,
+      "walkers_this_month": 1852,
+      "last_inspected": {
+        "$date": "2026-05-05T00:00:00Z"
+      },
+      "waymarked": true,
+      "park": "LSV",
+      "reviews": [
+        {
+          "walker": "Harper",
+          "rating": 4
+        }
+      ]
+    },
+    {
+      "trail_id": "T058",
+      "name": "Kestrel Strand Way",
+      "description": "A gentle coastal walk from Wrenfield, 17.9 km long, with a cafe at the start.",
+      "terrain": "Coastal",
+      "features": [
+        "historic site",
+        "dog friendly",
+        "cafe",
+        "wildlife",
+        "parking"
+      ],
+      "start": {
+        "town": "Wrenfield",
+        "postcode": "WZ5 7FG",
+        "car_park": true
+      },
+      "opened_year": 1991,
+      "ascent_m": 80,
+      "length_km": 17.9,
+      "walkers_this_month": 746,
+      "last_inspected": {
+        "$date": "2023-08-14T00:00:00Z"
+      },
+      "waymarked": false,
+      "park": "SLT",
+      "reviews": [
+        {
+          "walker": "Morgan",
+          "rating": 3
+        },
+        {
+          "walker": "Drew",
+          "rating": 4
+        },
+        {
+          "walker": "Harper",
+          "rating": 4
+        }
+      ]
+    },
+    {
+      "trail_id": "T059",
+      "name": "Foxglove Bog Path",
+      "description": "A tough moorland walk from Harrowmere, 9.4 km long, with an old ruin to explore.",
+      "terrain": "Moorland",
+      "features": [
+        "viewpoint",
+        "parking",
+        "historic site"
+      ],
+      "start": {
+        "town": "Harrowmere",
+        "postcode": "HZ4 8LD",
+        "car_park": true
+      },
+      "opened_year": 2015,
+      "ascent_m": 580,
+      "length_km": 9.4,
+      "walkers_this_month": 3938,
+      "last_inspected": {
+        "$date": "2026-01-05T00:00:00Z"
+      },
+      "waymarked": true,
+      "park": "HRW",
+      "reviews": [
+        {
+          "walker": "Rowan",
+          "rating": 3
+        },
+        {
+          "walker": "Taylor",
+          "rating": 3
+        }
+      ],
+      "warning": {
+        "type": "Boggy ground",
+        "since_year": 2020
+      }
+    },
+    {
+      "trail_id": "T060",
+      "name": "Silver River Loop",
+      "description": "A gentle riverside walk from Kilbrook, 3.1 km long, with plenty of wildlife.",
+      "terrain": "Riverside",
+      "features": [
+        "wildlife",
+        "loop",
+        "cafe",
+        "historic site",
+        "accessible path"
+      ],
+      "start": {
+        "town": "Kilbrook",
+        "postcode": "KZ2 4XH",
+        "car_park": false
+      },
+      "opened_year": 2019,
+      "ascent_m": 78,
+      "length_km": 3.1,
+      "walkers_this_month": 1719,
+      "last_inspected": {
+        "$date": "2023-12-08T00:00:00Z"
+      },
+      "waymarked": false,
+      "park": "LSV",
+      "reviews": [
+        {
+          "walker": "Harper",
+          "rating": 3
+        },
+        {
+          "walker": "Quinn",
+          "rating": 5
+        },
+        {
+          "walker": "Taylor",
+          "rating": 3
+        },
+        {
+          "walker": "Jamie",
+          "rating": 3
+        }
+      ]
+    }
+  ],
+  "parks": [
+    {
+      "code": "HRW",
+      "name": "Harrowmere Hills Park",
+      "county": "Carrowmore",
+      "area_km2": 570,
+      "visitor_centre": true
+    },
+    {
+      "code": "SLT",
+      "name": "Saltmere Coast Park",
+      "county": "Westmarch",
+      "area_km2": 210,
+      "visitor_centre": true
+    },
+    {
+      "code": "TUL",
+      "name": "Tullyvore Uplands",
+      "county": "Fernvale",
+      "area_km2": 1180,
+      "visitor_centre": false
+    },
+    {
+      "code": "FRN",
+      "name": "Fernhollow Forest Park",
+      "county": "Westmarch",
+      "area_km2": 320,
+      "visitor_centre": true
+    },
+    {
+      "code": "STM",
+      "name": "Strandmore Shores",
+      "county": "Carrowmore",
+      "area_km2": 150,
+      "visitor_centre": true
+    },
+    {
+      "code": "LSV",
+      "name": "Lisnavar Lakelands",
+      "county": "Ashdale",
+      "area_km2": 640,
+      "visitor_centre": false
+    },
+    {
+      "code": "MLB",
+      "name": "Millbeck Valley Way",
+      "county": "Fernvale",
+      "area_km2": 95,
+      "visitor_centre": false
+    },
+    {
+      "code": "CRP",
+      "name": "Corrie Peaks",
+      "county": "Ashdale",
+      "area_km2": 150,
+      "visitor_centre": true
+    }
+  ],
+  "walks": [
+    {
+      "walk_id": "WK0001",
+      "trail_id": "T027",
+      "walker": "Mark Dempster",
+      "walked": {
+        "$date": "2024-01-06T00:00:00Z"
+      },
+      "minutes": 125,
+      "weather": "Dry",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0002",
+      "trail_id": "T001",
+      "walker": "Ben Wylie",
+      "walked": {
+        "$date": "2024-01-07T00:00:00Z"
+      },
+      "minutes": 289,
+      "weather": "Snow",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0003",
+      "trail_id": "T053",
+      "walker": "Hannah Leckey",
+      "walked": {
+        "$date": "2024-01-08T00:00:00Z"
+      },
+      "minutes": 40,
+      "weather": "Wet",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0004",
+      "trail_id": "T032",
+      "walker": "Kate McKeown",
+      "walked": {
+        "$date": "2024-01-09T00:00:00Z"
+      },
+      "minutes": 86,
+      "weather": "Dry",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0005",
+      "trail_id": "T018",
+      "walker": "Hugo Jamison",
+      "walked": {
+        "$date": "2024-01-18T00:00:00Z"
+      },
+      "minutes": 57,
+      "weather": "Dry",
+      "completed": false
+    },
+    {
+      "walk_id": "WK0006",
+      "trail_id": "T020",
+      "walker": "Tom Wylie",
+      "walked": {
+        "$date": "2024-02-04T00:00:00Z"
+      },
+      "minutes": 331,
+      "weather": "Snow",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0007",
+      "trail_id": "T031",
+      "walker": "Liam Santos",
+      "walked": {
+        "$date": "2024-02-14T00:00:00Z"
+      },
+      "minutes": 237,
+      "weather": "Snow",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0008",
+      "trail_id": "T037",
+      "walker": "Conor Neely",
+      "walked": {
+        "$date": "2024-02-15T00:00:00Z"
+      },
+      "minutes": 280,
+      "weather": "Windy",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0009",
+      "trail_id": "T009",
+      "walker": "Eva Nowak",
+      "walked": {
+        "$date": "2024-02-16T00:00:00Z"
+      },
+      "minutes": 50,
+      "weather": "Windy",
+      "completed": false
+    },
+    {
+      "walk_id": "WK0010",
+      "trail_id": "T019",
+      "walker": "Megan Gillen",
+      "walked": {
+        "$date": "2024-02-18T00:00:00Z"
+      },
+      "minutes": 315,
+      "weather": "Wet",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0011",
+      "trail_id": "T001",
+      "walker": "Ethan Kernaghan",
+      "walked": {
+        "$date": "2024-02-19T00:00:00Z"
+      },
+      "minutes": 115,
+      "weather": "Wet",
+      "completed": false
+    },
+    {
+      "walk_id": "WK0012",
+      "trail_id": "T057",
+      "walker": "Kieran Ferris",
+      "walked": {
+        "$date": "2024-02-19T00:00:00Z"
+      },
+      "minutes": 148,
+      "weather": "Wet",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0013",
+      "trail_id": "T006",
+      "walker": "Noor Pollock",
+      "walked": {
+        "$date": "2024-03-20T00:00:00Z"
+      },
+      "minutes": 254,
+      "weather": "Dry",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0014",
+      "trail_id": "T022",
+      "walker": "Patrick Dorrian",
+      "walked": {
+        "$date": "2024-03-25T00:00:00Z"
+      },
+      "minutes": 347,
+      "weather": "Snow",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0015",
+      "trail_id": "T049",
+      "walker": "Noor Santos",
+      "walked": {
+        "$date": "2024-03-26T00:00:00Z"
+      },
+      "minutes": 127,
+      "weather": "Snow",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0016",
+      "trail_id": "T010",
+      "walker": "Harry Kowalski",
+      "walked": {
+        "$date": "2024-04-02T00:00:00Z"
+      },
+      "minutes": 87,
+      "weather": "Wet",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0017",
+      "trail_id": "T002",
+      "walker": "Dearbhla Prentice",
+      "walked": {
+        "$date": "2024-04-17T00:00:00Z"
+      },
+      "minutes": 406,
+      "weather": "Dry",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0018",
+      "trail_id": "T020",
+      "walker": "Patrick Ferris",
+      "walked": {
+        "$date": "2024-05-01T00:00:00Z"
+      },
+      "minutes": 315,
+      "weather": "Dry",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0019",
+      "trail_id": "T022",
+      "walker": "Ibrahim Shields",
+      "walked": {
+        "$date": "2024-05-04T00:00:00Z"
+      },
+      "minutes": 468,
+      "weather": "Windy",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0020",
+      "trail_id": "T011",
+      "walker": "Megan Quigg",
+      "walked": {
+        "$date": "2024-06-28T00:00:00Z"
+      },
+      "minutes": 144,
+      "weather": "Dry",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0021",
+      "trail_id": "T054",
+      "walker": "Noor Jamison",
+      "walked": {
+        "$date": "2024-06-30T00:00:00Z"
+      },
+      "minutes": 97,
+      "weather": "Wet",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0022",
+      "trail_id": "T016",
+      "walker": "Adam Toal",
+      "walked": {
+        "$date": "2024-07-03T00:00:00Z"
+      },
+      "minutes": 172,
+      "weather": "Dry",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0023",
+      "trail_id": "T022",
+      "walker": "Callum Agarwal",
+      "walked": {
+        "$date": "2024-07-04T00:00:00Z"
+      },
+      "minutes": 351,
+      "weather": "Dry",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0024",
+      "trail_id": "T035",
+      "walker": "Amira Wylie",
+      "walked": {
+        "$date": "2024-07-04T00:00:00Z"
+      },
+      "minutes": 71,
+      "weather": "Wet",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0025",
+      "trail_id": "T037",
+      "walker": "Sean Jamison",
+      "walked": {
+        "$date": "2024-07-08T00:00:00Z"
+      },
+      "minutes": 211,
+      "weather": "Dry",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0026",
+      "trail_id": "T034",
+      "walker": "Ethan Beattie",
+      "walked": {
+        "$date": "2024-07-31T00:00:00Z"
+      },
+      "minutes": 111,
+      "weather": "Windy",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0027",
+      "trail_id": "T048",
+      "walker": "Callum Beattie",
+      "walked": {
+        "$date": "2024-08-10T00:00:00Z"
+      },
+      "minutes": 56,
+      "weather": "Dry",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0028",
+      "trail_id": "T056",
+      "walker": "Sean Warnock",
+      "walked": {
+        "$date": "2024-08-28T00:00:00Z"
+      },
+      "minutes": 48,
+      "weather": "Wet",
+      "completed": false
+    },
+    {
+      "walk_id": "WK0029",
+      "trail_id": "T053",
+      "walker": "Niall Usher",
+      "walked": {
+        "$date": "2024-08-31T00:00:00Z"
+      },
+      "minutes": 45,
+      "weather": "Windy",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0030",
+      "trail_id": "T026",
+      "walker": "Mateo Prentice",
+      "walked": {
+        "$date": "2024-10-03T00:00:00Z"
+      },
+      "minutes": 169,
+      "weather": "Windy",
+      "completed": false
+    },
+    {
+      "walk_id": "WK0031",
+      "trail_id": "T020",
+      "walker": "Aoife Ennis",
+      "walked": {
+        "$date": "2024-10-28T00:00:00Z"
+      },
+      "minutes": 324,
+      "weather": "Dry",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0032",
+      "trail_id": "T032",
+      "walker": "Hugo Greer",
+      "walked": {
+        "$date": "2024-11-01T00:00:00Z"
+      },
+      "minutes": 87,
+      "weather": "Wet",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0033",
+      "trail_id": "T043",
+      "walker": "Megan Dempster",
+      "walked": {
+        "$date": "2024-11-01T00:00:00Z"
+      },
+      "minutes": 234,
+      "weather": "Dry",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0034",
+      "trail_id": "T024",
+      "walker": "Liam Dempster",
+      "walked": {
+        "$date": "2024-11-02T00:00:00Z"
+      },
+      "minutes": 222,
+      "weather": "Dry",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0035",
+      "trail_id": "T055",
+      "walker": "Callum Beattie",
+      "walked": {
+        "$date": "2024-11-02T00:00:00Z"
+      },
+      "minutes": 195,
+      "weather": "Windy",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0036",
+      "trail_id": "T001",
+      "walker": "Zara Nowak",
+      "walked": {
+        "$date": "2024-11-11T00:00:00Z"
+      },
+      "minutes": 322,
+      "weather": "Dry",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0037",
+      "trail_id": "T032",
+      "walker": "Tara Lavery",
+      "walked": {
+        "$date": "2024-11-14T00:00:00Z"
+      },
+      "minutes": 105,
+      "weather": "Dry",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0038",
+      "trail_id": "T048",
+      "walker": "Daniel Quigg",
+      "walked": {
+        "$date": "2024-11-14T00:00:00Z"
+      },
+      "minutes": 65,
+      "weather": "Windy",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0039",
+      "trail_id": "T030",
+      "walker": "Liam Keery",
+      "walked": {
+        "$date": "2024-11-15T00:00:00Z"
+      },
+      "minutes": 52,
+      "weather": "Wet",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0040",
+      "trail_id": "T060",
+      "walker": "Patrick Agarwal",
+      "walked": {
+        "$date": "2024-11-22T00:00:00Z"
+      },
+      "minutes": 60,
+      "weather": "Dry",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0041",
+      "trail_id": "T059",
+      "walker": "Liam Leckey",
+      "walked": {
+        "$date": "2024-11-30T00:00:00Z"
+      },
+      "minutes": 174,
+      "weather": "Wet",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0042",
+      "trail_id": "T008",
+      "walker": "Daniel Okafor",
+      "walked": {
+        "$date": "2024-12-08T00:00:00Z"
+      },
+      "minutes": 342,
+      "weather": "Wet",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0043",
+      "trail_id": "T059",
+      "walker": "Hannah Alcorn",
+      "walked": {
+        "$date": "2024-12-19T00:00:00Z"
+      },
+      "minutes": 119,
+      "weather": "Snow",
+      "completed": false
+    },
+    {
+      "walk_id": "WK0044",
+      "trail_id": "T010",
+      "walker": "Tara Warnock",
+      "walked": {
+        "$date": "2024-12-22T00:00:00Z"
+      },
+      "minutes": 93,
+      "weather": "Dry",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0045",
+      "trail_id": "T055",
+      "walker": "Amira Ferris",
+      "walked": {
+        "$date": "2025-01-13T00:00:00Z"
+      },
+      "minutes": 239,
+      "weather": "Snow",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0046",
+      "trail_id": "T017",
+      "walker": "Kate Kernaghan",
+      "walked": {
+        "$date": "2025-01-14T00:00:00Z"
+      },
+      "minutes": 245,
+      "weather": "Snow",
+      "completed": false
+    },
+    {
+      "walk_id": "WK0047",
+      "trail_id": "T004",
+      "walker": "Leah Okafor",
+      "walked": {
+        "$date": "2025-01-15T00:00:00Z"
+      },
+      "minutes": 321,
+      "weather": "Windy",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0048",
+      "trail_id": "T038",
+      "walker": "Freya Santos",
+      "walked": {
+        "$date": "2025-01-16T00:00:00Z"
+      },
+      "minutes": 120,
+      "weather": "Snow",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0049",
+      "trail_id": "T007",
+      "walker": "Mateo Yeates",
+      "walked": {
+        "$date": "2025-01-18T00:00:00Z"
+      },
+      "minutes": 42,
+      "weather": "Windy",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0050",
+      "trail_id": "T027",
+      "walker": "Zara Keery",
+      "walked": {
+        "$date": "2025-01-22T00:00:00Z"
+      },
+      "minutes": 139,
+      "weather": "Snow",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0051",
+      "trail_id": "T054",
+      "walker": "Ben Lavery",
+      "walked": {
+        "$date": "2025-02-06T00:00:00Z"
+      },
+      "minutes": 104,
+      "weather": "Dry",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0052",
+      "trail_id": "T037",
+      "walker": "Ryan Warnock",
+      "walked": {
+        "$date": "2025-02-15T00:00:00Z"
+      },
+      "minutes": 274,
+      "weather": "Windy",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0053",
+      "trail_id": "T008",
+      "walker": "Grace Wylie",
+      "walked": {
+        "$date": "2025-02-20T00:00:00Z"
+      },
+      "minutes": 287,
+      "weather": "Dry",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0054",
+      "trail_id": "T031",
+      "walker": "Una Magill",
+      "walked": {
+        "$date": "2025-02-25T00:00:00Z"
+      },
+      "minutes": 242,
+      "weather": "Snow",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0055",
+      "trail_id": "T044",
+      "walker": "Noor Dempster",
+      "walked": {
+        "$date": "2025-02-27T00:00:00Z"
+      },
+      "minutes": 436,
+      "weather": "Wet",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0056",
+      "trail_id": "T029",
+      "walker": "Lena Rainey",
+      "walked": {
+        "$date": "2025-03-13T00:00:00Z"
+      },
+      "minutes": 66,
+      "weather": "Windy",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0057",
+      "trail_id": "T015",
+      "walker": "Victor Orr",
+      "walked": {
+        "$date": "2025-03-18T00:00:00Z"
+      },
+      "minutes": 347,
+      "weather": "Wet",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0058",
+      "trail_id": "T029",
+      "walker": "Rachel Usher",
+      "walked": {
+        "$date": "2025-03-20T00:00:00Z"
+      },
+      "minutes": 84,
+      "weather": "Dry",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0059",
+      "trail_id": "T018",
+      "walker": "Sophie Wylie",
+      "walked": {
+        "$date": "2025-03-22T00:00:00Z"
+      },
+      "minutes": 211,
+      "weather": "Dry",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0060",
+      "trail_id": "T035",
+      "walker": "Erin Santos",
+      "walked": {
+        "$date": "2025-03-22T00:00:00Z"
+      },
+      "minutes": 64,
+      "weather": "Windy",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0061",
+      "trail_id": "T053",
+      "walker": "Darius Hanna",
+      "walked": {
+        "$date": "2025-03-25T00:00:00Z"
+      },
+      "minutes": 48,
+      "weather": "Dry",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0062",
+      "trail_id": "T015",
+      "walker": "Isla Beattie",
+      "walked": {
+        "$date": "2025-03-26T00:00:00Z"
+      },
+      "minutes": 355,
+      "weather": "Snow",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0063",
+      "trail_id": "T052",
+      "walker": "Dearbhla Hagan",
+      "walked": {
+        "$date": "2025-04-08T00:00:00Z"
+      },
+      "minutes": 49,
+      "weather": "Wet",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0064",
+      "trail_id": "T041",
+      "walker": "Ibrahim Prentice",
+      "walked": {
+        "$date": "2025-04-11T00:00:00Z"
+      },
+      "minutes": 257,
+      "weather": "Wet",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0065",
+      "trail_id": "T010",
+      "walker": "Ibrahim Rainey",
+      "walked": {
+        "$date": "2025-04-24T00:00:00Z"
+      },
+      "minutes": 79,
+      "weather": "Dry",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0066",
+      "trail_id": "T053",
+      "walker": "Sophie Santos",
+      "walked": {
+        "$date": "2025-05-03T00:00:00Z"
+      },
+      "minutes": 42,
+      "weather": "Wet",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0067",
+      "trail_id": "T059",
+      "walker": "Victor Santos",
+      "walked": {
+        "$date": "2025-05-03T00:00:00Z"
+      },
+      "minutes": 193,
+      "weather": "Wet",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0068",
+      "trail_id": "T055",
+      "walker": "Eva Kernaghan",
+      "walked": {
+        "$date": "2025-05-04T00:00:00Z"
+      },
+      "minutes": 256,
+      "weather": "Wet",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0069",
+      "trail_id": "T033",
+      "walker": "Ben Corkin",
+      "walked": {
+        "$date": "2025-05-19T00:00:00Z"
+      },
+      "minutes": 206,
+      "weather": "Wet",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0070",
+      "trail_id": "T017",
+      "walker": "Jack Wylie",
+      "walked": {
+        "$date": "2025-06-05T00:00:00Z"
+      },
+      "minutes": 347,
+      "weather": "Dry",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0071",
+      "trail_id": "T013",
+      "walker": "Beth Dorrian",
+      "walked": {
+        "$date": "2025-06-10T00:00:00Z"
+      },
+      "minutes": 173,
+      "weather": "Wet",
+      "completed": false
+    },
+    {
+      "walk_id": "WK0072",
+      "trail_id": "T010",
+      "walker": "Kieran Dorrian",
+      "walked": {
+        "$date": "2025-06-22T00:00:00Z"
+      },
+      "minutes": 56,
+      "weather": "Wet",
+      "completed": false
+    },
+    {
+      "walk_id": "WK0073",
+      "trail_id": "T032",
+      "walker": "Megan Usher",
+      "walked": {
+        "$date": "2025-06-22T00:00:00Z"
+      },
+      "minutes": 87,
+      "weather": "Dry",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0074",
+      "trail_id": "T006",
+      "walker": "Fionn Greer",
+      "walked": {
+        "$date": "2025-06-29T00:00:00Z"
+      },
+      "minutes": 207,
+      "weather": "Wet",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0075",
+      "trail_id": "T014",
+      "walker": "Ethan Neely",
+      "walked": {
+        "$date": "2025-07-03T00:00:00Z"
+      },
+      "minutes": 223,
+      "weather": "Dry",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0076",
+      "trail_id": "T003",
+      "walker": "Niall Santos",
+      "walked": {
+        "$date": "2025-07-10T00:00:00Z"
+      },
+      "minutes": 148,
+      "weather": "Windy",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0077",
+      "trail_id": "T004",
+      "walker": "Ibrahim Kernaghan",
+      "walked": {
+        "$date": "2025-07-13T00:00:00Z"
+      },
+      "minutes": 361,
+      "weather": "Wet",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0078",
+      "trail_id": "T030",
+      "walker": "Megan Sloan",
+      "walked": {
+        "$date": "2025-07-22T00:00:00Z"
+      },
+      "minutes": 49,
+      "weather": "Dry",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0079",
+      "trail_id": "T012",
+      "walker": "Megan Wylie",
+      "walked": {
+        "$date": "2025-07-25T00:00:00Z"
+      },
+      "minutes": 78,
+      "weather": "Windy",
+      "completed": false
+    },
+    {
+      "walk_id": "WK0080",
+      "trail_id": "T028",
+      "walker": "Rachel Breen",
+      "walked": {
+        "$date": "2025-07-29T00:00:00Z"
+      },
+      "minutes": 51,
+      "weather": "Windy",
+      "completed": false
+    },
+    {
+      "walk_id": "WK0081",
+      "trail_id": "T020",
+      "walker": "Ben Lavery",
+      "walked": {
+        "$date": "2025-08-07T00:00:00Z"
+      },
+      "minutes": 300,
+      "weather": "Windy",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0082",
+      "trail_id": "T016",
+      "walker": "Lena Santos",
+      "walked": {
+        "$date": "2025-08-22T00:00:00Z"
+      },
+      "minutes": 170,
+      "weather": "Wet",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0083",
+      "trail_id": "T059",
+      "walker": "Lena Dempster",
+      "walked": {
+        "$date": "2025-08-23T00:00:00Z"
+      },
+      "minutes": 169,
+      "weather": "Dry",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0084",
+      "trail_id": "T034",
+      "walker": "Tara Magill",
+      "walked": {
+        "$date": "2025-08-25T00:00:00Z"
+      },
+      "minutes": 136,
+      "weather": "Windy",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0085",
+      "trail_id": "T055",
+      "walker": "Patrick Santos",
+      "walked": {
+        "$date": "2025-08-28T00:00:00Z"
+      },
+      "minutes": 244,
+      "weather": "Wet",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0086",
+      "trail_id": "T056",
+      "walker": "Noor Alcorn",
+      "walked": {
+        "$date": "2025-08-28T00:00:00Z"
+      },
+      "minutes": 141,
+      "weather": "Windy",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0087",
+      "trail_id": "T021",
+      "walker": "Lena Rainey",
+      "walked": {
+        "$date": "2025-08-29T00:00:00Z"
+      },
+      "minutes": 135,
+      "weather": "Wet",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0088",
+      "trail_id": "T032",
+      "walker": "Erin Yeates",
+      "walked": {
+        "$date": "2025-08-31T00:00:00Z"
+      },
+      "minutes": 105,
+      "weather": "Wet",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0089",
+      "trail_id": "T045",
+      "walker": "Conor Prentice",
+      "walked": {
+        "$date": "2025-09-03T00:00:00Z"
+      },
+      "minutes": 313,
+      "weather": "Wet",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0090",
+      "trail_id": "T044",
+      "walker": "Eva Hagan",
+      "walked": {
+        "$date": "2025-09-11T00:00:00Z"
+      },
+      "minutes": 467,
+      "weather": "Windy",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0091",
+      "trail_id": "T048",
+      "walker": "Ben Lavery",
+      "walked": {
+        "$date": "2025-09-25T00:00:00Z"
+      },
+      "minutes": 69,
+      "weather": "Wet",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0092",
+      "trail_id": "T038",
+      "walker": "Noor Hanna",
+      "walked": {
+        "$date": "2025-10-07T00:00:00Z"
+      },
+      "minutes": 93,
+      "weather": "Wet",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0093",
+      "trail_id": "T023",
+      "walker": "Jade Warnock",
+      "walked": {
+        "$date": "2025-10-11T00:00:00Z"
+      },
+      "minutes": 148,
+      "weather": "Windy",
+      "completed": false
+    },
+    {
+      "walk_id": "WK0094",
+      "trail_id": "T003",
+      "walker": "Beth Okafor",
+      "walked": {
+        "$date": "2025-10-27T00:00:00Z"
+      },
+      "minutes": 178,
+      "weather": "Dry",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0095",
+      "trail_id": "T052",
+      "walker": "Rachel Faloon",
+      "walked": {
+        "$date": "2025-10-27T00:00:00Z"
+      },
+      "minutes": 64,
+      "weather": "Dry",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0096",
+      "trail_id": "T013",
+      "walker": "Ethan Nowak",
+      "walked": {
+        "$date": "2025-10-28T00:00:00Z"
+      },
+      "minutes": 301,
+      "weather": "Windy",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0097",
+      "trail_id": "T024",
+      "walker": "Gareth McKeown",
+      "walked": {
+        "$date": "2025-10-30T00:00:00Z"
+      },
+      "minutes": 235,
+      "weather": "Windy",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0098",
+      "trail_id": "T027",
+      "walker": "Gareth Neely",
+      "walked": {
+        "$date": "2025-11-07T00:00:00Z"
+      },
+      "minutes": 123,
+      "weather": "Windy",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0099",
+      "trail_id": "T045",
+      "walker": "Beth Pollock",
+      "walked": {
+        "$date": "2025-11-25T00:00:00Z"
+      },
+      "minutes": 333,
+      "weather": "Dry",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0100",
+      "trail_id": "T002",
+      "walker": "Ben Leckey",
+      "walked": {
+        "$date": "2025-11-29T00:00:00Z"
+      },
+      "minutes": 172,
+      "weather": "Wet",
+      "completed": false
+    },
+    {
+      "walk_id": "WK0101",
+      "trail_id": "T007",
+      "walker": "Victor Yeates",
+      "walked": {
+        "$date": "2025-11-30T00:00:00Z"
+      },
+      "minutes": 51,
+      "weather": "Dry",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0102",
+      "trail_id": "T052",
+      "walker": "Zara Hanna",
+      "walked": {
+        "$date": "2025-12-06T00:00:00Z"
+      },
+      "minutes": 63,
+      "weather": "Dry",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0103",
+      "trail_id": "T051",
+      "walker": "Daniel Greer",
+      "walked": {
+        "$date": "2025-12-10T00:00:00Z"
+      },
+      "minutes": 305,
+      "weather": "Wet",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0104",
+      "trail_id": "T007",
+      "walker": "Dearbhla Hagan",
+      "walked": {
+        "$date": "2025-12-14T00:00:00Z"
+      },
+      "minutes": 43,
+      "weather": "Dry",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0105",
+      "trail_id": "T039",
+      "walker": "Isla McKeown",
+      "walked": {
+        "$date": "2025-12-17T00:00:00Z"
+      },
+      "minutes": 50,
+      "weather": "Snow",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0106",
+      "trail_id": "T002",
+      "walker": "Eva Pollock",
+      "walked": {
+        "$date": "2025-12-23T00:00:00Z"
+      },
+      "minutes": 417,
+      "weather": "Snow",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0107",
+      "trail_id": "T056",
+      "walker": "Orla Corkin",
+      "walked": {
+        "$date": "2025-12-25T00:00:00Z"
+      },
+      "minutes": 87,
+      "weather": "Wet",
+      "completed": false
+    },
+    {
+      "walk_id": "WK0108",
+      "trail_id": "T029",
+      "walker": "Daniel Agarwal",
+      "walked": {
+        "$date": "2025-12-29T00:00:00Z"
+      },
+      "minutes": 58,
+      "weather": "Dry",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0109",
+      "trail_id": "T043",
+      "walker": "Ethan Ennis",
+      "walked": {
+        "$date": "2026-01-07T00:00:00Z"
+      },
+      "minutes": 78,
+      "weather": "Dry",
+      "completed": false
+    },
+    {
+      "walk_id": "WK0110",
+      "trail_id": "T018",
+      "walker": "Beth Orr",
+      "walked": {
+        "$date": "2026-01-29T00:00:00Z"
+      },
+      "minutes": 175,
+      "weather": "Windy",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0111",
+      "trail_id": "T007",
+      "walker": "Jack Templeton",
+      "walked": {
+        "$date": "2026-01-31T00:00:00Z"
+      },
+      "minutes": 43,
+      "weather": "Windy",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0112",
+      "trail_id": "T006",
+      "walker": "Kieran Gillen",
+      "walked": {
+        "$date": "2026-02-13T00:00:00Z"
+      },
+      "minutes": 249,
+      "weather": "Dry",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0113",
+      "trail_id": "T044",
+      "walker": "Mark Kowalski",
+      "walked": {
+        "$date": "2026-02-22T00:00:00Z"
+      },
+      "minutes": 447,
+      "weather": "Snow",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0114",
+      "trail_id": "T055",
+      "walker": "Chloe Shields",
+      "walked": {
+        "$date": "2026-02-23T00:00:00Z"
+      },
+      "minutes": 236,
+      "weather": "Dry",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0115",
+      "trail_id": "T043",
+      "walker": "Owen Neely",
+      "walked": {
+        "$date": "2026-03-07T00:00:00Z"
+      },
+      "minutes": 309,
+      "weather": "Dry",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0116",
+      "trail_id": "T038",
+      "walker": "Patrick Greer",
+      "walked": {
+        "$date": "2026-03-13T00:00:00Z"
+      },
+      "minutes": 111,
+      "weather": "Windy",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0117",
+      "trail_id": "T038",
+      "walker": "Erin Lavery",
+      "walked": {
+        "$date": "2026-03-17T00:00:00Z"
+      },
+      "minutes": 103,
+      "weather": "Snow",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0118",
+      "trail_id": "T013",
+      "walker": "Sophie Dorrian",
+      "walked": {
+        "$date": "2026-03-29T00:00:00Z"
+      },
+      "minutes": 299,
+      "weather": "Snow",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0119",
+      "trail_id": "T014",
+      "walker": "Jade Rainey",
+      "walked": {
+        "$date": "2026-04-08T00:00:00Z"
+      },
+      "minutes": 113,
+      "weather": "Dry",
+      "completed": false
+    },
+    {
+      "walk_id": "WK0120",
+      "trail_id": "T034",
+      "walker": "Isla Pollock",
+      "walked": {
+        "$date": "2026-05-06T00:00:00Z"
+      },
+      "minutes": 101,
+      "weather": "Wet",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0121",
+      "trail_id": "T035",
+      "walker": "Zara Keery",
+      "walked": {
+        "$date": "2026-05-06T00:00:00Z"
+      },
+      "minutes": 82,
+      "weather": "Windy",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0122",
+      "trail_id": "T060",
+      "walker": "Gareth Neely",
+      "walked": {
+        "$date": "2026-05-09T00:00:00Z"
+      },
+      "minutes": 21,
+      "weather": "Windy",
+      "completed": false
+    },
+    {
+      "walk_id": "WK0123",
+      "trail_id": "T053",
+      "walker": "Isla Shields",
+      "walked": {
+        "$date": "2026-05-10T00:00:00Z"
+      },
+      "minutes": 46,
+      "weather": "Dry",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0124",
+      "trail_id": "T034",
+      "walker": "Megan Toal",
+      "walked": {
+        "$date": "2026-05-23T00:00:00Z"
+      },
+      "minutes": 78,
+      "weather": "Wet",
+      "completed": false
+    },
+    {
+      "walk_id": "WK0125",
+      "trail_id": "T030",
+      "walker": "Owen Keery",
+      "walked": {
+        "$date": "2026-05-31T00:00:00Z"
+      },
+      "minutes": 37,
+      "weather": "Windy",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0126",
+      "trail_id": "T057",
+      "walker": "Fionn Toal",
+      "walked": {
+        "$date": "2026-06-04T00:00:00Z"
+      },
+      "minutes": 169,
+      "weather": "Dry",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0127",
+      "trail_id": "T012",
+      "walker": "Noor Dempster",
+      "walked": {
+        "$date": "2026-06-06T00:00:00Z"
+      },
+      "minutes": 115,
+      "weather": "Windy",
+      "completed": false
+    },
+    {
+      "walk_id": "WK0128",
+      "trail_id": "T033",
+      "walker": "Ethan Okafor",
+      "walked": {
+        "$date": "2026-06-06T00:00:00Z"
+      },
+      "minutes": 223,
+      "weather": "Windy",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0129",
+      "trail_id": "T036",
+      "walker": "Patrick Alcorn",
+      "walked": {
+        "$date": "2026-06-06T00:00:00Z"
+      },
+      "minutes": 210,
+      "weather": "Wet",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0130",
+      "trail_id": "T042",
+      "walker": "Kieran Corkin",
+      "walked": {
+        "$date": "2026-06-20T00:00:00Z"
+      },
+      "minutes": 445,
+      "weather": "Windy",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0131",
+      "trail_id": "T027",
+      "walker": "Sophie Nowak",
+      "walked": {
+        "$date": "2026-06-21T00:00:00Z"
+      },
+      "minutes": 139,
+      "weather": "Wet",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0132",
+      "trail_id": "T026",
+      "walker": "Mateo Keery",
+      "walked": {
+        "$date": "2026-06-28T00:00:00Z"
+      },
+      "minutes": 260,
+      "weather": "Dry",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0133",
+      "trail_id": "T011",
+      "walker": "Dearbhla Orr",
+      "walked": {
+        "$date": "2026-06-30T00:00:00Z"
+      },
+      "minutes": 145,
+      "weather": "Dry",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0134",
+      "trail_id": "T002",
+      "walker": "Owen Templeton",
+      "walked": {
+        "$date": "2026-07-05T00:00:00Z"
+      },
+      "minutes": 373,
+      "weather": "Wet",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0135",
+      "trail_id": "T056",
+      "walker": "Leah Okafor",
+      "walked": {
+        "$date": "2026-07-06T00:00:00Z"
+      },
+      "minutes": 133,
+      "weather": "Dry",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0136",
+      "trail_id": "T052",
+      "walker": "Erin Lavery",
+      "walked": {
+        "$date": "2026-07-09T00:00:00Z"
+      },
+      "minutes": 59,
+      "weather": "Dry",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0137",
+      "trail_id": "T032",
+      "walker": "Kate Hagan",
+      "walked": {
+        "$date": "2026-07-11T00:00:00Z"
+      },
+      "minutes": 95,
+      "weather": "Dry",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0138",
+      "trail_id": "T027",
+      "walker": "Tara Neely",
+      "walked": {
+        "$date": "2026-07-16T00:00:00Z"
+      },
+      "minutes": 102,
+      "weather": "Dry",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0139",
+      "trail_id": "T030",
+      "walker": "Daniel Dorrian",
+      "walked": {
+        "$date": "2026-07-30T00:00:00Z"
+      },
+      "minutes": 44,
+      "weather": "Wet",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0140",
+      "trail_id": "T021",
+      "walker": "Nadia McKeown",
+      "walked": {
+        "$date": "2026-08-04T00:00:00Z"
+      },
+      "minutes": 133,
+      "weather": "Wet",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0141",
+      "trail_id": "T054",
+      "walker": "Hugo Yeates",
+      "walked": {
+        "$date": "2026-08-07T00:00:00Z"
+      },
+      "minutes": 51,
+      "weather": "Wet",
+      "completed": false
+    },
+    {
+      "walk_id": "WK0142",
+      "trail_id": "T048",
+      "walker": "Daniel Santos",
+      "walked": {
+        "$date": "2026-08-13T00:00:00Z"
+      },
+      "minutes": 67,
+      "weather": "Dry",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0143",
+      "trail_id": "T034",
+      "walker": "Dearbhla Corkin",
+      "walked": {
+        "$date": "2026-08-25T00:00:00Z"
+      },
+      "minutes": 105,
+      "weather": "Dry",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0144",
+      "trail_id": "T033",
+      "walker": "Daniel Cathcart",
+      "walked": {
+        "$date": "2026-09-01T00:00:00Z"
+      },
+      "minutes": 234,
+      "weather": "Wet",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0145",
+      "trail_id": "T009",
+      "walker": "Darius Agarwal",
+      "walked": {
+        "$date": "2026-09-10T00:00:00Z"
+      },
+      "minutes": 94,
+      "weather": "Dry",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0146",
+      "trail_id": "T042",
+      "walker": "Grace Alcorn",
+      "walked": {
+        "$date": "2026-09-22T00:00:00Z"
+      },
+      "minutes": 395,
+      "weather": "Dry",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0147",
+      "trail_id": "T017",
+      "walker": "Kieran Santos",
+      "walked": {
+        "$date": "2026-09-25T00:00:00Z"
+      },
+      "minutes": 338,
+      "weather": "Wet",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0148",
+      "trail_id": "T057",
+      "walker": "Harry Ennis",
+      "walked": {
+        "$date": "2026-09-28T00:00:00Z"
+      },
+      "minutes": 105,
+      "weather": "Dry",
+      "completed": false
+    },
+    {
+      "walk_id": "WK0149",
+      "trail_id": "T016",
+      "walker": "Kate Okafor",
+      "walked": {
+        "$date": "2026-10-25T00:00:00Z"
+      },
+      "minutes": 188,
+      "weather": "Wet",
+      "completed": true
+    },
+    {
+      "walk_id": "WK0150",
+      "trail_id": "T040",
+      "walker": "Sean Beattie",
+      "walked": {
+        "$date": "2026-11-01T00:00:00Z"
+      },
+      "minutes": 96,
+      "weather": "Wet",
+      "completed": true
+    }
+  ]
+}
