@@ -1,4 +1,4 @@
-import json
+from bson import json_util
 import os
 from pathlib import Path
 
@@ -13,7 +13,7 @@ db = client[os.getenv("MONGODB_DB")]
 data_path = Path(__file__).resolve().parent.parent / "data" / "13-trails.json"
 
 with open(data_path, encoding="utf-8") as file:
-    data = json.load(file)
+    data = json_util.loads(file.read())
 
 for collection in ["trails", "parks", "walks"]:
     db[collection].delete_many({})

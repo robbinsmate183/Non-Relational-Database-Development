@@ -1,0 +1,44 @@
+COM517 Coursework 2 – Trails API
+
+Dataset: 13 – Trails
+
+A REST API using Flask, PyMongo and MongoDB to query and manage walking trails, parks and walks.
+
+**Setup**
+
+1. Activate the virtual environment.
+2. Run: pip install -r requirements.txt
+3. Create .env using .env.example.
+4. Ensure MongoDB is running.
+5. Run: python src/seed.py
+6. Run: python src/app.py
+
+Base URL: http://127.0.0.1:5001
+
+**API Endpoints**
+
+| Query | Method | Endpoint |
+|---|---|---|
+| 1 | GET | /trails |
+| 2 | GET | /trails/by-feature |
+| 3 | GET | /trails/all-features |
+| 4 | GET | /trails/reviewed |
+| 5 | GET | /trails/by-town |
+| 6 | GET | /trails/by-range |
+| 7 | GET | /trails/data-quality |
+| 8 | GET | /trails/paginated |
+| 9 | GET | /trails/search |
+| 10 | GET | /parks |
+| 11 | GET | /trails/reviews |
+| 12 | GET | /trails/terrain/stats |
+| 13 | GET | /trails/calculated |
+| 14 | PATCH | /trails/bulk-update |
+| 15 | PATCH | /trails/{id}/features |
+
+**Testing**
+
+API testing using PowerShell and Postman.
+
+**Change Request**
+
+Awaiting allocation.
